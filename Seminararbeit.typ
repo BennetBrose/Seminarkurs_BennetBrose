@@ -8,7 +8,7 @@
   // Hier dein Thema eintragen
   subtitle: "KI und Religion",
   // Hier deinen vollständigen Namen angeben
-  author: "Max Mustermann",
+  author: "Bennet Brose",
   affiliation: "Johann Georg Doertenbach Schule",
   date: datetime.today().display(),
   year: "2025/2026",
@@ -117,9 +117,7 @@ der Mensch geistig immer mehr degeneriert, weil
 
 #lorem(250)
 
-= Fazit
 
-#lorem(120)
 
 // Einfügen und konfigurieren des Literaturverzeichnisses
 #bibliography("literatur/meineLiteratur.bib", style: "chicago-author-date", title: "Literaturverzeichnis")
