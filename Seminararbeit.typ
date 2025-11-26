@@ -6,7 +6,7 @@
 #show: bubble.with(
   title: "Seminararbeit",
   // Hier dein Thema eintragen
-  subtitle: "Macht KI das Leben besser oder nur ungerechter und Teurer?",
+  subtitle: "Macht KI das Leben besser oder nur ungerechter und teurer?",
   // Hier deinen vollständigen Namen angeben
   author: "Bennet Brose",
   affiliation: "Johann Georg Doertenbach Schule",
