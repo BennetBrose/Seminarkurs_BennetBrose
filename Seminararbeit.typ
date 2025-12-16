@@ -80,42 +80,10 @@
 #pagebreak()
 
 // Ab hier beginnt der eigentliche Inhalt
-= Erstes Kapitel
 
-// Eine wilde These die mit noch wilderen Begründungen untermauert wird. :-)
-These: Wie wir alle wissen, dient KI dazu uns Menschen einfach immer weiter zu verdummen.
 
-In @abb_1 sieht man eine für uns Menschen denkende KI, daraus ist ganz klar ersichtlich, das
-der Mensch geistig immer mehr degeneriert, weil
 
-  + Total schlüssige Begründung
-  + Noch so eine Begründung
 
-#figure(
-  image("bilder/kiSinnbild.webp"),
-  caption: "Eine denkende KI..."
-)<abb_1>
-
-#lorem(50)#footnote[vgl. @kecher_uml_2021, S. 342-345]
-
-#figure(
-  table(
-    columns: (1fr, 1fr, 1fr),
-    table.header(
-      [*Spalte 1*], [*Spalte 2*], [*Spalte 3*],
-    ),
-    [], [], [],
-  ),
-  caption: "Eine schicke Tabelle..."
-)<tbl_1>
-
-= Zweites Kapitel
-
-#lorem(250)
-
-= Drittes Kapitel
-
-#lorem(250)
 
 
 
