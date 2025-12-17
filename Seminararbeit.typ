@@ -98,7 +98,7 @@
 === Positive Auswirkungen und ihre Grenzen
 
 = Physische und abstrakte Ressourcen
-== Was unterscheidet Physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
+== Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
 == Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
 
 = Die Kosten der Künstlichen Intelligenz
@@ -111,14 +111,14 @@
 === Veränderung in der Arbeitswelt
 
 = Mediale Umsetzung der Arbeit
-== Welches Ziel soll die Mediale Umsetzung anstreben?
+== Welches Ziel soll die mediale Umsetzung anstreben?
 == Auswahl und Begründung des genutzten Mediums
-=== In wiefern ist das Medium Zielführend?
+=== Inwiefern ist das Medium Zielführend?
 
 = Fazit
-== Zusammenführung der Gewonnenen Erkenntnissen
+== Zusammenführung der gewonnenen Erkenntnissen
 == Beantwortung der Leitfrage
-=== Kann mithilfe von Neuen Erkenntnissen die Ausgangsfrage Beantwortet werden? Ja / Nein / Villeicht bzw. unter welchen Bedingungen
+=== Kann mithilfe von neuen Erkenntnissen die Ausgangsfrage beantwortet werden? Ja/ Nein/ Vielleicht bzw. unter welchen Bedingungen
 == Unter welchen Umständen macht KI das Leben besser?
 
 
