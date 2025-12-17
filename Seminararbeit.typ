@@ -83,21 +83,30 @@
 // Ab hier beginnt der eigentliche Inhalt
 
 = Einleitung
+== Vorwort
 == Vorstellung der Fragestellung
 
-= Begriffsdefinitionen
-== Definition der KI von der ich ausgehe
+= Begriffseinordnungen
+== Begriffsbestimmung: Welche KI wird betrachtet?
+== Trainieren von LLMs
+=== Kosten
+=== Dauer
+=== Bedingungen
 
-= Das bessere Leben durch KI
-== Was bringt die KI
-
-= Mediale Umsetzung
-== Konkrete Planung
-== Ziel
+= Das "bessere" Leben durch KI
+== Für welche Einsazfelder sind aktuelle KI Systeme geeignet?
+=== Positive Auswirkungen und ihre Grenzen
 
 = Gerechtigkeit
+== Was ist Gerechtigkeit
 == Veränderungen durch KI
-=== Veränderung in der 
+=== Veränderung in der Arbeitswelt
+
+= Mediale Umsetzung
+== Welches Ziel soll die Mediale Umsetzung anstreben?
+== Auswahl und Begründung des genutzten Mediums
+=== In wiefern ist es Zielführend?
+
 
 
 
