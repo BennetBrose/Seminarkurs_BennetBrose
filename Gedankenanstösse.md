@@ -1,7 +1,5 @@
 # Thema:
 
-Macht KI das Leben **besser** oder nur **ungerechter** und **teurer**?
-
 
 
 
@@ -20,9 +18,43 @@ Die Massive Datensammlung für LLMs und andere KI Systeme Verändert das Leben v
 
 
 
+Begriffsdefinitionen
+
+
+
+ 	von welcher Art von KI gehen wir aus?
+
+ 		LLM
+
+ 		KI Modelle zur Bild und Videogeneration
+
+ 		KI Modelle zur Bildanalyse
+
+
+
+&nbsp;	Trainieren von LLMs
+
+&nbsp;		Kosten
+
+&nbsp;		Dauer
+
+&nbsp;		Bedingungen
+
+
+
+
+
+
+
 
 
 Was ist die "Währung" des "Gegenstands" der teurerer wird
+
+
+
+
+
+
 
  	Materieller Sinn
 
@@ -48,49 +80,53 @@ Was ist die "Währung" des "Gegenstands" der teurerer wird
 
 
 
+ 	Kosten der KI
+
+ 		Was kostet es die Bevölkerung
+
+ 			Monetär an steigenden Preisen der Komponenten deren Preis durch die KI-Konzerne teurer werden
+
+ 			Abnahme der Privatsphäre
+
+ 			Arbeitsmarkt
+
+ 				Weniger Arbeitsplätze oder nur andere Jobs?
+
+ 	 			Veränderung des Gehalts in speziellen Branchen
+
+
+
+Welche Ressourcen gewinnen durch den KI-Hype an Wert?
+
+&nbsp;	Was unterscheidet Physische Ressourcen von abstrakten Ressourcen?
+
+&nbsp;		
 
 
 
 
 
 
-Kosten der KI
 
- 	Was kostet es die Bevölkerung
-
- 		Monetär an steigenden Preisen der Komponenten deren Preis durch die KI-Konzerne teurer werden
-
- 		Abnahme der Privatsphäre
-
- 		Arbeitsmarkt
-
- 			Weniger Arbeitsplätze oder nur andere Jobs?
-
- 			Veränderung des Gehalts in speziellen Branchen
+Das "Bessere" Leben durch die KI
 
 
 
-Was bringt die KI
+ 	Was bringt die KI 
 
- 	auch wieder 1. vs 3. Welt
+ 		Praktische Beispiele
 
  
 
- 	Praktische Beispiele
 
-
-
-
-
-1.vs 3. Welt
-
-Informationen bei Kirchlichen Hilfsorganisationen?
 
 
 
 
 
 Gerechtigkeit
+
+
 
  	Veränderungen durch KI
 
@@ -100,25 +136,27 @@ Gerechtigkeit
 
 
 
- 		Veränderung in 3. Welt Länder
+ 		*Veränderung in 3. Welt Länder*
 
- 			Vergleich Profit und Verlust durch KI
+* 			Vergleich Profit und Verlust durch KI*
 
- 			ist der Verlust da, und ist er gerechtfertigt gegenüber den Vorteilen?
+* 			ist der Verlust da, und ist er gerechtfertigt gegenüber den Vorteilen?*
 
- 			wenn Nachteile überwiegen Was muss getan werden damit auch nicht nur "Reiche" Länder von KI Entwicklung profitieren können
-
-
+* 			wenn Nachteile überwiegen Was muss getan werden damit auch nicht nur "Reiche" Länder von KI Entwicklung profitieren können*
 
 
 
-Umfrage zu Umgang mit Daten ( Gerechtigkeit in 1.Welt Ländern)
 
- 	Angst bei dem Gedanken wie große Firmen mit Personenbezogenen Daten umgehen?
 
- 	Ist es Gerecht das Firmen die Nutzer aktiv für ihre personenbezogenen Daten ausbauten?
+ 	Umfrage zu Umgang mit Daten ( Gerechtigkeit in 1.Welt Ländern)
 
- 	Macht man sich Gedanken dabei wenn man Fremden Personenbezogene Daten weiter gibt, was mit ihnen geschehen kann?
+
+
+ 	 	Angst bei dem Gedanken wie große Firmen mit Personenbezogenen Daten umgehen?
+
+ 	 	Ist es Gerecht das Firmen die Nutzer aktiv für ihre personenbezogenen Daten ausbauten?
+
+ 	 	Macht man sich Gedanken dabei wenn man Fremden Personenbezogene Daten weiter gibt, was mit ihnen geschehen kann?
 
 
 
@@ -140,7 +178,7 @@ Mögliche Quellen?
 
 
 
-Hauptquelle
+### Hauptquelle
 
  	Mehr als ein einzelnes Zitat
 
@@ -155,4 +193,22 @@ Zur Arbeit gehört auch ein Vorwort
 
 
 Formulierungen der Kapitelüberschriften sollen treffend sein
+
+
+
+Interviews als ganzes anhängen
+
+ 	Sprachdatei oder Transkribiert
+
+
+
+
+
+
+
+
+
+### Gliederung
+
+Wie Komme ich von der Ausgangsfrage auf eine Antwort auf die Frage?
 
