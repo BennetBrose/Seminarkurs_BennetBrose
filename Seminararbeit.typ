@@ -64,7 +64,8 @@
 #pagebreak()
 
 // Verzeichnisse
-
+  //selbst eingefügt um die Nummerierung nicht mit Römischen Zahlen zu gestalten
+#set heading(numbering: "1.")
 #outline()
 
 #outline(
@@ -80,6 +81,24 @@
 #pagebreak()
 
 // Ab hier beginnt der eigentliche Inhalt
+
+= Einleitung
+== Vorstellung der Fragestellung
+
+= Begriffsdefinitionen
+== Definition der KI von der ich ausgehe
+
+= Das bessere Leben durch KI
+== Was bringt die KI
+
+= Mediale Umsetzung
+== Konkrete Planung
+== Ziel
+
+= Gerechtigkeit
+== Veränderungen durch KI
+=== Veränderung in der 
+
 
 
 
