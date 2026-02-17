@@ -32,13 +32,13 @@ Begriffsdefinitionen
 
 
 
-&nbsp;	Trainieren von LLMs
+ 	Trainieren von LLMs
 
-&nbsp;		Kosten
+ 		Kosten
 
-&nbsp;		Dauer
+ 		Dauer
 
-&nbsp;		Bedingungen
+ 		Bedingungen
 
 
 
@@ -98,9 +98,9 @@ Was ist die "Währung" des "Gegenstands" der teurerer wird
 
 Welche Ressourcen gewinnen durch den KI-Hype an Wert?
 
-&nbsp;	Was unterscheidet Physische Ressourcen von abstrakten Ressourcen?
+ 	Was unterscheidet Physische Ressourcen von abstrakten Ressourcen?
 
-&nbsp;		
+ 
 
 
 
@@ -138,11 +138,11 @@ Gerechtigkeit
 
  		*Veränderung in 3. Welt Länder*
 
-* 			Vergleich Profit und Verlust durch KI*
+\* 			Vergleich Profit und Verlust durch KI\*
 
-* 			ist der Verlust da, und ist er gerechtfertigt gegenüber den Vorteilen?*
+\* 			ist der Verlust da, und ist er gerechtfertigt gegenüber den Vorteilen?\*
 
-* 			wenn Nachteile überwiegen Was muss getan werden damit auch nicht nur "Reiche" Länder von KI Entwicklung profitieren können*
+\* 			wenn Nachteile überwiegen Was muss getan werden damit auch nicht nur "Reiche" Länder von KI Entwicklung profitieren können\*
 
 
 
@@ -170,7 +170,7 @@ Gerechtigkeit
 
 Mögliche Quellen?
 
- 	Chancen und Risiken durch KI: https://www.europarl.europa.eu/topics/de/article/20200918STO87404/kunstliche-intelligenz-chancen-und-risiken
+###  	Chancen und Risiken durch KI: https://www.europarl.europa.eu/topics/de/article/20200918STO87404/kunstliche-intelligenz-chancen-und-risiken
 
 
 
@@ -208,7 +208,99 @@ Interviews als ganzes anhängen
 
 
 
-### Gliederung
+### Gliederung (Abgabe 17.12)
 
 Wie Komme ich von der Ausgangsfrage auf eine Antwort auf die Frage?
+
+
+
+
+
+
+
+Schreiben an der Arbeit
+
+
+
+
+
+### Einleitung (Abgabe 11.03)
+
+ 	Plan der Medialen Umsetzung Abgabe dazu (gerne aber auch früher)
+
+ 	keine festgelegte Form
+
+ 	ist der Plan sinnvoll
+
+
+
+Einleitung
+
+ 	Stellung der Ausgangsfrage
+
+ 	gibt überblick
+
+ 	welche Methoden werden warum verwendet
+
+ 		Welche Funktion haben die Techniken für die Arbeit
+
+ 	Wieso wurde die
+
+ 	Anreize schaffen fürs lesen
+
+ 	emotionaler, persönlicher als der Wissenschaftliche Teil
+
+ 	möglicherweise Zitat als Anfang?
+
+ 	in der Regel im Präsenz
+
+ 	Kurze und präzise Sätze
+
+ 	Darstellung des eigenen Interessens am Thema und
+
+
+
+ 
+
+ 	Länge
+
+ 		2-3 Seiten
+
+
+
+ 	Eher weniger Quellen Arbeit
+
+ 	Mehr persönlicher Inhalt und eigene Gedanken
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Dokumentation (Abgabe vor 26.05 Pfingstferien)
+
+Mediale Abgabe muss noch nicht 100% fertig sein
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Fazit
 
