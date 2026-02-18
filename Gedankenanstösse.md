@@ -274,8 +274,8 @@ Einleitung
 
 
 
-
-
+    Textfetzenzur Überlegung
+        KI dringt immer weiter in unseren Alltag ein. Das ist ein Fakt, den wir ohne Weiteres nicht verhindern oder unterbinden können, ohne uns von jeglicher Form der Gesellschaft mit anderen abzutrennen. Trotzdem haben viele immer das Gefühl, dass das Leben, wie Louis Rossmann sagte, die Vorhersagen von „Black Mirror" in Erfüllung gehen lässt. Das Leben wird immer härter. In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet.An Stellen, die er tagtäglich merkt, oder auch scheinbar verdeckt. Noch im November letzten Jahres war es kaum vorstellbar, eines Tages Preise wie beim Arbeitsspeicher zu sehen, der DRAM nutzt und dessen Preis durch eine übermäßige Nachfrage explosiv gestiegen ist. Ich möchte möglichst auch andere Produkte nennen, die monetär teurer werden, und Auswirkungen aufzeigen, auch im Zuge der Gerechtigkeit: Kommen dadurch manche Menschen nicht mehr an lebensnotwendige Produkte?
 
 
 
