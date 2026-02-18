@@ -282,9 +282,53 @@ Textfetzen zur Überlegung
 
  	Louis Rossmann ist ein aus den USA stammender Englisch sprachiger Youtuber,  unabhängiger Elektrotechniker und Right to Repair Activist. Er postet regelmäßig über Firmen die sich gegen das Recht, gekaufte Gegenstände tatsächlich zu besitzen und auch reparieren zu dürfen, so wie im Wandel des KI Booms auch über Systematische Überwachung durch die Regierung über KI gestützte Kamerasysteme. Er weist seine Zuschauerschaft auf Probleme hin und zeigt ihnen auch wie sie alle die Welt zu einem besseren Ort machen können, in dem si z.B. bei Stadtratssitzung sich durch Kommunizieren ihrer Meinung auch zu Veränderung beisteuern können. Er stellt sich der KI gegenüber nicht grundsätzlich entgegen. Er verurteile nur das Bloße Copy-Pasten der KI Inhalte ohne seinen eigenen Intellekt zu nutzen um die Inhalte zu überdenken. Ich verfolge seinen Kanal schon über geraume Zeit. Dies hat mich maßgeblich zu meiner Themenwahl bewegt da eine zentrale Frage meinerseits ist, welche Vorteile man bei korrekter Nutzung KI Chatbots usw. tatsächlich entstehen.
 
+	
+	Video: https://www.youtube.com/watch?v=mD_TrRrOiZc
+	My zero tolerance line in the sand in the age of AI
+
+	Aussage:
 
 
+Transkrip atogeneriet durch YouTube	
+Like there's a difference
+between I go up to the smart kid in the
+class, like in fourth grade, this kid,
+Don S, I forget his last name. It's like
+24 characters. I mean, smartest kid in
+the class, Don. He There's a difference
+between going up to the smart kid in the
+class and saying, "Hey, you know, can I
+get your opinion on a couple of things?"
+And then writing my essay versus here's
+a hundred bucks, write my paper, right?
+Like there's a difference there. Like I
+use AI, but there's a difference between
+using AI and doing this. And when I make
+a mistake and I actually do wind up like
+just copying and pasting [ __ ] I
+hope you all call me out on it
 
+
+Sinngemäß ins Deutsche übersetzt:
+
+Es gibt da einen Unterschied.
+Zwischen dem, wenn ich in der vierten Klasse zum schlauesten Kind der Klasse gehe – dieser Junge hieß Don S., ich habe seinen Nachnamen vergessen, der war gefühlt 24 Zeichen lang – jedenfalls das klügste Kind der Klasse.
+
+Es gibt einen Unterschied zwischen:
+zu dem schlauen Kind zu gehen und zu sagen:
+„Hey, kannst du mir deine Meinung zu ein paar Dingen sagen?“
+und danach meinen Aufsatz selbst zu schreiben
+
+oder
+
+ihm hundert Dollar zu geben und zu sagen:
+„Schreib meine Arbeit für mich.“
+
+Das ist ein Unterschied.
+
+Ich benutze KI, aber es gibt einen Unterschied zwischen KI nutzen und genau sowas zu tun.
+Und wenn ich einen Fehler mache und am Ende doch einfach etwas kopiere und einfüge,
+dann hoffe ich ehrlich, dass ihr mich darauf hinweist.
 
 
 
