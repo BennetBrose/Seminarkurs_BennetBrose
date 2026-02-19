@@ -84,7 +84,8 @@
 
 = Einleitung
 == Vorwort
-== Vorstellung der Fragestellung
+== Erläuterung der Fragestellung
+Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Als Beispiel habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun." Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
 = Begriffseinordnungen
 == Begriffsbestimmung: Welche KI wird betrachtet?
