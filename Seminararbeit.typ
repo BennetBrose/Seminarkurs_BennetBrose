@@ -83,9 +83,13 @@
 // Ab hier beginnt der eigentliche Inhalt
 
 = Einleitung
+KI dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt erscheint vielen immer mehr wie eine „Black Mirror"-Episode. Dies ist eine Serie, die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen könnte. Sie beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über sein eigenes Werk verliert und es sich gegen ihn wendet.
+
 == Vorwort
 == Erläuterung der Fragestellung
 Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Als Beispiel habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun." Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
+
+In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet. An Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar verdeckte.
 
 = Begriffseinordnungen
 == Begriffsbestimmung: Welche KI wird betrachtet?
