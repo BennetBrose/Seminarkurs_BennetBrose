@@ -278,10 +278,12 @@ Textfetzen zur Überlegung
 
  	In wiefern diese Texte in für die Einleitung genutzt werden steht noch nicht fest. Hier sammle ich grobe Gedanken welche ich mir so oder ähnlich in der Einleitung vorstellen könnte.
 
- 	KI dringt immer weiter in unseren Alltag ein. Das ist ein Fakt, den wir ohne Weiteres nicht verhindern oder unterbinden können, ohne uns von jeglicher Form der Gesellschaft mit anderen abzutrennen. Trotzdem haben viele immer das Gefühl, dass das Leben, wie Louis Rossmann sagte, die Vorhersagen von „Black Mirror" in Erfüllung gehen lässt. Das Leben wird immer härter. In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet.An Stellen, die er tagtäglich merkt, oder auch scheinbar verdeckt. Noch im November letzten Jahres war es kaum vorstellbar, eines Tages Preise wie beim Arbeitsspeicher zu sehen, der DRAM nutzt und dessen Preis durch eine übermäßige Nachfrage explosiv gestiegen ist. Ich möchte möglichst auch andere Produkte nennen, die monetär teurer werden, und Auswirkungen aufzeigen, auch im Zuge der Gerechtigkeit: Kommen dadurch manche Menschen nicht mehr an lebensnotwendige Produkte?
+ 	KI dringt immer weiter in unseren Alltag ein. Das ist ein Fakt, den wir ohne Weiteres nicht verhindern oder unterbinden können, ohne uns von jeglicher Form der Gesellschaft mit anderen abzutrennen. Trotzdem haben viele immer das Gefühl, dass das Leben, die Vorhersagen von „Black Mirror" in Erfüllung gehen lässt. In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet. An Stellen, die er tagtäglich merkt, oder auch scheinbar verdeckt. Noch im November letzten Jahres war es kaum vorstellbar, eines Tages Preise wie beim Arbeitsspeicher zu sehen, der DRAM nutzt und dessen Preis durch eine übermäßige Nachfrage explosiv gestiegen ist. Ich möchte möglichst auch andere Produkte nennen, die monetär teurer werden, und Auswirkungen aufzeigen, auch im Zuge der Gerechtigkeit: Kommen dadurch manche Menschen nicht mehr an lebensnotwendige Produkte?
 
  	Louis Rossmann ist ein aus den USA stammender Englisch sprachiger Youtuber,  unabhängiger Elektrotechniker und Right to Repair Activist. Er postet regelmäßig über Firmen die sich gegen das Recht, gekaufte Gegenstände tatsächlich zu besitzen und auch reparieren zu dürfen, so wie im Wandel des KI Booms auch über Systematische Überwachung durch die Regierung über KI gestützte Kamerasysteme. Er weist seine Zuschauerschaft auf Probleme hin und zeigt ihnen auch wie sie alle die Welt zu einem besseren Ort machen können, in dem si z.B. bei Stadtratssitzung sich durch Kommunizieren ihrer Meinung auch zu Veränderung beisteuern können. Er stellt sich der KI gegenüber nicht grundsätzlich entgegen. Er verurteile nur das Bloße Copy-Pasten der KI Inhalte ohne seinen eigenen Intellekt zu nutzen um die Inhalte zu überdenken. Ich verfolge seinen Kanal schon über geraume Zeit. Dies hat mich maßgeblich zu meiner Themenwahl bewegt da eine zentrale Frage meinerseits ist, welche Vorteile man bei korrekter Nutzung KI Chatbots usw. tatsächlich entstehen.
+	
 
+	
 	
 	Video: https://www.youtube.com/watch?v=mD_TrRrOiZc
 	My zero tolerance line in the sand in the age of AI
@@ -330,6 +332,28 @@ Das ist ein Unterschied.
 Ich benutze KI, aber es gibt einen Unterschied zwischen KI nutzen und genau sowas zu tun.
 Und wenn ich einen Fehler mache und am Ende doch einfach etwas kopiere und einfüge,
 dann hoffe ich ehrlich, dass ihr mich darauf hinweist.
+
+
+
+
+	Erläuterung der Fragestellung
+
+	Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Als Beispiel habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun." Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
+
+	Dafür werde ich in der Arbeit mögliche Erleichterungen, aber auch Herausforderungen beleuchten und diese abschließend gegeneinander abwägen.
+
+
+
+	Gründungsmision (ofizielle Website, schon gespeichert, später Zitieren):
+
+	OpenAI wurde im Jahr 2015 als gemeinnützige Organisation gegründet. Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun.
+
+
+
+
+
+
+
 
 
 
