@@ -289,7 +289,8 @@ Textfetzen zur Überlegung
 	Aussage:
 
 
-Transkrip atogeneriet durch YouTube	
+Transkript autogeneriet durch YouTube:
+10:36 bis 11:05
 Like there's a difference
 between I go up to the smart kid in the
 class, like in fourth grade, this kid,
