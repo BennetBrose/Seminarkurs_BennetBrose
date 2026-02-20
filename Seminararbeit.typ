@@ -83,7 +83,7 @@
 // Ab hier beginnt der eigentliche Inhalt
 
 = Einleitung
-KI dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt erscheint vielen immer mehr wie eine „Black Mirror"-Episode. Dies ist eine Serie, die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen könnte. Sie beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über sein eigenes Werk verliert und es sich gegen ihn wendet.
+KI dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt erscheint vielen immer mehr wie eine „Black Mirror  #footnote(@brookerBlackMirror2016)"-Episode. Dies ist eine Serie, die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen könnte. Sie beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über sein eigenes Werk verliert und es sich gegen ihn wendet.
 
 == Vorwort
 == Erläuterung der Fragestellung
