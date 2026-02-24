@@ -96,7 +96,7 @@ Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an ei
 Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantische Tech-Konzernen schlagen kann. Amos spricht über die fetten Kühe damit meint er die Wohlhabende Schicht welche auf Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf kritisiert.#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus lässt sich die Frage aus Biblischer Sicht beleuchten
 
 == Methodisches Vorgehen
-In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet. An Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar verdeckte.
+In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, da diese aufgrund des enormen Ausbreitungsgrades des KI-Begriffs nicht in Schwarz-Weiß zu betrachten ist. Daher werde ich schrittweise einzelne Aspekte abwägen, um ein breiteres Spektrum der Anwendungsfälle abbilden zu können. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet, an Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar verdeckte.
 
 = Begriffseinordnungen
 == Begriffsbestimmung: Welche KI wird betrachtet?
