@@ -15,7 +15,7 @@
   class: "TG-J1",
   logo: image("bilder/jgdsLogo.png"),
   main-color: "#004893",
-) 
+)
 
 // Hier werden weiter globale Einstellungen vorgenommen
 #set text(lang: "de", region: "DE")
@@ -33,13 +33,13 @@
 ]
 
 #block(inset: (top: 1cm, right: 1.5cm, bottom: 2cm, left: 1.5cm))[
-  Ich versichere hiermit, dass ich die vorgelegte Seminararbeit eigenständig 
-  und ohne fremde Hilfe#footnote[Das umfasst auch KI-Werkzeuge wie Chatbots]
-  verfasst, keine anderen als die angegebenen Quellen  verwendet und die den
-  benutzten Quellen entnommenen Passagen als solche  kenntlich gemacht habe.
+  Ich versichere hiermit, dass ich die vorgelegte Seminararbeit eigenständig und ohne fremde
+  Hilfe#footnote[Das umfasst auch KI-Werkzeuge wie Chatbots] verfasst, keine anderen als die
+  angegebenen Quellen verwendet und die den benutzten Quellen entnommenen Passagen als solche
+  kenntlich gemacht habe.
 
-  Diese Seminararbeit ist in dieser oder einer ähnlichen Form in keinem anderen
-  Kurs und/oder Studiengang als Studien- oder Prüfungsleistung vorgelegt worden. 
+  Diese Seminararbeit ist in dieser oder einer ähnlichen Form in keinem anderen Kurs und/oder
+  Studiengang als Studien- oder Prüfungsleistung vorgelegt worden.
 ]
 
 #grid(
@@ -58,13 +58,13 @@
     ]
     #v(0.5cm)
     #line(length: 100%)
-  ]
+  ],
 )
 
 #pagebreak()
 
 // Verzeichnisse
-  //selbst eingefügt um die Nummerierung nicht mit Römischen Zahlen zu gestalten
+//selbst eingefügt um die Nummerierung nicht mit Römischen Zahlen zu gestalten
 #set heading(numbering: "1.")
 #outline()
 
@@ -84,19 +84,51 @@
 
 = Einleitung
 == Vorwort
-KI dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt erscheint vielen immer mehr wie eine „Black Mirror  #footnote[@brookerBlackMirror2016]"-Episode. Dies ist eine Serie, die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen könnte. Sie beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über sein eigenes Werk verliert und es sich gegen ihn wendet #footnote[vgl. @BlackMirror, Abschnitt „Handlung"].
+KI dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt erscheint vielen
+immer mehr wie eine „Black Mirror #footnote[@brookerBlackMirror2016]"-Episode. Dies ist eine Serie,
+die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen könnte. Sie
+beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über sein
+eigenes Werk verliert und es sich gegen ihn wendet #footnote[vgl. @BlackMirror, Abschnitt
+  „Handlung"].
 
-Aufgrund meines technologischen Interesses verfolge ich schon über einen längeren Zeitraum den Fortschritt in der Tech-Branche. Eine Quelle, die ich in den letzten zwei Jahren vermehrt angesteuert habe, ist der YouTube Kanal #footnote[@LouisRossmann] des US-Amerikaners Louis Rossmann. Hauptsächlich beschäftigt er sich mit dem "Right to Repair" aber angesichts der aktuellen Entwicklungen in der KI-Branche zeigt dieses Thema auch vermehrt Präsenz. Seine Inhalte haben meine Einstellung zu aktuellen fortschreiten in eine Welt, in welcher viele Produkte hinter Abomodellen versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI hat sich somit im Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung Inspiriert hat. 
+Aufgrund meines technologischen Interesses verfolge ich schon über einen längeren Zeitraum den
+Fortschritt in der Tech-Branche. Eine Quelle, die ich in den letzten zwei Jahren vermehrt
+angesteuert habe, ist der YouTube Kanal #footnote[@LouisRossmann] des US-Amerikaners Louis Rossmann.
+Hauptsächlich beschäftigt er sich mit dem "Right to Repair" aber angesichts der aktuellen
+Entwicklungen in der KI-Branche zeigt dieses Thema auch vermehrt Präsenz. Seine Inhalte haben meine
+Einstellung zu aktuellen fortschreiten in eine Welt, in welcher viele Produkte hinter Abomodellen
+versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI hat sich somit im
+Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung Inspiriert hat.
 
-Im Alltag macht man sich oft wenig Gedanken darüber welche Auswirkungen das eigene Konsumverhalten auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge dieser Arbeit auch persönlich mit den Auswirkungen meines Nutzungsverhaltens auseinandersetzen. Meine Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
+Im Alltag macht man sich oft wenig Gedanken darüber welche Auswirkungen das eigene Konsumverhalten
+auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge
+dieser Arbeit auch persönlich mit den Auswirkungen meines Nutzungsverhaltens auseinandersetzen.
+Meine Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
 
 == Erläuterung der Fragestellung
-Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Hier habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun."#footnote[@UnsereStruktur] Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise immer weiter kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
+Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel
+verdeutlichen. Hier habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige
+Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche
+allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was
+wir tun."#footnote[@UnsereStruktur] Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise
+immer weiter kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches
+Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten
+abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
-Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantische Tech-Konzernen schlagen kann. Amos spricht über die fetten Kühe damit meint er die Wohlhabende Schicht welche auf Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf kritisiert.#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus lässt sich die Frage aus Biblischer Sicht beleuchten
+Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantische Tech-Konzernen
+schlagen kann. Amos spricht über die fetten Kühe damit meint er die Wohlhabende Schicht welche auf
+Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf
+kritisiert.#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus
+lässt sich die Frage aus Biblischer Sicht beleuchten
 
 == Methodisches Vorgehen
-In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, da diese aufgrund des enormen Ausbreitungsgrades des KI-Begriffs nicht in Schwarz-Weiß zu betrachten ist. Daher werde ich schrittweise einzelne Aspekte abwägen, um ein breiteres Spektrum der Anwendungsfälle abbilden zu können. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet, an Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar verdeckte.
+In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, da diese aufgrund
+des enormen Ausbreitungsgrades des KI-Begriffs nicht in Schwarz-Weiß zu betrachten ist. Daher werde
+ich schrittweise einzelne Aspekte abwägen, um ein breiteres Spektrum der Anwendungsfälle abbilden zu
+können. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des
+bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der
+normale Bürger leidet, an Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar
+verdeckte.
 
 = Begriffseinordnungen
 == Begriffsbestimmung: Welche KI wird betrachtet?
@@ -143,4 +175,8 @@ In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen,
 
 
 // Einfügen und konfigurieren des Literaturverzeichnisses
-#bibliography("literatur/meineLiteratur.bib", style: "chicago-author-date", title: "Literaturverzeichnis")
+#bibliography(
+  "literatur/meineLiteratur.bib",
+  style: "chicago-author-date",
+  title: "Literaturverzeichnis",
+)
