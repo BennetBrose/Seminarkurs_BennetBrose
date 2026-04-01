@@ -100,10 +100,10 @@ Einstellung zu aktuellen fortschreiten in eine Welt, in welcher viele Produkte h
 versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI hat sich somit im
 Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung Inspiriert hat.
 
-Im Alltag macht man sich oft wenig Gedanken darüber welche Auswirkungen das eigene Konsumverhalten
-auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge
-dieser Arbeit auch persönlich mit den Auswirkungen meines Nutzungsverhaltens auseinandersetzen.
-Meine Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
+// Im Alltag macht man sich oft wenig Gedanken darüber welche Auswirkungen das eigene Konsumverhalten
+// auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge
+// dieser Arbeit auch persönlich mit den Auswirkungen meines Nutzungsverhaltens auseinandersetzen.
+// Meine Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
 
 == Erläuterung der Fragestellung
 Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel
