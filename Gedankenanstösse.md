@@ -281,19 +281,31 @@ Textfetzen zur Überlegung
  	KI dringt immer weiter in unseren Alltag ein. All dieser Technologische Fortschritt erscheint vielen immer mehr wie eine Blak Mirror-Episode. Dies ist eine Serie welche bei Betrachtung des Technologischen Fortschritts genau so auch heute Spielen könnte. Sie beleuchtet in fiktionalen Realitäten, eine Dystopie in welcher der Mensch, die Kontrolle über sein eigenes Werk verliert und es sich gegen ihn wendet.
 
 
-	In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet. An Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar verdeckte.
+
+In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, sondern schrittweise einzelne Aspekte abgewogen werden. Ich möchte durch das Verfolgen von Trends in der KI-Branche herausfinden, welche Aspekte des bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werden kann und wo der normale Bürger leidet. An Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar verdeckte.
+
+
 
 //Noch im November letzten Jahres war es kaum vorstellbar, eines Tages Preise wie beim Arbeitsspeicher zu sehen, der DRAM nutzt und dessen Preis durch eine übermäßige Nachfrage explosiv gestiegen ist. Ich möchte möglichst auch andere Produkte nennen, die monetär teurer werden, und Auswirkungen aufzeigen, auch im Zuge der Gerechtigkeit//
 
  	Louis Rossmann ist ein aus den USA stammender Englisch sprachiger Youtuber, unabhängiger Elektrotechniker und Right to Repair Activist. Er postet regelmäßig über Firmen die sich gegen das Recht, gekaufte Gegenstände tatsächlich zu besitzen und auch reparieren zu dürfen, so wie im Wandel des KI Booms auch über Systematische Überwachung durch die Regierung über KI gestützte Kamerasysteme. Er weist seine Zuschauerschaft auf Probleme hin und zeigt ihnen auch wie sie alle die Welt zu einem besseren Ort machen können, in dem si z.B. bei Stadtratssitzung sich durch Kommunizieren ihrer Meinung auch zu Veränderung beisteuern können. Er stellt sich der KI gegenüber nicht grundsätzlich entgegen, er verurteile nur das Bloße Copy-Pasten der KI Inhalte ohne seinen eigenen Intellekt zu nutzen um die Inhalte zu überdenken. Ich verfolge seinen Kanal schon über geraume Zeit. Dies hat mich maßgeblich zu meiner Themenwahl bewegt da eine zentrale Frage meinerseits ist, welche Vorteile man bei korrekter Nutzung KI Chatbots usw. tatsächlich entstehen.
-	
 
-	
-	
-	Video: https://www.youtube.com/watch?v=mD_TrRrOiZc
-	My zero tolerance line in the sand in the age of AI
 
-	Aussage:
+
+
+
+Video: https://www.youtube.com/watch?v=mD\_TrRrOiZc
+My zero tolerance line in the sand in the age of AI
+
+Aussage:
+
+
+
+
+
+
+
+
 
 
 Transkript autogeneriet durch YouTube:
@@ -313,8 +325,9 @@ Like there's a difference there. Like I
 use AI, but there's a difference between
 using AI and doing this. And when I make
 a mistake and I actually do wind up like
-just copying and pasting [ __ ] I
+just copying and pasting \[ \_\_ ] I
 hope you all call me out on it
+
 
 
 Sinngemäß ins Deutsche übersetzt:
@@ -341,9 +354,10 @@ dann hoffe ich ehrlich, dass ihr mich darauf hinweist.
 
 
 
-	Erläuterung der Fragestellung
 
-	Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Als Beispiel habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun." Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
+### Erläuterung der Fragestellung
+
+Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Als Beispiel habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun." Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
 	Dafür werde ich in der Arbeit mögliche Erleichterungen, aber auch Herausforderungen beleuchten und diese abschließend gegeneinander abwägen.
 
@@ -352,6 +366,45 @@ dann hoffe ich ehrlich, dass ihr mich darauf hinweist.
 	Gründungsmision (ofizielle Website, schon gespeichert, später Zitieren):
 
 	OpenAI wurde im Jahr 2015 als gemeinnützige Organisation gegründet. Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Begriffseinordnung
+
+
+
+Überlegungen aber verfehlt Thema:
+
+Wieso ist eine klare Definition über betrachtete KI-Systeme notwendig? Diese Frage lässt sich an einem anschaulichen Beispiel darstellen. Wenn man annimmt, das das betrachtete System von einer KI angetrieben wird, können wir diesen Antrieb, einem Motor gleichsetzen. Ohne Klare Definition, ist offen, ob dies ein Interner Verbrennermotor, ein Elektromotor oder sonstige Technologie beinhaltet. Außerdem unterscheiden wir die Anwendungsfelder dieser Motoren. Ein Motor kann z.B. in einem Fahrzeug oder einer Maschine genutzt werden. jeder Motor hat meist sein eigenes Einsatzgebiet.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
