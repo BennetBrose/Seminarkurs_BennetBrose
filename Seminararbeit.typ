@@ -1,5 +1,8 @@
 // Hier werden alle Packages importiert, die man verwenden möchte
 #import "@preview/bubble:0.2.2": *
+#import "@preview/acrostiche:0.7.0": *
+#import "acronyms.typ": acronyms
+#init-acronyms(acronyms)
 
 // Mit diesem Statement wird das durch ein Template das Aussehen des
 // Gesamtdokuments festgelegt
@@ -84,11 +87,11 @@
 
 = Einleitung
 == Vorwort
-KI dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt erscheint vielen
-immer mehr wie eine „Black Mirror #footnote[@brookerBlackMirror2016]"-Episode. Dies ist eine Serie,
-die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen könnte. Sie
-beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über sein
-eigenes Werk verliert und es sich gegen ihn wendet #footnote[vgl. @BlackMirror, Abschnitt
+#acr("KI") dringt immer weiter in unseren Alltag ein. All dieser technologische Fortschritt
+erscheint vielen immer mehr wie eine „Black Mirror #footnote[@brookerBlackMirror2016]"-Episode. Dies
+ist eine Serie, die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen
+könnte. Sie beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über
+sein eigenes Werk verliert und es sich gegen ihn wendet #footnote[vgl. @BlackMirror, Abschnitt
   „Handlung"].
 
 Aufgrund meines technologischen Interesses verfolge ich schon über einen längeren Zeitraum den
@@ -132,7 +135,7 @@ verdeckte.
 
 = Begriffseinordnungen
 == Begriffsbestimmung: Welche KI wird betrachtet?
-== Trainieren von LLMs
+== Trainieren von #acrpl("LLM")
 === Kosten
 === Dauer
 === Bedingungen
