@@ -152,14 +152,12 @@ aber, wozu es eingesetzt wird. Um die ethische Komplexität zu minimieren werden
 der betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert. Hauptsächlich soll
 sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, die direkt für den Alltag eine
 Rolle spielen und mit denen der allgemeine Nutzer ohne Spezialisierung umgehen kann.
-// Damit wird aber nicht ausgeschlossen, das diese nicht auch für spezifische Fachbereiche genutzt
-// wird.
 
-Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispilsweise, autonome
-Waffensystem oder medizinische Diagnosesoftware werden daher möglichst ausgeschlossen. Diese und
-weitere weisen die Gemeinsamkeit auf, das sie in geschlossenen, spezialisierten Umgebungen operieren
-und keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hingegen zeichnen
-sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
+Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise, autonome
+Waffensystem oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
+weisen die Gemeinsamkeit auf, das sie in geschlossenen, spezialisierten Umgebungen operieren und
+keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hingegen zeichnen sich
+durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 
 // #grid(
