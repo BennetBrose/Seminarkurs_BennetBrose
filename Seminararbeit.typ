@@ -146,11 +146,11 @@ erhaltenen Eingaben für explizite oder implizite Ziele ableitet, wie Ausgaben w
 Inhalte, Empfehlungen oder Entscheidungen erstellt werden, die physische oder virtuelle Umgebungen
 beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
 
-Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition welche für die Beantwortung
-der Ausgangsfrage noch eingergrenzt wird. Um die ethnische Komplexität zu minimieren werden die
-Anwendungsfelder der Betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert.
+Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition, welche für die
+Beantwortung der Ausgangsfrage noch eingrenzt wird. Um die ethische Komplexität zu minimieren werden
+die Anwendungsfelder der betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert.
 Hauptsächlich soll sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, mit denen
-der normale Bürger ohne spezialisierung umgehen kann. Entsprechen lassen sich folgende
+der normale Bürger ohne Spezialisierung umgehen kann. Entsprechend lassen sich folgende
 Systembeispiele nennen:
 
 
