@@ -147,13 +147,44 @@ Inhalte, Empfehlungen oder Entscheidungen erstellt werden, die physische oder vi
 beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
 
 Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition welche für die Beantwortung
-der Ausgangsfrage noch eingergrenzt wird. Um die ethnische Komplexität zu minimieren werden die Anwendungsfelder der Betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert. Hauptsächlich soll sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, mit denen der normale Bürger ohne spezialisierung umgehen kann. Entsprechen lassen sich folgende Systembeispiele nennen:
-#block[
-- #acrpl("LLM") 
-  - ChatGPT
-  - Claude
-  - uvm.
-]
+der Ausgangsfrage noch eingergrenzt wird. Um die ethnische Komplexität zu minimieren werden die
+Anwendungsfelder der Betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert.
+Hauptsächlich soll sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, mit denen
+der normale Bürger ohne spezialisierung umgehen kann. Entsprechen lassen sich folgende
+Systembeispiele nennen:
+
+
+#grid(
+  columns: (1fr, 1fr),
+  [
+    #align(center)[*Beinhaltete Systeme*]
+
+    #block[
+      - #acrpl("LLM")
+        - ChatGPT
+        - Claude
+        - Gemini
+      - Bildgeneratoren
+        - Midjourney
+        - Stable Diffusion
+      - Empfehlungsalgorithmen
+        - YouTube
+        - Spotify
+        - Netflix
+      - KI-gestützte Suchmaschinen
+        - Google Search (KI-Zusammenfassungen)
+        - Perplexity AI
+      - Sprachassistenten
+        - Siri
+        - Alexa
+        - Google Assistant
+    ]
+
+  ],
+  [
+    #align(center)[*Excludierte Systeme*]
+  ],
+)
 
 == Trainieren von LLMs
 === Kosten
