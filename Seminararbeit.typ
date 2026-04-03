@@ -80,6 +80,7 @@
   title: [Tabellenverzeichnis],
   target: figure.where(kind: table),
 )
+#print-index()
 
 #pagebreak()
 
@@ -134,8 +135,15 @@ normale Bürger leidet, an Stellen, welche er tagtäglich zu spüren bekommt, od
 verdeckte.
 
 = Begriffseinordnungen
+
+„KI-System“ ein maschinengestütztes System, das für einen in unterschiedlichem Grade autonomen
+Betrieb ausgelegt ist und das nach seiner Betriebsaufnahme anpassungsfähig sein kann und das aus den
+erhaltenen Eingaben für explizite oder implizite Ziele ableitet, wie Ausgaben wie etwa Vorhersagen,
+Inhalte, Empfehlungen oder Entscheidungen erstellt werden, die physische oder virtuelle Umgebungen
+beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
+
 == Begriffsbestimmung: Welche KI wird betrachtet?
-== Trainieren von #acrpl("LLM")
+== Trainieren von LLMs
 === Kosten
 === Dauer
 === Bedingungen
