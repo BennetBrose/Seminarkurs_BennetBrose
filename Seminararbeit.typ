@@ -147,44 +147,52 @@ Inhalte, Empfehlungen oder Entscheidungen erstellt werden, die physische oder vi
 beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
 
 Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition, welche für die
-Beantwortung der Ausgangsfrage noch eingrenzt wird. Um die ethische Komplexität zu minimieren werden
-die Anwendungsfelder der betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert.
-Hauptsächlich soll sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, mit denen
-der normale Bürger ohne Spezialisierung umgehen kann. Entsprechend lassen sich folgende
-Systembeispiele nennen:
+Beantwortung der Ausgangsfrage noch eingrenzt wird. Sie beschreibt, was ein KI-System ist, nicht
+aber, wozu es eingesetzt wird. Um die ethische Komplexität zu minimieren werden die Anwendungsfelder
+der betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert. Hauptsächlich soll
+sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, die direkt für den Alltag eine
+Rolle spielen und mit denen der allgemeine Nutzer ohne Spezialisierung umgehen kann.
+// Damit wird aber nicht ausgeschlossen, das diese nicht auch für spezifische Fachbereiche genutzt
+// wird.
+
+Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispilsweise, autonome
+Waffensystem oder medizinische Diagnosesoftware werden daher möglichst ausgeschlossen. Diese und
+weitere weisen die Gemeinsamkeit auf, das sie in geschlossenen, spezialisierten Umgebungen operieren
+und keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hingegen zeichnen
+sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 
-#grid(
-  columns: (1fr, 1fr),
-  [
-    #align(center)[*Beinhaltete Systeme*]
+// #grid(
+//   columns: (1fr, 1fr),
+//   [
+//     #align(center)[*Beinhaltete Systeme*]
 
-    #block[
-      - #acrpl("LLM")
-        - ChatGPT
-        - Claude
-        - Gemini
-      - Bildgeneratoren
-        - Midjourney
-        - Stable Diffusion
-      - Empfehlungsalgorithmen
-        - YouTube
-        - Spotify
-        - Netflix
-      - KI-gestützte Suchmaschinen
-        - Google Search (KI-Zusammenfassungen)
-        - Perplexity AI
-      - Sprachassistenten
-        - Siri
-        - Alexa
-        - Google Assistant
-    ]
+//     #block[
+//       - #acrpl("LLM")
+//         - ChatGPT
+//         - Claude
+//         - Gemini
+//       - Bildgeneratoren
+//         - Midjourney
+//         - Stable Diffusion
+//       - Empfehlungsalgorithmen
+//         - YouTube
+//         - Spotify
+//         - Netflix
+//       - KI-gestützte Suchmaschinen
+//         - Google Search (KI-Zusammenfassungen)
+//         - Perplexity AI
+//       - Sprachassistenten
+//         - Siri
+//         - Alexa
+//         - Google Assistant
+//     ]
 
-  ],
-  [
-    #align(center)[*Excludierte Systeme*]
-  ],
-)
+//   ],
+//   [
+//     #align(center)[*Excludierte Systeme*]
+//   ],
+// )
 
 == Trainieren von LLMs
 === Kosten
