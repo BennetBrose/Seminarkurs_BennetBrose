@@ -153,6 +153,12 @@ der betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert.
 sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, die direkt für den Alltag eine
 Rolle spielen und mit denen der allgemeine Nutzer ohne Spezialisierung umgehen kann.
 
+Beispiel für solche Systeme finden sich in unterschiedlichen Bereichen des Alltags. Weit verbreitet
+sind textbasierte Systeme wie ChatGPT oder Claude, welche zur Informationssuche oder Texterstellung
+genutzt werden. Auch Bildgeneratoren wie Midjourney erfüllen die geforderten Ramenbedingungen.
+Empehlungsalgorithmen wie etwa auf Platformen wie YouTube oder Spotify so wie Sprachassistenten
+beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
+
 Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise, autonome
 Waffensystem oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
 weisen die Gemeinsamkeit auf, das sie in geschlossenen, spezialisierten Umgebungen operieren und
