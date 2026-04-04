@@ -176,7 +176,8 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 ) <hierarchie_teilbereiche>
 #v(-0.5em)
 
-Quelle: Eigene Darstellung, angelehnt an Definitionen#footnote[vgl. @DeepLearningVs]
+#text(size: 0.9em)[Eigene Darstellung, angelehnt an#footnote[vgl. @DeepLearningVs Absazt Was ist-
+    Deeplearning, Machinelearning] .]
 
 #acrpl("LLM") wie jene von OpenAI basieren auf sogenannten Neuronalen Netzen und der
 Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
