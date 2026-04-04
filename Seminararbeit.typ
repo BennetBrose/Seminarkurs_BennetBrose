@@ -169,6 +169,14 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 == Trainieren von LLMs
 
+#figure(
+  {
+    image("grafiken/ki_hirarchie.png", width: 100%)
+  },
+  caption: [Hierarchie der KI-Teilbereiche #footnote[vgl. @DeepLearningVs]],
+) <ki_hierarchie>
+
+
 #acrpl("LLM") wie jene von OpenAI basieren auf sogenanten Neuronalen Netzen.
 === Kosten
 === Dauer
