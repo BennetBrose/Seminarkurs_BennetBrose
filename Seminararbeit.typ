@@ -168,6 +168,8 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 
 == Trainieren von LLMs
+
+#acrpl("LLM") wie jene von OpenAI basieren auf sogenanten Neuronalen Netzen.
 === Kosten
 === Dauer
 === Bedingungen
