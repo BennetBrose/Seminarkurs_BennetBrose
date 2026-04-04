@@ -181,8 +181,14 @@ Quelle: Eigene Darstellung, angelehnt an Definitionen#footnote[vgl. @DeepLearnin
 #acrpl("LLM") wie jene von OpenAI basieren auf sogenannten Neuronalen Netzen und der
 Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
 besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien, darunter auch das
-#acr("ML"). Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
+*#acr("ML")*. Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
 effektiv Vorhersagen oder Entscheidungen treffen zu können#footnote[vgl. @DeepLearningVs].
+
+Diesem Zweig der Forschung entspringt auch das *#acr("DL")*. Verwendet werden hier wie man am Namen
+ableiten kann, tiefe, mehrschichtige neuronalen Netze, welche darauf trainiert werden, in sehr
+großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
+  Absatz "Deep Learning"].
+
 
 === Kosten
 === Dauer
