@@ -169,7 +169,7 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 == Trainieren von LLMs
 
-#v(0.5em)           
+#v(0.5em)
 #figure(
   image("grafiken/ki_hierarchie.png", width: 100%),
   caption: [Hierarchie der KI-Teilbereiche],
@@ -178,11 +178,11 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 Quelle: Eigene Darstellung, angelehnt an Definitionen#footnote[vgl. @DeepLearningVs]
 
-#acrpl("LLM") wie jene von OpenAI basieren auf sogenanten Neuronalen Netzen und der
-Transformer-Architektur. Wie gut in der stark herruntergebrochenen @hierarchie_teilbereiche zu
-erkennen, besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien, darunter
-auch das #acr("ML"). Dieser Zweig der KI erfordert einen großen Datensatz an Strukturierten Daten um
-effektiv Vorhersagen oder Entscheidungen zu treffen #footnote[vgl. @DeepLearningVs].
+#acrpl("LLM") wie jene von OpenAI basieren auf sogenannten Neuronalen Netzen und der
+Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
+besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien, darunter auch das
+#acr("ML"). Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
+effektiv Vorhersagen oder Entscheidungen treffen zu können#footnote[vgl. @DeepLearningVs].
 
 === Kosten
 === Dauer
