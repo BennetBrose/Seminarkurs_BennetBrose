@@ -149,54 +149,23 @@ beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
 Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition, welche für die
 Beantwortung der Ausgangsfrage noch eingrenzt wird. Sie beschreibt, was ein KI-System ist, nicht
 aber, wozu es eingesetzt wird. Um die ethische Komplexität zu minimieren werden die Anwendungsfelder
-der betrachteten KI-Systemen bezüglich deren Zielgruppe sortiert und gefiltert. Hauptsächlich soll
+der betrachteten KI-Systeme bezüglich deren Zielgruppe sortiert und gefiltert. Hauptsächlich soll
 sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, die direkt für den Alltag eine
 Rolle spielen und mit denen der allgemeine Nutzer ohne Spezialisierung umgehen kann.
 
 Beispiel für solche Systeme finden sich in unterschiedlichen Bereichen des Alltags. Weit verbreitet
 sind textbasierte Systeme wie ChatGPT oder Claude, welche zur Informationssuche oder Texterstellung
-genutzt werden. Auch Bildgeneratoren wie Midjourney erfüllen die geforderten Ramenbedingungen.
-Empehlungsalgorithmen wie etwa auf Platformen wie YouTube oder Spotify so wie Sprachassistenten
+genutzt werden. Auch Bildgeneratoren wie Midjourney erfüllen die geforderten Rahmenbedingungen.
+Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify so wie Sprachassistenten
 beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 
 Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise, autonome
-Waffensystem oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
-weisen die Gemeinsamkeit auf, das sie in geschlossenen, spezialisierten Umgebungen operieren und
+Waffensysteme oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
+weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen operieren und
 keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hingegen zeichnen sich
 durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 
-// #grid(
-//   columns: (1fr, 1fr),
-//   [
-//     #align(center)[*Beinhaltete Systeme*]
-
-//     #block[
-//       - #acrpl("LLM")
-//         - ChatGPT
-//         - Claude
-//         - Gemini
-//       - Bildgeneratoren
-//         - Midjourney
-//         - Stable Diffusion
-//       - Empfehlungsalgorithmen
-//         - YouTube
-//         - Spotify
-//         - Netflix
-//       - KI-gestützte Suchmaschinen
-//         - Google Search (KI-Zusammenfassungen)
-//         - Perplexity AI
-//       - Sprachassistenten
-//         - Siri
-//         - Alexa
-//         - Google Assistant
-//     ]
-
-//   ],
-//   [
-//     #align(center)[*Excludierte Systeme*]
-//   ],
-// )
 
 == Trainieren von LLMs
 === Kosten
