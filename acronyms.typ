@@ -4,6 +4,7 @@
   DL: ("Deep Learning", none),
   ML: "Machine Learning",
   KNN: ("künstliches Neuronales Netz", "künstliche Neuronale Netze"),
+  KN: ("künstliches Neuron", "künstliche Neuronen"),
   GPT: ("Generative Pretrained Transformer", "Generative Pretrained Transformers"),
   RLHF: ("Reinforcement Learning from Human Feedback", none),
   EU: ("Europäische Union", none),

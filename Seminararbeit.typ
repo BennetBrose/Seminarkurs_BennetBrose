@@ -167,7 +167,7 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 
 
-== Was sind LLMs
+== Was sind LLMs <was_sind_llms>
 
 #v(0.5em)
 #figure(
@@ -197,8 +197,14 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. 
   caption: [Künstliches Neuron],
 ) <kuenstliches_neuron>
 #v(-0.5em)
-#text(size: 0.9em)[Eigene Bearbeitung der Originaldarstellung#footnote[vgl. @ArtificialNeuronModelDeutschpng
-    CC BY-SA 3.0] .]
+#text(size: 0.9em)[Eigene Bearbeitung der Originaldarstellung#footnote[vgl.
+    @ArtificialNeuronModelDeutschpng CC BY-SA 3.0] .]
+
+In @was_sind_llms Wurden mehrmals #acrpl("KNN") als fundamentale Technologie für KI erwähnt.
+Aufgebaut sind diese Netze aus viele einzelnen #acrpl("KN"), in @kuenstliches_neuron vereinfacht
+dargestellt. Sie sind im Grunde genommen mathematische Funtionen welche die Arbeitsweise der
+Neutronen des Menschlichen Hirns nachahmen sollen, daher auch deren Name#footnote[vgl
+  @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)].
 == Trainieren von LLMs
 === Kosten
 === Dauer
