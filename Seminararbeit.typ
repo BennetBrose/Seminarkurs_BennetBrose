@@ -191,8 +191,14 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. 
   Absatz "Deep Learning"].
 
 == Künstliche Neuronale Netze
-
-
+#v(0.5em)
+#figure(
+  image("grafiken/künstliches_neuron.drawio.png", width: 88%),
+  caption: [Künstliches Neuron],
+) <kuenstliches_neuron>
+#v(-0.5em)
+#text(size: 0.9em)[Eigene Bearbeitung der Originaldarstellung#footnote[vgl. @ArtificialNeuronModelDeutschpng
+    CC BY-SA 3.0] .]
 == Trainieren von LLMs
 === Kosten
 === Dauer
