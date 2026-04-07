@@ -171,7 +171,7 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 #v(0.5em)
 #figure(
-  image("grafiken/ki_hierarchie.png", width: 100%),
+  image("grafiken/ki_hierarchie.drawio.png", width: 100%),
   caption: [Hierarchie der KI-Teilbereiche],
 ) <hierarchie_teilbereiche>
 #v(-0.5em)
@@ -190,7 +190,7 @@ ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert
 großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
   Absatz "Deep Learning"].
 
-== Neuronale Netze
+== Künstliche Neuronale Netze
 
 
 == Trainieren von LLMs
