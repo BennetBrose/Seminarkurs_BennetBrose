@@ -25,7 +25,7 @@
 #set figure.caption(position: bottom)
 #show figure.caption: it => [
   #set text(size: 0.75em)
-  #it.supplement #it.numbering - #it.body
+  #it.supplement  #context it.counter.display(it.numbering) - #it.body
 ]
 
 // Selbstständigkeiterklärung
