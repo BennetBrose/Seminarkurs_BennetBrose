@@ -167,7 +167,7 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 
 
-== Trainieren von LLMs
+== Was sind LLMs
 
 #v(0.5em)
 #figure(
@@ -186,11 +186,14 @@ besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien,
 effektiv Vorhersagen oder Entscheidungen treffen zu können#footnote[vgl. @DeepLearningVs].
 
 Diesem Zweig der Forschung entspringt auch das *#acr("DL")*. Verwendet werden hier wie man am Namen
-ableiten kann, tiefe, mehrschichtige neuronalen Netze, welche darauf trainiert werden, in sehr
+ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert werden, in sehr
 großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
   Absatz "Deep Learning"].
 
+== Neuronale Netze
 
+
+== Trainieren von LLMs
 === Kosten
 === Dauer
 === Bedingungen
