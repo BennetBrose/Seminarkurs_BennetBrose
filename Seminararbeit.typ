@@ -202,9 +202,16 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. 
 
 In @was_sind_llms wurden mehrmals #acrpl("KNN") als fundamentale Technologie für KI erwähnt.
 Aufgebaut sind diese Netze aus vielen einzelnen #acrpl("KN"), in @kuenstliches_neuron vereinfacht
-dargestellt. Sie sind im Grunde genommen mathematische Funktionen, welche die Arbeitsweise der
-Neuronen des menschlichen Gehirns nachahmen sollen, daher auch deren Name#footnote[vgl.
+dargestellt. Sie sind im Grunde genommen mathematische Funktionen, die vom Prinzip biologischer
+Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name#footnote[vgl.
   @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)].
+
+Das KN in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in Abschnitte
+einteilen.
+
+Der erste ist die Eingabe Schicht, diese kann beliebig viele Eingabewerte wie Pixel eines Bildes
+oder Wörter eines Textes entgegennehmen.
+
 == Trainieren von LLMs
 === Kosten
 === Dauer
