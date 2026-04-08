@@ -100,11 +100,11 @@ Fortschritt in der Tech-Branche. Eine Quelle, die ich in den letzten zwei Jahren
 angesteuert habe, ist der YouTube Kanal #footnote[@LouisRossmann] des US-Amerikaners Louis Rossmann.
 Hauptsächlich beschäftigt er sich mit dem "Right to Repair" aber angesichts der aktuellen
 Entwicklungen in der KI-Branche zeigt dieses Thema auch vermehrt Präsenz. Seine Inhalte haben meine
-Einstellung zu aktuellen fortschreiten in eine Welt, in welcher viele Produkte hinter Abomodellen
+Einstellung zu aktuellem Fortschreiten in eine Welt, in welcher viele Produkte hinter Abomodellen
 versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI hat sich somit im
-Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung Inspiriert hat.
+Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung inspiriert hat.
 
-// Im Alltag macht man sich oft wenig Gedanken darüber welche Auswirkungen das eigene Konsumverhalten
+// Im Alltag macht man sich oft wenig Gedanken darüber, welche Auswirkungen das eigene Konsumverhalten
 // auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge
 // dieser Arbeit auch persönlich mit den Auswirkungen meines Nutzungsverhaltens auseinandersetzen.
 // Meine Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
@@ -119,11 +119,11 @@ immer weiter kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, 
 Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten
 abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
-Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantische Tech-Konzernen
-schlagen kann. Amos spricht über die fetten Kühe damit meint er die Wohlhabende Schicht welche auf
+Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantischen Tech-Konzernen
+schlagen kann. Amos spricht über die fetten Kühe. Damit meint er die wohlhabende Schicht welche, auf
 Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf
 kritisiert.#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus
-lässt sich die Frage aus Biblischer Sicht beleuchten
+lässt sich die Frage aus biblischer Sicht beleuchten
 
 == Methodisches Vorgehen
 In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, da diese aufgrund
@@ -147,16 +147,17 @@ Inhalte, Empfehlungen oder Entscheidungen erstellt werden, die physische oder vi
 beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
 
 Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition, welche für die
-Beantwortung der Ausgangsfrage noch eingrenzt wird. Sie beschreibt, was ein KI-System ist, nicht
-aber, wozu es eingesetzt wird. Um die ethische Komplexität zu minimieren werden die Anwendungsfelder
-der betrachteten KI-Systeme bezüglich deren Zielgruppe sortiert und gefiltert. Hauptsächlich soll
-sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, die direkt für den Alltag eine
-Rolle spielen und mit denen der allgemeine Nutzer ohne Spezialisierung umgehen kann.
+Beantwortung der Ausgangsfrage noch eingegrenzt wird. Sie beschreibt, was ein KI-System ist, nicht
+aber, wozu es eingesetzt wird. Um die ethische Komplexität zu minimieren, werden die
+Anwendungsfelder der betrachteten KI-Systeme bezüglich deren Zielgruppe sortiert und gefiltert.
+Hauptsächlich soll sich mit solchen beschäftigt werden, welche Anwendungsfelder bieten, die direkt
+für den Alltag eine Rolle spielen und mit denen der allgemeine Nutzer ohne Spezialisierung umgehen
+kann.
 
-Beispiel für solche Systeme finden sich in unterschiedlichen Bereichen des Alltags. Weit verbreitet
+Beispiele für solche Systeme finden sich in unterschiedlichen Bereichen des Alltags. Weit verbreitet
 sind textbasierte Systeme wie ChatGPT oder Claude, welche zur Informationssuche oder Texterstellung
 genutzt werden. Auch Bildgeneratoren wie Midjourney erfüllen die geforderten Rahmenbedingungen.
-Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify so wie Sprachassistenten
+Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify sowie Sprachassistenten
 beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 
 Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise, autonome
@@ -209,22 +210,21 @@ Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name#footnot
 Das KN in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in Abschnitte
 einteilen.
 
-Der erste ist die Eingabe Schicht, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
+Der erste ist die Eingabeschicht, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
 entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes.
 
 Jeder Eingabewert wird danach mit festgelegten Gewichtungen in seinem Einfluss auf den Ausgabewert
-verminder oder bestärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16 1.2.1 Das
+vermindert oder bestärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16 1.2.1 Das
   Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
 
-In der Übertragungsfunktion werden schließlich die Ergebnisse aller multiplikationen des vorherigen
-Abschnittes summiert, mathematishc dargestellt als $sum_(i=1)^(n) x_i dot w_i$
+In der Übertragungsfunktion werden schließlich die Ergebnisse aller Multiplikationen des vorherigen
+Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
-Diese Summe und ein Schwellenwert wird zum schluss in die Aktivierungsfunktion $f$ eingesetzt um die
-Ausgangswerte zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt.
-Der Ausgang sagt aus, wie stark das Neuron "feuert",
+Diese Summe wird zum Schluss in die Aktivierungsfunktion $f$ eingesetzt, um den Ausgangswert $y$ zu
+erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt.
 
-Die Ausgänge eines einzelnen KNs können an Eingänge weiterer KNs geschalten werden um so große Netze
-zu bilden.
+Die Ausgänge eines einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
+Netze zu bilden.
 == Trainieren von LLMs
 === Kosten
 === Dauer
