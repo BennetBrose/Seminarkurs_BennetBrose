@@ -221,7 +221,7 @@ In der Übertragungsfunktion werden schließlich die Ergebnisse aller Multiplika
 Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
 Diese Summe wird zum Schluss in die Aktivierungsfunktion $f$ eingesetzt, um den Ausgangswert $y$ zu
-erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt.
+erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt#footnote[vgl. @onlineKuenstlicheNeuronaleNetze2025].
 
 Die Ausgänge eines einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
 Netze zu bilden.
