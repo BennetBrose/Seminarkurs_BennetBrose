@@ -25,7 +25,7 @@
 #set figure.caption(position: bottom)
 #show figure.caption: it => [
   #set text(size: 0.75em)
-  #it.supplement  #context it.counter.display(it.numbering) - #it.body
+  #it.supplement #context it.counter.display(it.numbering) - #it.body
 ]
 
 // Selbstständigkeiterklärung
@@ -200,10 +200,10 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. 
 #text(size: 0.9em)[Eigene Bearbeitung der Originaldarstellung#footnote[vgl.
     @ArtificialNeuronModelDeutschpng CC BY-SA 3.0] .]
 
-In @was_sind_llms Wurden mehrmals #acrpl("KNN") als fundamentale Technologie für KI erwähnt.
-Aufgebaut sind diese Netze aus viele einzelnen #acrpl("KN"), in @kuenstliches_neuron vereinfacht
-dargestellt. Sie sind im Grunde genommen mathematische Funtionen welche die Arbeitsweise der
-Neutronen des Menschlichen Hirns nachahmen sollen, daher auch deren Name#footnote[vgl
+In @was_sind_llms wurden mehrmals #acrpl("KNN") als fundamentale Technologie für KI erwähnt.
+Aufgebaut sind diese Netze aus vielen einzelnen #acrpl("KN"), in @kuenstliches_neuron vereinfacht
+dargestellt. Sie sind im Grunde genommen mathematische Funktionen, welche die Arbeitsweise der
+Neuronen des menschlichen Gehirns nachahmen sollen, daher auch deren Name#footnote[vgl.
   @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)].
 == Trainieren von LLMs
 === Kosten
