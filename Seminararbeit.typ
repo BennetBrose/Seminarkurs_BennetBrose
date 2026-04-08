@@ -209,8 +209,15 @@ Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name#footnot
 Das KN in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in Abschnitte
 einteilen.
 
-Der erste ist die Eingabe Schicht, diese kann beliebig viele Eingabewerte wie Pixel eines Bildes
-oder Wörter eines Textes entgegennehmen.
+Der erste ist die Eingabe Schicht, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
+entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes.
+
+Jeder Eingabewert wird danach mit festgelegten Gewichtungen in seinem Einfluss auf den Ausgabewert
+verminder oder bestärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16 1.2.1 Das
+  Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
+
+In der Übertragungsfunktion werden schließlich die Ergebnisse aller miltiplikationen des vorherigen
+Abschnittes summiert, mathematishc dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
 == Trainieren von LLMs
 === Kosten
