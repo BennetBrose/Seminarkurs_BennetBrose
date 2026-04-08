@@ -216,9 +216,15 @@ Jeder Eingabewert wird danach mit festgelegten Gewichtungen in seinem Einfluss a
 verminder oder bestärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16 1.2.1 Das
   Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
 
-In der Übertragungsfunktion werden schließlich die Ergebnisse aller miltiplikationen des vorherigen
+In der Übertragungsfunktion werden schließlich die Ergebnisse aller multiplikationen des vorherigen
 Abschnittes summiert, mathematishc dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
+Diese Summe und ein Schwellenwert wird zum schluss in die Aktivierungsfunktion $f$ eingesetzt um die
+Ausgangswerte zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt.
+Der Ausgang sagt aus, wie stark das Neuron "feuert",
+
+Die Ausgänge eines einzelnen KNs können an Eingänge weiterer KNs geschalten werden um so große Netze
+zu bilden.
 == Trainieren von LLMs
 === Kosten
 === Dauer
