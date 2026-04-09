@@ -217,15 +217,28 @@ Jeder Eingabewert wird danach mit festgelegten *Gewichtungen* in seinem Einfluss
 vermindert oder verstärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
   Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
 
-In der *Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des vorherigen
-Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
+In der *Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des
+vorherigen Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
-Diese Summe wird zum Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$ zu
-erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt#footnote[vgl. @onlineKuenstlicheNeuronaleNetze2025].
+Diese Summe wird zum Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$
+zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt#footnote[vgl.
+  @onlineKuenstlicheNeuronaleNetze2025].
 
 Die Ausgänge mehrerer einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
 Netze zu bilden.
+
+
+
 == Trainieren von LLMs
+
+Die KNNs haben jetzt sehr viele Gewichtungen welche vor dem Training mit zufälligen Werten
+festgelegt werden.
+
+Die Frage ist jetzt, warum muss das Netz Trainiert werden? Das lässt sich an einem Beispiel
+verdeutlichen. Angenommen man gibt an die Eingänge des Netzes die Pixelwerte eines Hundebildes. Am
+Ausgang erwartet man eine eins für Hund. Mit den zufällig generierten Gewichtungen erhält man aber
+eben nicht die eins. Deshalb muss das Netzt Trainiert werden.
+
 === Kosten
 === Dauer
 === Bedingungen
