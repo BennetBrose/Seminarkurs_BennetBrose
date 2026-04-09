@@ -242,7 +242,11 @@ eben nicht die eins. Deshalb muss das Netzt Trainiert werden.
 Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
 Nach dem Anlegen eines Datensatzes wird verteinfacht gesagt über eine sogenannte Fehlerfunktion
 berrechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
-Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024 Abschnitt: Wie funktionieren künstliche neuronale Netze?].
+Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze S.35, Fehlerrückführung].
+
+Nach dem Trainig sollte es möglich sein, ein belibiges Hundebild am Eingang anzulegen und mehr oder
+weniger genau an der eins für Hund am Ausgang zu gelangen.
+
 
 
 === Kosten
