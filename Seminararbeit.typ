@@ -239,6 +239,12 @@ verdeutlichen. Angenommen man gibt an die Eingänge des Netzes die Pixelwerte ei
 Ausgang erwartet man eine eins für Hund. Mit den zufällig generierten Gewichtungen erhält man aber
 eben nicht die eins. Deshalb muss das Netzt Trainiert werden.
 
+Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
+Nach dem Anlegen eines Datensatzes wird verteinfacht gesagt über eine sogenannte Fehlerfunktion
+berrechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
+Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024 Abschnitt: Wie funktionieren künstliche neuronale Netze?].
+
+
 === Kosten
 === Dauer
 === Bedingungen
