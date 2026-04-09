@@ -233,7 +233,7 @@ Netze zu bilden.
 == Trainieren von künstlichen neuronalen Netzen
 
 Die KNNs haben jetzt sehr viele Gewichtungen welche vor dem Training mit zufälligen Werten
-festgelegt werden.
+festgelegt werden#footnote[vgl. @loockNeuralNetworksBasis2025].
 
 Die Frage ist jetzt, warum muss das Netz Trainiert werden? Das lässt sich an einem Beispiel
 verdeutlichen. Angenommen man gibt an die Eingänge des Netzes die Pixelwerte eines Hundebildes. Am
@@ -256,7 +256,14 @@ die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen#footnote[vgl.
 
 Dies benötigt allerdings je komplexer das Netz ist, immer mehr Durchläufe.
 
+Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier ist der Eingabe und Ausgabewert
+bekannt, nur der Weg dahin muss gefunden werden#footnote[vgl. @Kriesel2007NeuralNetworks S.55,
+  Abschnitt 4.1.3].
 
+Dies ist nur eins von mehreren Arten des Lernens. Die andern basieren aber genau so auf dem Prinzip,
+der Teilung zwischen Lern- und Abfrage-Modus#footnote[vgl. @BrockhausNeuronaleNetze]. Überwachtes
+Lernen als Beispiel zeigt gut, das Trainieren von immer größeren Systemen auf grund von Zyklischer
+Optimierung des Systems sehr viele Rechenrecourcen und somit Energie benötigt.
 
 === Kosten
 === Dauer
