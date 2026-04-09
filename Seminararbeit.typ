@@ -222,14 +222,15 @@ vorherigen Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i
 
 Diese Summe wird zum Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$
 zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt#footnote[vgl.
-  @onlineKuenstlicheNeuronaleNetze2025].
+  @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S.23, Die
+  Transferfunktionen].
 
 Die Ausgänge mehrerer einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
 Netze zu bilden.
 
 
 
-== Trainieren von LLMs
+== Trainieren von künstlichen neuronalen Netzen
 
 Die KNNs haben jetzt sehr viele Gewichtungen welche vor dem Training mit zufälligen Werten
 festgelegt werden.
@@ -242,10 +243,18 @@ eben nicht die eins. Deshalb muss das Netzt Trainiert werden.
 Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
 Nach dem Anlegen eines Datensatzes wird verteinfacht gesagt über eine sogenannte Fehlerfunktion
 berrechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
-Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze S.35, Fehlerrückführung].
+Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze
+  S.35, Fehlerrückführung].
 
 Nach dem Trainig sollte es möglich sein, ein belibiges Hundebild am Eingang anzulegen und mehr oder
 weniger genau an der eins für Hund am Ausgang zu gelangen.
+
+In Mehrschichtigen Netzen ist es ohne weiteres schwierig, herrauszufinden wo die Quelle des
+resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backporpagation) um Mathematisch
+die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen#footnote[vgl.
+  @jornfischerGrundlagenNeuronaleNetze S.38, Gewichtsänderung versteckte Schicht].
+
+Dies benötigt allerdings je komplexer das Netz ist, immer mehr Durchläufe.
 
 
 
