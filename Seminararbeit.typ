@@ -232,38 +232,38 @@ Netze zu bilden.
 
 == Trainieren von künstlichen neuronalen Netzen
 
-Die KNNs haben jetzt sehr viele Gewichtungen welche vor dem Training mit zufälligen Werten
+Die KNNs haben jetzt sehr viele Gewichtungen, welche vor dem Training mit zufälligen Werten
 festgelegt werden#footnote[vgl. @loockNeuralNetworksBasis2025].
 
-Die Frage ist jetzt, warum muss das Netz Trainiert werden? Das lässt sich an einem Beispiel
-verdeutlichen. Angenommen man gibt an die Eingänge des Netzes die Pixelwerte eines Hundebildes. Am
-Ausgang erwartet man eine eins für Hund. Mit den zufällig generierten Gewichtungen erhält man aber
-eben nicht die eins. Deshalb muss das Netzt Trainiert werden.
+Die Frage ist jetzt: Warum muss das Netz trainiert werden? Das lässt sich an einem Beispiel
+verdeutlichen. Angenommen, man gibt an die Eingänge des Netzes die Pixelwerte eines Hundebildes. Am
+Ausgang erwartet man eine Eins für *Hund*. Mit den zufällig generierten Gewichtungen erhält man aber
+einen Zufälligen Wert und nicht die erwartete *Eins*. Deshalb muss das Netz Trainiert werden.
 
 Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
-Nach dem Anlegen eines Datensatzes wird verteinfacht gesagt über eine sogenannte Fehlerfunktion
+Nach dem Anlegen eines Datensatzes wird vereinfacht gesagt über eine sogenannte Fehlerfunktion
 berrechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
 Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze
   S.35, Fehlerrückführung].
 
-Nach dem Trainig sollte es möglich sein, ein belibiges Hundebild am Eingang anzulegen und mehr oder
-weniger genau an der eins für Hund am Ausgang zu gelangen.
+Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
+oder weniger genau an der *Eins* für Hund am Ausgang zu gelangen.
 
-In Mehrschichtigen Netzen ist es ohne weiteres schwierig, herrauszufinden wo die Quelle des
-resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backporpagation) um Mathematisch
-die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen#footnote[vgl.
+In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden wo die Quelle des
+resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
+mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen#footnote[vgl.
   @jornfischerGrundlagenNeuronaleNetze S.38, Gewichtsänderung versteckte Schicht].
 
-Dies benötigt allerdings je komplexer das Netz ist, immer mehr Durchläufe.
+Dies benötigt allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
 
-Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier ist der Eingabe und Ausgabewert
+Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und Ausgabewert
 bekannt, nur der Weg dahin muss gefunden werden#footnote[vgl. @Kriesel2007NeuralNetworks S.55,
   Abschnitt 4.1.3].
 
-Dies ist nur eins von mehreren Arten des Lernens. Die andern basieren aber genau so auf dem Prinzip,
+Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber genauso auf dem Prinzip,
 der Teilung zwischen Lern- und Abfrage-Modus#footnote[vgl. @BrockhausNeuronaleNetze]. Überwachtes
-Lernen als Beispiel zeigt gut, das Trainieren von immer größeren Systemen auf grund von Zyklischer
-Optimierung des Systems sehr viele Rechenrecourcen und somit Energie benötigt.
+Lernen als Beispiel zeigt gut, das Trainieren von immer größeren Systemen auf Grund von zyklischer
+Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
 === Kosten
 === Dauer
