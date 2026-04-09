@@ -210,20 +210,20 @@ Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name#footnot
 Das KN in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in Abschnitte
 einteilen.
 
-Der erste ist die Eingabeschicht, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
+Der erste ist die *Eingabeschicht*, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
 entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes.
 
-Jeder Eingabewert wird danach mit festgelegten Gewichtungen in seinem Einfluss auf den Ausgabewert
-vermindert oder bestärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16 1.2.1 Das
+Jeder Eingabewert wird danach mit festgelegten *Gewichtungen* in seinem Einfluss auf den Ausgabewert
+vermindert oder verstärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
   Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
 
-In der Übertragungsfunktion werden schließlich die Ergebnisse aller Multiplikationen des vorherigen
+In der *Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des vorherigen
 Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
-Diese Summe wird zum Schluss in die Aktivierungsfunktion $f$ eingesetzt, um den Ausgangswert $y$ zu
+Diese Summe wird zum Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$ zu
 erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt#footnote[vgl. @onlineKuenstlicheNeuronaleNetze2025].
 
-Die Ausgänge eines einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
+Die Ausgänge mehrerer einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
 Netze zu bilden.
 == Trainieren von LLMs
 === Kosten
