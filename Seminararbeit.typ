@@ -274,7 +274,6 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 === Positive Auswirkungen und ihre Grenzen
 
 = Physische und abstrakte Ressourcen
-
 == Ressourcen im klassischen Sinn
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
@@ -295,7 +294,16 @@ Verbrauch meist quantisierbar und kann somit mit einem wirtschaftlichen Preis be
 kann auch bemessen werden, wie goß der Schaden ist, wenn sie ausgebeutet wurden.#footnote[vgl.
   @AusbeutungRessourcen]
 
+== Abstrakte Ressourcen
 
+"Erst der Bezug auf den Kontext, d. h. auf die konkrete Situation und Aufgabenkonstellation, auf die
+Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
+bestimmen."#footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objektive“ Ressourcen]
+
+Im KI-Kontext werden Daten zu einer wichtigen Wirtschaftlich wertvollen Ressource. Trotz dessen
+werden sie rechtlich nicht als Preis eingestuft,#footnote[vgl. OLG Stuttgart, Urteil vom 23.09.2025,
+  Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle spielen
+wird.
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
 == Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
 
