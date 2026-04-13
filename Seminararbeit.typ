@@ -290,6 +290,11 @@ können konkret beispielsweise die #acrpl("GPU") in den Rechenzentren sein.
 Normalerweise wird im Handel zwischen Angebot und Nachfrage ein Gegenleistung für die Ressource
 ausgehandelt.
 
+Für die Arbeit ist es relevant, das diese Ressourcentypen gemeinsamkeiten haben. Zum einen ist ihr
+Verbrauch meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden. Daran
+kann auch bemessen werden, wie goß der Schaden ist, wenn sie ausgebeutet wurden.#footnote[vgl.
+  @AusbeutungRessourcen]
+
 
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
 == Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
