@@ -265,15 +265,26 @@ der Teilung zwischen Lern- und Abfrage-Modus#footnote[vgl. @BrockhausNeuronaleNe
 Lernen als Beispiel zeigt gut, das Trainieren von immer größeren Systemen auf Grund von zyklischer
 Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
-=== Kosten
-=== Dauer
-=== Bedingungen
+// === Kosten
+// === Dauer
+// === Bedingungen
 
 = Das "bessere" Leben durch KI
 == Für welche Einsatzfelder sind aktuelle KI Systeme geeignet?
 === Positive Auswirkungen und ihre Grenzen
 
 = Physische und abstrakte Ressourcen
+
+== Ressourcen im klassischen Sinn
+
+Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
+engeren Sinne Rohstoffe (natürliche Ressourcen).#footnote[@RessourcenAllgemein] Auf den relevanten
+Arbeitsbereich reduziert sind dies konkret die benötigten Ressourcen wie Strom und dessen Erzeugung
+welche benötigt werden, um Rechenzentren operieren zu können. Als weiteres Beispiel kann Wasser, das
+zur Kühlung verwendet wird und die Immobilie in der das Rechenzentrum steht, aufgeführt werden.
+
+
+
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
 == Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
 
