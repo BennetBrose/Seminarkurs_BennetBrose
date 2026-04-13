@@ -283,6 +283,12 @@ Arbeitsbereich reduziert sind dies konkret die benötigten Ressourcen wie Strom 
 welche benötigt werden, um Rechenzentren operieren zu können. Als weiteres Beispiel kann Wasser, das
 zur Kühlung verwendet wird und die Immobilie in der das Rechenzentrum steht, aufgeführt werden.
 
+Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware so wie Software ergänzen.
+Dies dimension kann als Systemressource betitelt werden#footnote[vgl. @RessourcenInformatik]. Dies
+können konkret beispielsweise die #acrpl("GPU") in den Rechenzentren sein.
+
+Normalerweise wird im Handel zwischen Angebot und Nachfrage ein Gegenleistung für die Ressource
+ausgehandelt.
 
 
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
