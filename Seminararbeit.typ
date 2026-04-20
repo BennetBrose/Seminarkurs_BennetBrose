@@ -335,6 +335,14 @@ Aufgrund dieser offenen Definition existieren verschiedene Auffassungen davon, w
 Gerechtigkeit zu verstehen ist. Je nach Kontext können unterschiedliche Maßstäbe angelegt werden,
 nach denen beurteilt wird, ob eine Situation als gerecht oder ungerecht gilt.
 
+Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk Nikomachische
+Ethik#footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt.#footnote[vgl.
+  @Gerechtigkeit Arten der Gerrechtigkeit] Für diese Arbeit sind zwei Dimensionen besonders wichtig:
+Die distributive Gerechtigkeit und die soziale Gerechtigkeit.
+
+=== Distributive Gerechtigkeit
+=== Soziale Gerechtigkeit
+
 
 == Veränderungen durch KI
 === Veränderung in der Arbeitswelt
