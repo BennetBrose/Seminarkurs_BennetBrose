@@ -173,14 +173,13 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 "Jeder beurteilt nur dasjenige richtig, was er kennt, und ist darin ein guter
 Richter"#footnote[@NikomachischeEthikUbersetzt S.3, Z.13f]
 
-Dieses Zitat von Aristoteles verdeutlicht das ein fundiertes Urteil nur auf
-Grundlagen ausreichenden Wissens möglich ist. Da im weiteren Verlauf dieser Arbeit
-eine Bewertung von #acr("KI")-Systemen vorgenommen wird, ist es zunächst
-erforderlich, deren technische Grundlagen zu verstehen.
+Dieses Zitat von Aristoteles verdeutlicht, dass ein fundiertes Urteil nur auf Grundlage
+ausreichenden Wissens möglich ist. Da im weiteren Verlauf dieser Arbeit eine Bewertung von #acr(
+  "KI",
+)-Systemen vorgenommen wird, ist es zunächst erforderlich, deren technische Grundlagen zu verstehen.
 
-Im folgenden Kapitel werden daher die zentralen Funktionsweisen von
-#acr("KI")-Systemen erläutert, um darauf aufbauend eine differenzierte Bewertung
-ihrer Auswirkungen vornehmen zu können.
+Im folgenden Kapitel werden daher die zentralen Funktionsweisen von #acr("KI")-Systemen erläutert,
+um darauf aufbauend eine differenzierte Bewertung ihrer Auswirkungen vornehmen zu können.
 
 == Was sind LLMs <was_sind_llms>
 
@@ -325,8 +324,18 @@ wird.
 == Monetäre Kosten für die Gesellschaft
 == Privatsphäre als Preis der KI-Nutzung
 
+#pagebreak() // erstmal nur zur Übersicht
 = Gerechtigkeit
 == Gerechtigkeitsbegriffe
+"Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
+Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen
+Lebens."#footnote[@Gerechtigkeit Definition]
+
+Aufgrund dieser offenen Definition existieren verschiedene Auffassungen davon, was unter
+Gerechtigkeit zu verstehen ist. Je nach Kontext können unterschiedliche Maßstäbe angelegt werden,
+nach denen beurteilt wird, ob eine Situation als gerecht oder ungerecht gilt.
+
+
 == Veränderungen durch KI
 === Veränderung in der Arbeitswelt
 
@@ -348,7 +357,7 @@ wird.
 
 
 
-
+#pagebreak() // erstmal nur zur Übersicht
 
 // Einfügen und konfigurieren des Literaturverzeichnisses
 #bibliography(
