@@ -80,7 +80,7 @@
   title: [Tabellenverzeichnis],
   target: figure.where(kind: table),
 )
-#print-index()
+// #print-index()
 
 #pagebreak()
 
@@ -167,6 +167,20 @@ keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hi
 durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 
+
+== Weshalb technische Grundlagen
+
+"Jeder beurteilt nur dasjenige richtig, was er kennt, und ist darin ein guter
+Richter"#footnote[@NikomachischeEthikUbersetzt S.3, Z.13f]
+
+Dieses Zitat von Aristoteles verdeutlicht das ein fundiertes Urteil nur auf
+Grundlagen ausreichenden Wissens möglich ist. Da im weiteren Verlauf dieser Arbeit
+eine Bewertung von #acr("KI")-Systemen vorgenommen wird, ist es zunächst
+erforderlich, deren technische Grundlagen zu verstehen.
+
+Im folgenden Kapitel werden daher die zentralen Funktionsweisen von
+#acr("KI")-Systemen erläutert, um darauf aufbauend eine differenzierte Bewertung
+ihrer Auswirkungen vornehmen zu können.
 
 == Was sind LLMs <was_sind_llms>
 
