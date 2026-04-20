@@ -207,8 +207,8 @@ dargestellt. Sie sind im Grunde genommen mathematische Funktionen, die vom Prinz
 Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name#footnote[vgl.
   @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)].
 
-Das KN in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in Abschnitte
-einteilen.
+Das #acr("KN") in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in
+Abschnitte einteilen.
 
 Der erste ist die *Eingabeschicht*, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
 entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes.
@@ -225,14 +225,14 @@ zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begre
   @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S.23, Die
   Transferfunktionen].
 
-Die Ausgänge mehrerer einzelnen KNs können an Eingänge weiterer KNs geschaltet werden, um so große
-Netze zu bilden.
+Die Ausgänge mehrerer einzelnen #acrpl("KN") können an Eingänge weiterer KNs geschaltet werden, um
+so große Netze zu bilden.
 
 
 
 == Trainieren von künstlichen neuronalen Netzen
 
-Die KNNs haben jetzt sehr viele Gewichtungen, welche vor dem Training mit zufälligen Werten
+Die #acrpl("KNN") haben jetzt sehr viele Gewichtungen, welche vor dem Training mit zufälligen Werten
 festgelegt werden#footnote[vgl. @loockNeuralNetworksBasis2025].
 
 Die Frage ist jetzt: Warum muss das Netz trainiert werden? Das lässt sich an einem Beispiel
@@ -291,7 +291,7 @@ ausgehandelt.
 
 Für die Arbeit ist es relevant, das diese Ressourcentypen gemeinsamkeiten haben. Zum einen ist ihr
 Verbrauch meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden. Daran
-kann auch bemessen werden, wie goß der Schaden ist, wenn sie ausgebeutet wurden.#footnote[vgl.
+kann auch bemessen werden, wie groß der Schaden ist, wenn sie ausgebeutet wurden.#footnote[vgl.
   @AusbeutungRessourcen]
 
 == Abstrakte Ressourcen
@@ -312,7 +312,7 @@ wird.
 == Privatsphäre als Preis der KI-Nutzung
 
 = Gerechtigkeit
-== Was ist Gerechtigkeit
+== Gerechtigkeitsbegriffe
 == Veränderungen durch KI
 === Veränderung in der Arbeitswelt
 
