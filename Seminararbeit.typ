@@ -352,7 +352,7 @@ Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gere
 Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
 ansatz wie die Übergeordnete Soziale Gerechtigkeit, welche eine algemein faire Gesellschaft
 anstrebt, erreicht werden will indem sie sowohl Verteilungsfragen als auch weitere soziale
-Strukturen berücksichtigt.
+Strukturen berücksichtigt.#footnote[vgl. @Gerechtigkeit iustitia distributiva]
 
 // Potentiell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
 
@@ -361,7 +361,15 @@ benachteiligungen Systematisch ausgeschlossen werden sodas potentielle Schäden 
 werden können.
 
 === Korrektive Gerechtigkeit
-In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden kurativ nach dem sie entstanden sind auszugleichen.
+In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
+zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
+kurativ nach dem sie entstanden sind auszugleichen.
+
+Alleinstehend kann sie aber dazu führen, das die Problemstellung, beispielsweise einer ungleichen
+Verteilung, missachtet wird und nur der enstandene Schaden beglichen wird, nicht aber dessen
+ursprung. Um ein Gesundes Verhältnis zwischen diesen Dimensionen her zu stellen ist eine
+Wechselwirkung notwendig. Wird ein schaden Kompensiert, sollte nach seinem Ursprung gesucht
+werden.#footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
 
 == Veränderungen durch KI
