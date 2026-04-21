@@ -340,6 +340,12 @@ Ethik#footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt.#foot
   @Gerechtigkeit Arten der Gerechtigkeit] Für diese Arbeit sind zwei Dimensionen besonders wichtig:
 Die distributive Gerechtigkeit und die korrektive Gerechtigkeit.
 
+
+/*
+  Idee Für die Mediale Umsetzung zu folgenden Unterpunkten:
+    Darstellung der Prinzipien der Distributiven Gerechtigkeit
+    Darstellung der Prinzipiel der Korrektiven Gerechtigkeit
+*/
 === Distributive Gerechtigkeit
 
 === Korrektive Gerechtigkeit
