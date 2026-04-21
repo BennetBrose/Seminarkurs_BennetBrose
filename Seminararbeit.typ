@@ -286,7 +286,7 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 == Für welche Einsatzfelder sind aktuelle KI Systeme geeignet?
 === Positive Auswirkungen und ihre Grenzen
 
-= Physische und abstrakte Ressourcen
+= Physische und abstrakte Ressourcen <Ressourcen>
 == Ressourcen im klassischen Sinn
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
@@ -353,6 +353,9 @@ ansatz wie die Übergeordnete Soziale Gerechtigkeit, welche eine algemein faire 
 anstrebt, erreicht werden will indem sie sowohl Verteilungsfragen als auch weitere soziale
 Strukturen berücksichtigt.
 
+Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen sollen
+benachteiligungen Systematisch ausgeschlossen werden sodas potentielle Schäden preventiv verhindert
+werden können.
 === Korrektive Gerechtigkeit
 
 
