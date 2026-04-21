@@ -134,10 +134,9 @@ bürgerlichen Lebens sich verbessern, wo Profit aus dem KI-Boom geschlagen werde
 normale Bürger leidet, an Stellen, welche er tagtäglich zu spüren bekommt, oder auch scheinbar
 verdeckte.
 
+#pagebreak() // erstmal nur zur Übersicht
+
 = Begriffseinordnungen
-
-
-
 == Begriffsbestimmung: Welche KI wird betrachtet?
 
 „*KI-System*“ ein maschinengestütztes System, das für einen in unterschiedlichem Grade autonomen
@@ -166,7 +165,7 @@ weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebun
 keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hingegen zeichnen sich
 durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
-
+#pagebreak() // erstmal nur zur Übersicht
 
 == Weshalb technische Grundlagen
 
@@ -185,13 +184,13 @@ um darauf aufbauend eine differenzierte Bewertung ihrer Auswirkungen vornehmen z
 
 #v(0.5em)
 #figure(
-  image("grafiken/ki_hierarchie.drawio.png", width: 100%),
+  image("grafiken/ki_hierarchie.drawio.png", width: 95%),
   caption: [Hierarchie der KI-Teilbereiche],
 ) <hierarchie_teilbereiche>
 #v(-0.5em)
 
 #text(size: 0.9em)[Eigene Darstellung, angelehnt an #footnote[vgl. @DeepLearningVs Absazt Was ist-
-    Deeplearning, Machinelearning] .]
+    Deeplearning, Machinelearning]]
 
 #acrpl("LLM") wie jene von OpenAI basieren auf sogenannten Neuronalen Netzen und der
 Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
@@ -329,17 +328,17 @@ spielen wird.
 = Gerechtigkeit
 == Gerechtigkeitsbegriffe
 "Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
-Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen
-Lebens." #footnote[@Gerechtigkeit Definition]
+Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen Lebens."
+#footnote[@Gerechtigkeit Definition]
 
 Aufgrund dieser offenen Definition existieren verschiedene Auffassungen davon, was unter
 Gerechtigkeit zu verstehen ist. Je nach Kontext können unterschiedliche Maßstäbe angelegt werden,
 nach denen beurteilt wird, ob eine Situation als gerecht oder ungerecht gilt.
 
-Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk Nikomachische
-Ethik #footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt. #footnote[vgl.
-  @Gerechtigkeit Arten der Gerechtigkeit] Für diese Arbeit sind zwei Dimensionen besonders wichtig:
-Die distributive Gerechtigkeit und die korrektive Gerechtigkeit.
+Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk Nikomachische Ethik
+#footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt. #footnote[vgl. @Gerechtigkeit
+  Arten der Gerechtigkeit] Für diese Arbeit sind mehrere Dimensionen besonders wichtig: Die
+distributive Gerechtigkeit und die korrektive Gerechtigkeit.
 /*
   Idee Für die Mediale Umsetzung zu folgenden Unterpunkten:
     Darstellung der Prinzipien der Distributiven Gerechtigkeit
@@ -369,6 +368,7 @@ Ursprung. Um ein gesundes Verhältnis zwischen diesen Dimensionen herzustellen, 
 Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Ursprung gesucht werden.
 #footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
+=== Der biblische Gerechtigkeitsbegriff
 
 == Veränderungen durch KI
 === Veränderung in der Arbeitswelt
