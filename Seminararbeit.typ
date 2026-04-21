@@ -337,11 +337,12 @@ nach denen beurteilt wird, ob eine Situation als gerecht oder ungerecht gilt.
 
 Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk Nikomachische
 Ethik#footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt.#footnote[vgl.
-  @Gerechtigkeit Arten der Gerrechtigkeit] Für diese Arbeit sind zwei Dimensionen besonders wichtig:
-Die distributive Gerechtigkeit und die soziale Gerechtigkeit.
+  @Gerechtigkeit Arten der Gerechtigkeit] Für diese Arbeit sind zwei Dimensionen besonders wichtig:
+Die distributive Gerechtigkeit und die korrektive Gerechtigkeit.
 
 === Distributive Gerechtigkeit
-=== Soziale Gerechtigkeit
+
+=== Korrektive Gerechtigkeit
 
 
 == Veränderungen durch KI

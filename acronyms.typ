@@ -2,7 +2,7 @@
   KI: ("Künstliche Intelligenz", "Künstliche Intelligenzen"),
   LLM: ("Large Language Model", "Large Language Models"),
   DL: ("Deep Learning", none),
-  ML: "Machine Learning",
+  ML: ("Machine Learning",none),
   KNN: ("künstliches Neuronales Netz", "künstliche Neuronale Netze"),
   KN: ("künstliches Neuron", "künstliche Neuronen"),
   EVA: ("Eingabe Verarbeitung Ausgabe",none),
