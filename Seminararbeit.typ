@@ -347,6 +347,11 @@ Die distributive Gerechtigkeit und die korrektive Gerechtigkeit.
     Darstellung der Prinzipiel der Korrektiven Gerechtigkeit
 */
 === Distributive Gerechtigkeit
+Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
+Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
+ansatz wie die Übergeordnete Soziale Gerechtigkeit, welche eine algemein faire Gesellschaft
+anstrebt, erreicht werden will indem sie sowohl Verteilungsfragen als auch weitere soziale
+Strukturen berücksichtigt.
 
 === Korrektive Gerechtigkeit
 
