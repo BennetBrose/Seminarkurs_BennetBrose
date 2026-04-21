@@ -114,16 +114,16 @@ Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an ei
 verdeutlichen. Hier habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige
 Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche
 allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was
-wir tun."#footnote[@UnsereStruktur] Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise
+wir tun." #footnote[@UnsereStruktur] Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise
 immer weiter kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches
 Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten
 abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
 Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantischen Tech-Konzernen
 schlagen kann. Amos spricht über die fetten Kühe. Damit meint er die wohlhabende Schicht welche, auf
-Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf
-kritisiert.#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus
-lässt sich die Frage aus biblischer Sicht beleuchten
+Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf kritisiert.
+#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus lässt sich die
+Frage aus biblischer Sicht beleuchten
 
 == Methodisches Vorgehen
 In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, da diese aufgrund
@@ -144,7 +144,7 @@ verdeckte.
 Betrieb ausgelegt ist und das nach seiner Betriebsaufnahme anpassungsfähig sein kann und das aus den
 erhaltenen Eingaben für explizite oder implizite Ziele ableitet, wie Ausgaben wie etwa Vorhersagen,
 Inhalte, Empfehlungen oder Entscheidungen erstellt werden, die physische oder virtuelle Umgebungen
-beeinflussen können;#footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
+beeinflussen können; #footnote[@RegulationEU20242024, Artikel 3, Absatz 1]
 
 Dies ist die im Gesetzestext des #acr("EU AI Act") verwendete Definition, welche für die
 Beantwortung der Ausgangsfrage noch eingegrenzt wird. Sie beschreibt, was ein KI-System ist, nicht
@@ -170,8 +170,8 @@ durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugängli
 
 == Weshalb technische Grundlagen
 
-"Jeder beurteilt nur dasjenige richtig, was er kennt, und ist darin ein guter
-Richter"#footnote[@NikomachischeEthikUbersetzt S.3, Z.13f]
+"Jeder beurteilt nur dasjenige richtig, was er kennt, und ist darin ein guter Richter"
+#footnote[@NikomachischeEthikUbersetzt S.3, Z.13f]
 
 Dieses Zitat von Aristoteles verdeutlicht, dass ein fundiertes Urteil nur auf Grundlage
 ausreichenden Wissens möglich ist. Da im weiteren Verlauf dieser Arbeit eine Bewertung von #acr(
@@ -190,14 +190,14 @@ um darauf aufbauend eine differenzierte Bewertung ihrer Auswirkungen vornehmen z
 ) <hierarchie_teilbereiche>
 #v(-0.5em)
 
-#text(size: 0.9em)[Eigene Darstellung, angelehnt an#footnote[vgl. @DeepLearningVs Absazt Was ist-
+#text(size: 0.9em)[Eigene Darstellung, angelehnt an #footnote[vgl. @DeepLearningVs Absazt Was ist-
     Deeplearning, Machinelearning] .]
 
 #acrpl("LLM") wie jene von OpenAI basieren auf sogenannten Neuronalen Netzen und der
 Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
 besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien, darunter auch das
 *#acr("ML")*. Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
-effektiv Vorhersagen oder Entscheidungen treffen zu können#footnote[vgl. @DeepLearningVs].
+effektiv Vorhersagen oder Entscheidungen treffen zu können #footnote[vgl. @DeepLearningVs].
 
 Diesem Zweig der Forschung entspringt auch das *#acr("DL")*. Verwendet werden hier wie man am Namen
 ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert werden, in sehr
@@ -217,7 +217,7 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. 
 In @was_sind_llms wurden mehrmals #acrpl("KNN") als fundamentale Technologie für KI erwähnt.
 Aufgebaut sind diese Netze aus vielen einzelnen #acrpl("KN"), in @kuenstliches_neuron vereinfacht
 dargestellt. Sie sind im Grunde genommen mathematische Funktionen, die vom Prinzip biologischer
-Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name#footnote[vgl.
+Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name #footnote[vgl.
   @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)].
 
 Das #acr("KN") in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in
@@ -227,14 +227,14 @@ Der erste ist die *Eingabeschicht*, diese kann beliebig viele Eingabewerte $x_1$
 entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes.
 
 Jeder Eingabewert wird danach mit festgelegten *Gewichtungen* in seinem Einfluss auf den Ausgabewert
-vermindert oder verstärkt#footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
+vermindert oder verstärkt #footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
   Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
 
 In der *Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des
 vorherigen Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
 
 Diese Summe wird zum Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$
-zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt#footnote[vgl.
+zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt #footnote[vgl.
   @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S.23, Die
   Transferfunktionen].
 
@@ -264,17 +264,17 @@ oder weniger genau an der *Eins* für Hund am Ausgang zu gelangen.
 
 In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden wo die Quelle des
 resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
-mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen#footnote[vgl.
+mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen #footnote[vgl.
   @jornfischerGrundlagenNeuronaleNetze S.38, Gewichtsänderung versteckte Schicht].
 
 Dies benötigt allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
 
 Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und Ausgabewert
-bekannt, nur der Weg dahin muss gefunden werden#footnote[vgl. @Kriesel2007NeuralNetworks S.55,
+bekannt, nur der Weg dahin muss gefunden werden #footnote[vgl. @Kriesel2007NeuralNetworks S.55,
   Abschnitt 4.1.3].
 
 Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber genauso auf dem Prinzip,
-der Teilung zwischen Lern- und Abfrage-Modus#footnote[vgl. @BrockhausNeuronaleNetze]. Überwachtes
+der Teilung zwischen Lern- und Abfrage-Modus #footnote[vgl. @BrockhausNeuronaleNetze]. Überwachtes
 Lernen als Beispiel zeigt gut, das Trainieren von immer größeren Systemen auf Grund von zyklischer
 Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
@@ -291,13 +291,13 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 == Ressourcen im klassischen Sinn
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
-engeren Sinne Rohstoffe (natürliche Ressourcen).#footnote[@RessourcenAllgemein] Auf den relevanten
+engeren Sinne Rohstoffe (natürliche Ressourcen). #footnote[@RessourcenAllgemein] Auf den relevanten
 Arbeitsbereich reduziert sind dies konkret die benötigten Ressourcen wie Strom und dessen Erzeugung
 welche benötigt werden, um Rechenzentren operieren zu können. Als weiteres Beispiel kann Wasser, das
 zur Kühlung verwendet wird und die Immobilie in der das Rechenzentrum steht, aufgeführt werden.
 
 Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware so wie Software ergänzen.
-Dies dimension kann als Systemressource betitelt werden#footnote[vgl. @RessourcenInformatik]. Dies
+Dies dimension kann als Systemressource betitelt werden #footnote[vgl. @RessourcenInformatik]. Dies
 können konkret beispielsweise die #acrpl("GPU") in den Rechenzentren sein.
 
 Normalerweise wird im Handel zwischen Angebot und Nachfrage ein Gegenleistung für die Ressource
@@ -305,19 +305,19 @@ ausgehandelt.
 
 Für die Arbeit ist es relevant, das diese Ressourcentypen gemeinsamkeiten haben. Zum einen ist ihr
 Verbrauch meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden. Daran
-kann auch bemessen werden, wie groß der Schaden ist, wenn sie ausgebeutet wurden.#footnote[vgl.
+kann auch bemessen werden, wie groß der Schaden ist, wenn sie ausgebeutet wurden. #footnote[vgl.
   @AusbeutungRessourcen]
 
 == Abstrakte Ressourcen
 
 "Erst der Bezug auf den Kontext, d. h. auf die konkrete Situation und Aufgabenkonstellation, auf die
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
-bestimmen."#footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objektive“ Ressourcen]
+bestimmen." #footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objektive“ Ressourcen]
 
 Im KI-Kontext werden Daten zu einer wichtigen Wirtschaftlich wertvollen Ressource. Trotz dessen
-werden sie rechtlich nicht als Preis eingestuft,#footnote[vgl. OLG Stuttgart, Urteil vom 23.09.2025,
-  Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle spielen
-wird.
+werden sie rechtlich nicht als Preis eingestuft, #footnote[vgl. OLG Stuttgart, Urteil vom
+  23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
+spielen wird.
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
 == Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
 
@@ -330,46 +330,44 @@ wird.
 == Gerechtigkeitsbegriffe
 "Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
 Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen
-Lebens."#footnote[@Gerechtigkeit Definition]
+Lebens." #footnote[@Gerechtigkeit Definition]
 
 Aufgrund dieser offenen Definition existieren verschiedene Auffassungen davon, was unter
 Gerechtigkeit zu verstehen ist. Je nach Kontext können unterschiedliche Maßstäbe angelegt werden,
 nach denen beurteilt wird, ob eine Situation als gerecht oder ungerecht gilt.
 
 Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk Nikomachische
-Ethik#footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt.#footnote[vgl.
+Ethik #footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt. #footnote[vgl.
   @Gerechtigkeit Arten der Gerechtigkeit] Für diese Arbeit sind zwei Dimensionen besonders wichtig:
 Die distributive Gerechtigkeit und die korrektive Gerechtigkeit.
-
-
 /*
   Idee Für die Mediale Umsetzung zu folgenden Unterpunkten:
     Darstellung der Prinzipien der Distributiven Gerechtigkeit
-    Darstellung der Prinzipiel der Korrektiven Gerechtigkeit
+    Darstellung der Prinzipien der Korrektiven Gerechtigkeit
 */
 === Distributive Gerechtigkeit
 Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
 Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
-ansatz wie die Übergeordnete Soziale Gerechtigkeit, welche eine algemein faire Gesellschaft
-anstrebt, erreicht werden will indem sie sowohl Verteilungsfragen als auch weitere soziale
-Strukturen berücksichtigt.#footnote[vgl. @Gerechtigkeit iustitia distributiva]
+Ansatz wie die übergeordnete soziale Gerechtigkeit, welche eine allgemein faire Gesellschaft
+anstrebt, erreicht werden will, indem sie sowohl Verteilungsfragen als auch weitere soziale
+Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
 
 // Potentiell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
 
 Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen und Lasten sollen
-benachteiligungen Systematisch ausgeschlossen werden sodas potentielle Schäden präventiv verhindert
-werden können.
+Benachteiligungen Systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
+verhindert werden können.
 
 === Korrektive Gerechtigkeit
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
-kurativ nach dem sie entstanden sind auszugleichen.
+kurativ, nachdem sie entstanden sind, auszugleichen.
 
-Alleinstehend kann sie aber dazu führen, das die Problemstellung, beispielsweise einer ungleichen
-Verteilung, missachtet wird und nur der enstandene Schaden beglichen wird, nicht aber dessen
-ursprung. Um ein Gesundes Verhältnis zwischen diesen Dimensionen her zu stellen ist eine
-Wechselwirkung notwendig. Wird ein schaden Kompensiert, sollte nach seinem Ursprung gesucht
-werden.#footnote[vgl. @Gerechtigkeit iustitia commutativa]
+Alleinstehend kann sie aber dazu führen, dass die Problemstellung, beispielsweise einer ungleichen
+Verteilung, missachtet wird und nur der entstandene Schaden beglichen wird, nicht aber dessen
+Ursprung. Um ein gesundes Verhältnis zwischen diesen Dimensionen herzustellen, ist eine
+Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Ursprung gesucht werden.
+#footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
 
 == Veränderungen durch KI
