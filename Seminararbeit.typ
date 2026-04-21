@@ -286,6 +286,7 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 == Für welche Einsatzfelder sind aktuelle KI Systeme geeignet?
 === Positive Auswirkungen und ihre Grenzen
 
+#pagebreak() // erstmal nur zur Übersicht
 = Physische und abstrakte Ressourcen <Ressourcen>
 == Ressourcen im klassischen Sinn
 
@@ -353,10 +354,14 @@ ansatz wie die Übergeordnete Soziale Gerechtigkeit, welche eine algemein faire 
 anstrebt, erreicht werden will indem sie sowohl Verteilungsfragen als auch weitere soziale
 Strukturen berücksichtigt.
 
-Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen sollen
-benachteiligungen Systematisch ausgeschlossen werden sodas potentielle Schäden preventiv verhindert
+// Potentiell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
+
+Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen und Lasten sollen
+benachteiligungen Systematisch ausgeschlossen werden sodas potentielle Schäden präventiv verhindert
 werden können.
+
 === Korrektive Gerechtigkeit
+In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden kurativ nach dem sie entstanden sind auszugleichen.
 
 
 == Veränderungen durch KI
