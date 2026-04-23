@@ -368,7 +368,17 @@ Ursprung. Um ein gesundes Verhältnis zwischen diesen Dimensionen herzustellen, 
 Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Ursprung gesucht werden.
 #footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
+Diese Gerechtigkeitsvorstellungen gründen ihren Ursprung in der Philosophie, der Lehre vom
+kritischen Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser
+Position ist die menschliche Logik, welche als wichtiges Werkzeug dient #footnote[vgl. @Philosophie
+  Abschnitt Disziplinen der Philosophie]. Diese ist aber nicht die einzige Perspektive von der aus
+die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen die nicht ausschließlich auf
+rein rationalen Grundlagen beruhen, stöst man unter anderem auf den biblischen
+Gerechtigkeitsbegriff.
+
 === Der biblische Gerechtigkeitsbegriff
+
+== Anwendung der Gerechtigkeitsbegriffe
 
 == Veränderungen durch KI
 === Veränderung in der Arbeitswelt
