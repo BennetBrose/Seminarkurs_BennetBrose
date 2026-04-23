@@ -344,20 +344,20 @@ distributive Gerechtigkeit und die korrektive Gerechtigkeit.
     Darstellung der Prinzipien der Distributiven Gerechtigkeit
     Darstellung der Prinzipien der Korrektiven Gerechtigkeit
 */
-=== Distributive Gerechtigkeit
+=== Distributive Gerechtigkeit <distributiveeGerechtigkeit>
 Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
 Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
 Ansatz wie die übergeordnete soziale Gerechtigkeit, welche eine allgemein faire Gesellschaft
 anstrebt, erreicht werden will, indem sie sowohl Verteilungsfragen als auch weitere soziale
 Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
 
-// Potentiell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
+// Potenziell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
 
 Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen und Lasten sollen
 Benachteiligungen Systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
 verhindert werden können.
 
-=== Korrektive Gerechtigkeit
+=== Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
 kurativ, nachdem sie entstanden sind, auszugleichen.
@@ -371,12 +371,22 @@ Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Urspr
 Diese Gerechtigkeitsvorstellungen gründen ihren Ursprung in der Philosophie, der Lehre vom
 kritischen Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser
 Position ist die menschliche Logik, welche als wichtiges Werkzeug dient #footnote[vgl. @Philosophie
-  Abschnitt Disziplinen der Philosophie]. Diese ist jedoch nicht die einzige Perspektive von der
-die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
+  Abschnitt Disziplinen der Philosophie]. Diese ist jedoch nicht die einzige Perspektive von der die
+Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
 rein rationalen Grundlagen beruhen, stößt man unter anderem auf den biblischen
 Gerechtigkeitsbegriff.
 
-=== Der biblische Gerechtigkeitsbegriff
+=== Der biblische Gerechtigkeitsbegriff <biblischeGerechtigkeit>
+"Gerechtigkeit ist bei Gott mehr als eine ausgewogene Rechtsprechung"
+#footnote[@GerechtigkeitBasiswissenGlauben]
+
+Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, kann durch
+mehrere aus der Bibel zu entnehmenden Beispielen, Perspektiven eröfnet werden. Gundlegend stellt das
+Gleichniss von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matheus 20,1-16] dar,
+das Gerechtigkeit vor Gott nicht von Leistung des einzelnen abhängig ist. Dies bietet einen Kontrast
+zu den Philosophischen Ansätzen die in @distributiveeGerechtigkeit und @korrektiveGerechtigkeit
+angesprochen wurden. Im Zustand der absoluten Gerechtigkeit müsste jeder so viel bekommen wie viel
+er benötigt, unabhängig von erbrachten Leistungen.
 
 == Anwendung der Gerechtigkeitsbegriffe
 

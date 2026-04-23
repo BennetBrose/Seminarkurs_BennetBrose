@@ -11,4 +11,5 @@
   RLHF: ("Reinforcement Learning from Human Feedback", none),
   EU: ("Europäische Union", none),
   "EU AI Act": ("EU Artificial Intelligence Act", none),
+  EKD: ("Evangelische Kirche in Deutschland")
 )
