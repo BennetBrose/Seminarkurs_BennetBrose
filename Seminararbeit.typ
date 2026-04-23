@@ -371,9 +371,9 @@ Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Urspr
 Diese Gerechtigkeitsvorstellungen gründen ihren Ursprung in der Philosophie, der Lehre vom
 kritischen Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser
 Position ist die menschliche Logik, welche als wichtiges Werkzeug dient #footnote[vgl. @Philosophie
-  Abschnitt Disziplinen der Philosophie]. Diese ist aber nicht die einzige Perspektive von der aus
-die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen die nicht ausschließlich auf
-rein rationalen Grundlagen beruhen, stöst man unter anderem auf den biblischen
+  Abschnitt Disziplinen der Philosophie]. Diese ist jedoch nicht die einzige Perspektive von der
+die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
+rein rationalen Grundlagen beruhen, stößt man unter anderem auf den biblischen
 Gerechtigkeitsbegriff.
 
 === Der biblische Gerechtigkeitsbegriff
