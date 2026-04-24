@@ -344,7 +344,7 @@ distributive Gerechtigkeit und die korrektive Gerechtigkeit.
     Darstellung der Prinzipien der Distributiven Gerechtigkeit
     Darstellung der Prinzipien der Korrektiven Gerechtigkeit
 */
-=== Distributive Gerechtigkeit <distributiveeGerechtigkeit>
+=== Distributive Gerechtigkeit <distributiveGerechtigkeit>
 Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
 Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
 Ansatz wie die übergeordnete soziale Gerechtigkeit, welche eine allgemein faire Gesellschaft
@@ -382,12 +382,16 @@ Gerechtigkeitsbegriff.
 
 Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, kann durch
 mehrere aus der Bibel zu entnehmenden Beispielen, Perspektiven eröfnet werden. Gundlegend stellt das
-Gleichniss von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matheus 20,1-16] dar,
+Gleichniss von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Mathäus 20,1-16] dar,
 das Gerechtigkeit vor Gott nicht von Leistung des einzelnen abhängig ist. Dies bietet einen Kontrast
-zu den Philosophischen Ansätzen die in @distributiveeGerechtigkeit und @korrektiveGerechtigkeit
-angesprochen wurden. Im Zustand der absoluten Gerechtigkeit müsste jeder so viel bekommen wie viel
-er benötigt, unabhängig von erbrachten Leistungen.
+zu den Philosophischen Ansätzen die in @distributiveGerechtigkeit und @korrektiveGerechtigkeit
+angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so viel, wie viel er
+benötigt, unabhängig von erbrachten Leistungen.
 
+Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
+Ungerechtigkeitun und Kritisiert diese. Verdeutlicht wird das, am Buch des Propheten Amos.
+Besonderst in Amos 4 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
+wohlhabende Schichten entnommen werden. #footnote[vgl. @BibelNachMartin2016 Amos 1-3]
 == Anwendung der Gerechtigkeitsbegriffe
 
 == Veränderungen durch KI
