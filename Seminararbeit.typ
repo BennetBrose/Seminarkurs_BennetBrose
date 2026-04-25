@@ -389,9 +389,12 @@ angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so vie
 benötigt, unabhängig von erbrachten Leistungen.
 
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
-Ungerechtigkeitun und Kritisiert diese. Verdeutlicht wird das, am Buch des Propheten Amos.
+Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
 Besonderst in Amos 4 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
-wohlhabende Schichten entnommen werden. #footnote[vgl. @BibelNachMartin2016 Amos 1-3]
+wohlhabende Schichten entnommen werden. #footnote[vgl. @BibelNachMartin2016 Amos 1-3] In Drastischen
+Bildern wird die komende Strafe für die Ausbeutung geschildert. Dadurch kann ein Verständnis von
+Gerechtigkeit formuliert werden, welches vorallem den Erwerb von Reichtum auf Kosten von
+Benachteiligten in den Mittelpunkt stellt.
 == Anwendung der Gerechtigkeitsbegriffe
 
 == Veränderungen durch KI
