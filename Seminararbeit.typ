@@ -326,11 +326,20 @@ oder Soziale Kontakte zum erreichen eines Ziehs dienen und somit Als Ressource d
 == Verfügbarkeit von Ressourcen
 
 Aufbauend auf die Kategorisierung in @ArtenRessourcen, kann man diese weiter differenzieren in dem
-man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant:
+man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant, dabei
+sind Kombinationen dieser Eigenschaften möglich und der Regelfall:
+
+*Erschöpfbarkeit: * Diese Eigenschaft sagt über eine Ressource aus, das sie sich im menschlichen
+Zeithorizont nicht erneuert. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt gehandelt und
+genutzt werden. Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht
+nachgeschaffen werden.
+
+*Recycelbarkeit: *
+
+*Erneuerbarkeit: *
 
 
-
-
+*Vorratsminderung: *
 
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
