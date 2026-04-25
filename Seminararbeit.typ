@@ -296,8 +296,8 @@ welche benötigt werden, um Rechenzentren operieren zu können. Als weiteres Bei
 zur Kühlung verwendet wird und die Immobilie in der das Rechenzentrum steht, aufgeführt werden.
 
 Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware so wie Software ergänzen.
-Dies dimension kann als Systemressource betitelt werden #footnote[vgl. @RessourcenInformatik]. Dies
-können konkret beispielsweise die #acrpl("GPU") in den Rechenzentren sein.
+Diese Dimension kann als Systemressource betitelt werden #footnote[vgl. @RessourcenInformatik]. Dies
+können konkret beispielsweise die #acrpl("GPU") in Rechenzentren sein.
 
 Normalerweise wird im Handel zwischen Angebot und Nachfrage ein Gegenleistung für die Ressource
 ausgehandelt.
@@ -313,10 +313,19 @@ kann auch bemessen werden, wie groß der Schaden ist, wenn sie ausgebeutet wurde
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
 bestimmen." #footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objektive“ Ressourcen]
 
-Im KI-Kontext werden Daten zu einer wichtigen Wirtschaftlich wertvollen Ressource. Trotz dessen
-werden sie rechtlich nicht als Preis eingestuft, #footnote[vgl. OLG Stuttgart, Urteil vom
-  23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
-spielen wird.
+Diese Definition ermöglicht es, das Spektrum welches festlegt, was als Ressoure betitelt wird, zu
+erweitern. Sie legt fest, das Ressource keine feste gegebenheiten sind, son dern rein vom Kontext
+abhängig sind. Erst durch das Nutzen in einer Konkreten Situation kann es zum erreichen eines Ziehls
+beisteuern und erhhält so einen wert. Mit eingeschlossen werden, kann jetzt beispielsweise Wissen,
+das in einer Spezifischen Situation von Nutzen ist, welches sonst wertlos währe. Ebenso können Zeit
+oder Soziale Kontakte zum erreichen eines Ziehs dienen und somit Als Ressource definiert werden.
+
+
+
+// Im KI-Kontext werden Daten zu einer wichtigen Wirtschaftlich wertvollen Ressource. Trotz dessen
+// werden sie rechtlich nicht als Preis eingestuft, #footnote[vgl. OLG Stuttgart, Urteil vom
+//   23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
+// spielen wird.
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
 == Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
 
@@ -391,10 +400,11 @@ viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
 Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
-wohlhabende Schichten erkannt werden. In drastischen Bildern wird die kommende Strafe für diese
-Ausbeutung geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches
-vor allem den Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kritisch
-hinterfragt.
+wohlhabende Schichten erkannt werden. Der genutzte Wortlaut "ihr fetten Kühe auf dem Berge Samarias"
+#footnote[@BibelNachMartin2016 Amos 4, 1] verdeutlicht die Verachtung Amos gegenüber der
+ausbeutenden Schicht. In drastischen Bildern wird die kommende Strafe für diese Ausbeutung
+geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches vor allem den
+Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kritisch hinterfragt.
 #footnote[vgl. @BibelNachMartin2016 Amos 4, 1–4]
 == Anwendung der Gerechtigkeitsbegriffe
 
