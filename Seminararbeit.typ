@@ -122,7 +122,7 @@ abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleic
 Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantischen Tech-Konzernen
 schlagen kann. Amos spricht über die fetten Kühe. Damit meint er die wohlhabende Schicht welche, auf
 Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf kritisiert.
-#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1-4] Auch aus diesem Aspekt heraus lässt sich die
+#footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1–4] Auch aus diesem Aspekt heraus lässt sich die
 Frage aus biblischer Sicht beleuchten
 
 == Methodisches Vorgehen
@@ -382,7 +382,7 @@ Gerechtigkeitsbegriff.
 
 Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, können
 durch mehrere der Bibel zu entnehmende Beispiele Perspektiven eröffnet werden. Grundlegend stellt
-das Gleichnis von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matthäus 20,1-16]
+das Gleichnis von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matthäus 20,1–16]
 dar, dass Gerechtigkeit vor Gott nicht von der Leistung des Einzelnen abhängig ist. Dies bietet
 einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigkeit und
 @korrektiveGerechtigkeit angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so
@@ -391,11 +391,11 @@ viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
 Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
-wohlhabende Schichten erkannt werden. In drastischen Bildern wird die kommende Strafe für die
+wohlhabende Schichten erkannt werden. In drastischen Bildern wird die kommende Strafe für diese
 Ausbeutung geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches
-vor allem den Erwerb von Reichtum auf Kosten von Benachteiligten in den Mittelpunkt stellt und
-kritisch hinterfragt.
-#footnote[vgl. @BibelNachMartin2016 Amos 1-4]
+vor allem den Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kritisch
+hinterfragt.
+#footnote[vgl. @BibelNachMartin2016 Amos 4, 1–4]
 == Anwendung der Gerechtigkeitsbegriffe
 
 == Veränderungen durch KI
