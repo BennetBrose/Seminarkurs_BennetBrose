@@ -287,7 +287,8 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
 #pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
-== Ressourcen im klassischen Sinn
+== Arten von Ressourcen <ArtenRessourcen>
+// == Ressourcen im klassischen Sinn
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
 engeren Sinne Rohstoffe (natürliche Ressourcen). #footnote[@RessourcenAllgemein] Auf den relevanten
@@ -302,12 +303,13 @@ können konkret beispielsweise die #acrpl("GPU") in Rechenzentren sein.
 Normalerweise wird im Handel zwischen Angebot und Nachfrage ein Gegenleistung für die Ressource
 ausgehandelt.
 
-Für die Arbeit sind die Eigenschaften dieses Ressourcentypen wichtig. Zum einen ist sein Verbrauch
-meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden. Daran kann auch
-bemessen werden, wie groß der Schaden ist, sollten er ausgebeutet werden. #footnote[vgl.
-  @AusbeutungRessourcen]
+Für die Arbeit sind folgende Merkmale dieses Ressourcentypen wichtig. Zum einen ist sein Verbrauch
+meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden.
 
-== Abstrakte Ressourcen
+// Daran kann auch bemessen werden, wie groß der Schaden ist, sollten er ausgebeutet werden.
+// #footnote[vgl. @AusbeutungRessourcen]
+
+// == Abstrakte Ressourcen
 
 "Erst der Bezug auf den Kontext, d. h. auf die konkrete Situation und Aufgabenkonstellation, auf die
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
@@ -321,13 +323,29 @@ das in einer Spezifischen Situation von Nutzen ist, welches sonst wertlos währe
 oder Soziale Kontakte zum erreichen eines Ziehs dienen und somit Als Ressource definiert werden.
 
 
+== Verfügbarkeit von Ressourcen
+
+Aufbauend auf die Kategorisierung in @ArtenRessourcen, kann man diese weiter differenzieren in dem
+man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant:
+
+
+
+
+
+
+// Flaschenhals wandert weiter nach unten in der Produktionskette
+
+// Die Verfügbarkeit von Ressourcen ist von mehreren Faktoren Abhängig. Um Bewerten zu können, ob und
+// inwiefern durch bestimmtes Handeln die Verfügbarkeit beeinflusst wird müssen die einzelnen Faktoren
+// näher betrachtet werden.
+
+
 
 // Im KI-Kontext werden Daten zu einer wichtigen Wirtschaftlich wertvollen Ressource. Trotz dessen
 // werden sie rechtlich nicht als Preis eingestuft, #footnote[vgl. OLG Stuttgart, Urteil vom
 //   23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
 // spielen wird.
 == Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
-== Welche Auswirkungen hat die Verfügbarkeit von Ressourcen?
 
 = Die Kosten der Künstlichen Intelligenz
 == Monetäre Kosten für die Gesellschaft
