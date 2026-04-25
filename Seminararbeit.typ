@@ -380,8 +380,8 @@ Gerechtigkeitsbegriff.
 "Gerechtigkeit ist bei Gott mehr als eine ausgewogene Rechtsprechung."
 #footnote[@GerechtigkeitBasiswissenGlauben]
 
-Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, können durch
-mehrere der Bibel zu entnehmende Beispiele Perspektiven eröffnet werden. Grundlegend stellt
+Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, können
+durch mehrere der Bibel zu entnehmende Beispiele Perspektiven eröffnet werden. Grundlegend stellt
 das Gleichnis von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matthäus 20,1-16]
 dar, dass Gerechtigkeit vor Gott nicht von der Leistung des Einzelnen abhängig ist. Dies bietet
 einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigkeit und
@@ -393,7 +393,8 @@ Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Prop
 Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
 wohlhabende Schichten erkannt werden. In drastischen Bildern wird die kommende Strafe für die
 Ausbeutung geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches
-vor allem den Erwerb von Reichtum auf Kosten von Benachteiligten in den Mittelpunkt stellt.
+vor allem den Erwerb von Reichtum auf Kosten von Benachteiligten in den Mittelpunkt stellt und
+kritisch hinterfragt.
 #footnote[vgl. @BibelNachMartin2016 Amos 1-4]
 == Anwendung der Gerechtigkeitsbegriffe
 
