@@ -334,13 +334,18 @@ Zeithorizont nicht erneuert. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt 
 genutzt werden. Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht
 nachgeschaffen werden.
 
-*Recycelbarkeit: *
+*Recycelbarkeit: * Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
+unterschiedlichste Verfahren wieder in einen verwendbaren Zustand versetzt werden. So lassen sich
+auch erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden.
 
 *Erneuerbarkeit: *
 
 
 *Vorratsminderung: *
 
+
+
+#footnote[vgl. @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen]
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
 
