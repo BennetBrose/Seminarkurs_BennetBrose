@@ -371,30 +371,30 @@ Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Urspr
 Diese Gerechtigkeitsvorstellungen gründen ihren Ursprung in der Philosophie, der Lehre vom
 kritischen Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser
 Position ist die menschliche Logik, welche als wichtiges Werkzeug dient #footnote[vgl. @Philosophie
-  Abschnitt Disziplinen der Philosophie]. Diese ist jedoch nicht die einzige Perspektive von der die
-Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
+  Abschnitt "Disziplinen der Philosophie"]. Diese ist jedoch nicht die einzige Perspektive, von der
+die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
 rein rationalen Grundlagen beruhen, stößt man unter anderem auf den biblischen
 Gerechtigkeitsbegriff.
 
 === Der biblische Gerechtigkeitsbegriff <biblischeGerechtigkeit>
-"Gerechtigkeit ist bei Gott mehr als eine ausgewogene Rechtsprechung"
+"Gerechtigkeit ist bei Gott mehr als eine ausgewogene Rechtsprechung."
 #footnote[@GerechtigkeitBasiswissenGlauben]
 
-Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, kann durch
-mehrere aus der Bibel zu entnehmenden Beispielen, Perspektiven eröfnet werden. Gundlegend stellt das
-Gleichniss von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Mathäus 20,1-16] dar,
-das Gerechtigkeit vor Gott nicht von Leistung des einzelnen abhängig ist. Dies bietet einen Kontrast
-zu den Philosophischen Ansätzen die in @distributiveGerechtigkeit und @korrektiveGerechtigkeit
-angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so viel, wie viel er
-benötigt, unabhängig von erbrachten Leistungen.
+Im biblisch-theologischen Verständnis, wie es etwa von der #acr("EKD") dargestellt wird, können durch
+mehrere der Bibel zu entnehmende Beispiele Perspektiven eröffnet werden. Grundlegend stellt
+das Gleichnis von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matthäus 20,1-16]
+dar, dass Gerechtigkeit vor Gott nicht von der Leistung des Einzelnen abhängig ist. Dies bietet
+einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigkeit und
+@korrektiveGerechtigkeit angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so
+viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
 
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
-Besonderst in Amos 4 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
-wohlhabende Schichten entnommen werden. #footnote[vgl. @BibelNachMartin2016 Amos 1-3] In Drastischen
-Bildern wird die komende Strafe für die Ausbeutung geschildert. Dadurch kann ein Verständnis von
-Gerechtigkeit formuliert werden, welches vorallem den Erwerb von Reichtum auf Kosten von
-Benachteiligten in den Mittelpunkt stellt.
+Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
+wohlhabende Schichten erkannt werden. In drastischen Bildern wird die kommende Strafe für die
+Ausbeutung geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches
+vor allem den Erwerb von Reichtum auf Kosten von Benachteiligten in den Mittelpunkt stellt.
+#footnote[vgl. @BibelNachMartin2016 Amos 1-4]
 == Anwendung der Gerechtigkeitsbegriffe
 
 == Veränderungen durch KI
