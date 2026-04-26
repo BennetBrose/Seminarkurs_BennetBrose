@@ -3,7 +3,7 @@
   LLM: ("Large Language Model", "Large Language Models"),
   DL: ("Deep Learning", none),
   ML: ("Machine Learning",none),
-  KNN: ("künstliches Neuronales Netz", "künstliche Neuronale Netze"),
+  KNN: ("künstliches neuronales Netz", "künstliche neuronale Netze"),
   KN: ("künstliches Neuron", "künstliche Neuronen"),
   EVA: ("Eingabe Verarbeitung Ausgabe",none),
   GPT: ("Generative Pretrained Transformer", "Generative Pretrained Transformers"),

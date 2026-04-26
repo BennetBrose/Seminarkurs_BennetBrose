@@ -159,10 +159,10 @@ genutzt werden. Auch Bildgeneratoren wie Midjourney erfüllen die geforderten Ra
 Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify sowie Sprachassistenten
 beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 
-Systeme deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise, autonome
+Systeme, deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise autonome
 Waffensysteme oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
 weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen operieren und
-keinen direkten Kontakt zum allgemeine Nutzer haben. Die betrachteten Systeme hingegen zeichnen sich
+keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme hingegen zeichnen sich
 durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 #pagebreak() // erstmal nur zur Übersicht
@@ -192,7 +192,7 @@ um darauf aufbauend eine differenzierte Bewertung ihrer Auswirkungen vornehmen z
 #text(size: 0.9em)[Eigene Darstellung, angelehnt an #footnote[vgl. @DeepLearningVs Absazt Was ist-
     Deeplearning, Machinelearning]]
 
-#acrpl("LLM") wie jene von OpenAI basieren auf sogenannten Neuronalen Netzen und der
+#acrpl("LLM") wie jene von OpenAI basieren auf sogenannten neuronalen Netzen und der
 Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
 besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien, darunter auch das
 *#acr("ML")*. Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
@@ -203,7 +203,7 @@ ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert
 großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
   Absatz "Deep Learning"].
 
-== Künstliche Neuronale Netze
+== Künstliche neuronale Netze
 #v(0.5em)
 #figure(
   image("grafiken/künstliches_neuron.drawio.png", width: 88%),
@@ -250,16 +250,16 @@ festgelegt werden#footnote[vgl. @loockNeuralNetworksBasis2025].
 Die Frage ist jetzt: Warum muss das Netz trainiert werden? Das lässt sich an einem Beispiel
 verdeutlichen. Angenommen, man gibt an die Eingänge des Netzes die Pixelwerte eines Hundebildes. Am
 Ausgang erwartet man eine Eins für *Hund*. Mit den zufällig generierten Gewichtungen erhält man aber
-einen Zufälligen Wert und nicht die erwartete *Eins*. Deshalb muss das Netz Trainiert werden.
+einen zufälligen Wert und nicht die erwartete *Eins*. Deshalb muss das Netz trainiert werden.
 
 Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
 Nach dem Anlegen eines Datensatzes wird vereinfacht gesagt über eine sogenannte Fehlerfunktion
-berrechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
-Durchlauf beginnt von neuem#footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze
+berechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
+Durchlauf beginnt von neuem #footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze
   S.35, Fehlerrückführung].
 
 Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
-oder weniger genau an der *Eins* für Hund am Ausgang zu gelangen.
+oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
 
 In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden wo die Quelle des
 resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
@@ -274,7 +274,7 @@ bekannt, nur der Weg dahin muss gefunden werden #footnote[vgl. @Kriesel2007Neura
 
 Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber genauso auf dem Prinzip,
 der Teilung zwischen Lern- und Abfrage-Modus #footnote[vgl. @BrockhausNeuronaleNetze]. Überwachtes
-Lernen als Beispiel zeigt gut, das Trainieren von immer größeren Systemen auf Grund von zyklischer
+Lernen als Beispiel zeigt gut, dass Trainieren von immer größeren Systemen auf Grund von zyklischer
 Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
 // === Kosten
@@ -292,15 +292,15 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
 engeren Sinne Rohstoffe (natürliche Ressourcen). #footnote[@RessourcenAllgemein] Auf den relevanten
-Arbeitsbereich reduziert sind dies konkret die benötigten Ressourcen wie Strom und dessen Erzeugung
-welche benötigt werden, um Rechenzentren operieren zu können. Als weiteres Beispiel kann Wasser, das
-zur Kühlung verwendet wird und die Immobilie in der das Rechenzentrum steht, aufgeführt werden.
+Arbeitsbereich reduziert, sind dies konkret die benötigten Ressourcen wie Strom und dessen Erzeugung
+welche benötigt werden, um Rechenzentren betreiben zu können. Als weiteres Beispiel kann Wasser, das
+zur Kühlung verwendet wird und die Immobilie, in der das Rechenzentrum steht, aufgeführt werden.
 
-Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware so wie Software ergänzen.
+Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware sowie Software ergänzen.
 Diese Dimension kann als Systemressource betitelt werden #footnote[vgl. @RessourcenInformatik]. Dies
 können konkret beispielsweise die #acrpl("GPU") in Rechenzentren sein.
 
-Normalerweise wird im Handel zwischen Angebot und Nachfrage ein Gegenleistung für die Ressource
+Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung für die Ressource
 ausgehandelt.
 
 Für die Arbeit sind folgende Merkmale dieses Ressourcentypen wichtig. Zum einen ist sein Verbrauch
@@ -315,12 +315,12 @@ meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet wer
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
 bestimmen." #footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objektive“ Ressourcen]
 
-Diese Definition ermöglicht es, das Spektrum welches festlegt, was als Ressoure betitelt wird, zu
-erweitern. Sie legt fest, das Ressource keine feste gegebenheiten sind, son dern rein vom Kontext
-abhängig sind. Erst durch das Nutzen in einer Konkreten Situation kann es zum erreichen eines Ziehls
-beisteuern und erhhält so einen wert. Mit eingeschlossen werden, kann jetzt beispielsweise Wissen,
-das in einer Spezifischen Situation von Nutzen ist, welches sonst wertlos währe. Ebenso können Zeit
-oder Soziale Kontakte zum erreichen eines Ziehs dienen und somit Als Ressource definiert werden.
+Diese Definition ermöglicht es, das Spektrum, welches festlegt, was als Ressource betitelt wird, zu
+erweitern. Sie legt fest, dass Ressourcen keine festen Gegebenheiten sind, sondern rein vom Kontext
+abhängig sind. Erst durch das Nutzen in einer konkreten Situation kann es zum Erreichen eines Ziels
+beisteuern und erhält so einen Wert. Mit eingeschlossen werden kann jetzt beispielsweise Wissen,
+das in einer spezifischen Situation von Nutzen ist, welches sonst wertlos wäre. Ebenso können Zeit
+oder soziale Kontakte zum Erreichen eines Ziels dienen und somit als Ressource definiert werden.
 
 
 == Verfügbarkeit von Ressourcen
@@ -330,10 +330,10 @@ man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Ar
 sind Kombinationen dieser Eigenschaften möglich und der Regelfall. #footnote[vgl.
   @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
-*Erschöpfbarkeit: * Diese Eigenschaft sagt über eine Ressource aus, das sie sich im menschlichen
-Zeithorizont nicht ausreichend erneuert. Die Erneurung dieser Ressourcen erfolgt über geologische
-Zeiträume. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt gehandelt und gearbeitet werden.
-Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht nachgeschaffen werden.
+*Erschöpfbarkeit: * Diese Eigenschaft sagt über eine Ressource aus, dass sie sich im menschlichen
+Zeithorizont nicht ausreichend erneuert. Die Erneuerung dieser Ressourcen erfolgt über geologische
+Zeiträume. Mit dem vorhandenen Bestand kann zum Ist-Zeitpunkt gehandelt und gearbeitet werden.
+Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht nachgeschafft werden.
 
 *Recycelbarkeit: * Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
 unterschiedlichste Verfahren wieder in einen verwendbaren Zustand versetzt werden. So lassen sich
@@ -342,15 +342,15 @@ diese Eigenschaft werden durch die Nutzung zerstört.
 
 *Erneuerbarkeit: * Gibt an, ob die Ressource reproduzierbar ist. Dabei ist eine Unterscheidung
 zwischen natürlicher und aktiver Erneuerung vorzunehmen. Natürliche Erneuerung bezeichnet die
-Fähigkeit einer Ressource, den Erneuerungszyklus ohne intervention des Menschens durchzuführen.
-Aktive Regeneration hingegen ermöglicht es, durch geziehltes Handeln eine Ressource zu
+Fähigkeit einer Ressource, den Erneuerungszyklus ohne Intervention des Menschen durchzuführen.
+Aktive Regeneration hingegen ermöglicht es, durch gezieltes Handeln eine Ressource zu
 vervielfältigen.
 
 *Vorratsminderung* Man unterscheidet außerdem zwischen erneuerbaren Ressourcen mit und ohne
-Vorratsminderung. Erneuerbare Ressourcen ohne Vorratsminderung können abgegriffen werden ohne das
+Vorratsminderung. Erneuerbare Ressourcen ohne Vorratsminderung können abgegriffen werden, ohne dass
 dies auswirkung auf den Gesamtbestand hat. Bei erneuerbaren Ressourcen mit Vorratsminderung hingegen
 kann bei übermäßigem Nutzen der Gesamtbestand über einen Zeitraum nicht mehr vollständig regeneriert
-werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge welche sich erneuert. Somit
+werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge, welche sich erneuert. Somit
 nimmt der Gesamtbestand stetig ab.
 
 
