@@ -359,13 +359,13 @@ dann hoffe ich ehrlich, dass ihr mich darauf hinweist.
 
 Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel verdeutlichen. Als Beispiel habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun." Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
-	Dafür werde ich in der Arbeit mögliche Erleichterungen, aber auch Herausforderungen beleuchten und diese abschließend gegeneinander abwägen.
+Dafür werde ich in der Arbeit mögliche Erleichterungen, aber auch Herausforderungen beleuchten und diese abschließend gegeneinander abwägen.
 
 
 
-	Gründungsmision (ofizielle Website, schon gespeichert, später Zitieren):
+Gründungsmision (ofizielle Website, schon gespeichert, später Zitieren):
 
-	OpenAI wurde im Jahr 2015 als gemeinnützige Organisation gegründet. Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun.
+OpenAI wurde im Jahr 2015 als gemeinnützige Organisation gegründet. Wir wollen sicherstellen, dass künstliche allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was wir tun.
 
 
 

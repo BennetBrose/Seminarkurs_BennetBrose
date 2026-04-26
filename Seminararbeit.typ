@@ -288,7 +288,7 @@ Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 #pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
 == Arten von Ressourcen <ArtenRessourcen>
-// == Ressourcen im klassischen Sinn
+// Ressourcen im klassischen Sinn
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
 engeren Sinne Rohstoffe (natürliche Ressourcen). #footnote[@RessourcenAllgemein] Auf den relevanten
@@ -309,7 +309,7 @@ meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet wer
 // Daran kann auch bemessen werden, wie groß der Schaden ist, sollten er ausgebeutet werden.
 // #footnote[vgl. @AusbeutungRessourcen]
 
-// == Abstrakte Ressourcen
+// Abstrakte Ressourcen
 
 "Erst der Bezug auf den Kontext, d. h. auf die konkrete Situation und Aufgabenkonstellation, auf die
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
@@ -336,16 +336,21 @@ nachgeschaffen werden.
 
 *Recycelbarkeit: * Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
 unterschiedlichste Verfahren wieder in einen verwendbaren Zustand versetzt werden. So lassen sich
-auch erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden.
+auch erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden. Ressourcen ohne diese
+Eigenschaft werden durch die Nutzung zerstört.
 
-*Erneuerbarkeit: *
+*Erneuerbarkeit: * Gibt an, ob die Ressource reproduzierbar ist. Dabei ist eine Unterscheidung
+zwischen natürlicher und aktiver Erneuerung vorzunehmen. Natürliche Erneuerung bezeichnet die
+Fähigkeit einer Ressource, den Erneuerungszyklus ohne intervention des Menschens durchzuführen.
+Aktive Regeneration hingegen ermöglicht es, durch geziehltes Handeln eine Ressource zu
+vervielfältigen.
 
 
 *Vorratsminderung: *
 
 
 
-#footnote[vgl. @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen]
+#footnote[vgl. @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
 
