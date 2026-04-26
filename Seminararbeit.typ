@@ -330,7 +330,7 @@ man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Ar
 sind Kombinationen dieser Eigenschaften möglich und der Regelfall:
 
 *Erschöpfbarkeit: * Diese Eigenschaft sagt über eine Ressource aus, das sie sich im menschlichen
-Zeithorizont nicht erneuert. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt gehandelt und
+Zeithorizont nicht erneuert. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt gehandelt und0000
 genutzt werden. Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht
 nachgeschaffen werden.
 
@@ -345,8 +345,11 @@ Fähigkeit einer Ressource, den Erneuerungszyklus ohne intervention des Menschen
 Aktive Regeneration hingegen ermöglicht es, durch geziehltes Handeln eine Ressource zu
 vervielfältigen.
 
-
-*Vorratsminderung: *
+Man unterscheidet außerdem zwischen Ressourcen mit und ohne Vorratsminderung. Ressourcen ohne
+Vorratsminderung können abgegriffen werden ohne das dies auswirkung auf den Gesamtbestand hat. Bei
+Ressourcen mit Vorratsminderung hingegen kann bei übermäßigem Nutzen der Gesamtbestand über einen
+Zeitraum nicht mehr vollständig regeneriert werden. Dies liegt daran, dass der Verbrauch größer ist
+als die Menge welche sich erneuert. Somit nimmt der Gesamtbestand stetig ab.
 
 
 
