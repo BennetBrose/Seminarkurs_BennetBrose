@@ -327,17 +327,18 @@ oder Soziale Kontakte zum erreichen eines Ziehs dienen und somit Als Ressource d
 
 Aufbauend auf die Kategorisierung in @ArtenRessourcen, kann man diese weiter differenzieren in dem
 man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant, dabei
-sind Kombinationen dieser Eigenschaften möglich und der Regelfall:
+sind Kombinationen dieser Eigenschaften möglich und der Regelfall. #footnote[vgl.
+  @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
 *Erschöpfbarkeit: * Diese Eigenschaft sagt über eine Ressource aus, das sie sich im menschlichen
-Zeithorizont nicht erneuert. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt gehandelt und0000
-genutzt werden. Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht
-nachgeschaffen werden.
+Zeithorizont nicht ausreichend erneuert. Die Erneurung dieser Ressourcen erfolgt über geologische
+Zeiträume. Mit dem vorhandenen Bestand kann zum ist-Zeitpunkt gehandelt und gearbeitet werden.
+Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht nachgeschaffen werden.
 
 *Recycelbarkeit: * Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
 unterschiedlichste Verfahren wieder in einen verwendbaren Zustand versetzt werden. So lassen sich
-auch erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden. Ressourcen ohne diese
-Eigenschaft werden durch die Nutzung zerstört.
+auch manche erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden. Ressourcen ohne
+diese Eigenschaft werden durch die Nutzung zerstört.
 
 *Erneuerbarkeit: * Gibt an, ob die Ressource reproduzierbar ist. Dabei ist eine Unterscheidung
 zwischen natürlicher und aktiver Erneuerung vorzunehmen. Natürliche Erneuerung bezeichnet die
@@ -345,15 +346,15 @@ Fähigkeit einer Ressource, den Erneuerungszyklus ohne intervention des Menschen
 Aktive Regeneration hingegen ermöglicht es, durch geziehltes Handeln eine Ressource zu
 vervielfältigen.
 
-Man unterscheidet außerdem zwischen Ressourcen mit und ohne Vorratsminderung. Ressourcen ohne
-Vorratsminderung können abgegriffen werden ohne das dies auswirkung auf den Gesamtbestand hat. Bei
-Ressourcen mit Vorratsminderung hingegen kann bei übermäßigem Nutzen der Gesamtbestand über einen
-Zeitraum nicht mehr vollständig regeneriert werden. Dies liegt daran, dass der Verbrauch größer ist
-als die Menge welche sich erneuert. Somit nimmt der Gesamtbestand stetig ab.
+*Vorratsminderung* Man unterscheidet außerdem zwischen erneuerbaren Ressourcen mit und ohne
+Vorratsminderung. Erneuerbare Ressourcen ohne Vorratsminderung können abgegriffen werden ohne das
+dies auswirkung auf den Gesamtbestand hat. Bei erneuerbaren Ressourcen mit Vorratsminderung hingegen
+kann bei übermäßigem Nutzen der Gesamtbestand über einen Zeitraum nicht mehr vollständig regeneriert
+werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge welche sich erneuert. Somit
+nimmt der Gesamtbestand stetig ab.
 
 
 
-#footnote[vgl. @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
 
