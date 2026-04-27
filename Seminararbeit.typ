@@ -357,12 +357,18 @@ ausgehandelt. Anhand der Eigenschaften in @EigenschaftenRessourcen kann das Verh
 schrittweise erleutert werden. Soll ein Preis für Erschöpfbare, nicht Recyckelbare Ressourcen
 gefunden werden, wird dieser Preis bei konstanter Nachfrage vermutlich über einen Zeitraum steigen.
 Dies ist darauf zurückzuführen, das der Bestand und somit das Angebot nur sinken kann. Dieses
-Prinzip nennt sich Verkäufermarkt. #footnote[vgl. @BrockhausVerkaufermarkt]
+Prinzip wird als Verkäufermarkt bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt]
 
 Dieses Verhalten wird verändert wenn Erschöpfbare aber Recycelbare Ressourcen betrachtet werden. Da
 dies bei ihrer Nutzung nicht verbraucht werden, können diese Recycelet werden. Somit ist eine
 Preissteigerung nur im Ramen der Recyclekosten zu erwarten. Diese Bestimmen maßgeblich ob es ein
 wirtschaftliches Verfahren ist.
+
+Ein anderes Prinzip kann bei vielen Erneuerbaren Ressourcen beobachtet werden. Durch das oft sehr
+hohe Angebot kommt es zu einem Angebotsüberhang. Die Gegebenheiten sind gegensätzlich der
+Verkäufermarkt weshalb es Käufermakrt genannt wird #footnote[vgl. @BrockhausKaufermarkt]. Masgeblich
+für den Ressourcenpreis sind hier oft nicht der Materialwert, sondern die Kosten, welche anfallen um
+die Ressource zu Gewinnen.
 
 == Verfügbarkeit von Ressourcen
 
