@@ -210,39 +210,33 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. 
   caption: [Künstliches Neuron],
 ) <kuenstliches_neuron>
 #v(-0.5em)
-#text(size: 0.9em)[Eigene Bearbeitung der Originaldarstellung#footnote[vgl.
-    @ArtificialNeuronModelDeutschpng CC BY-SA 3.0] .]
+#text(size: 0.9em)[Eigene Bearbeitung der Originaldarstellung. #footnote[vgl.
+    @ArtificialNeuronModelDeutschpng CC BY-SA 3.0]
+]
 
 In @was_sind_llms wurden mehrmals #acrpl("KNN") als fundamentale Technologie für KI erwähnt.
 Aufgebaut sind diese Netze aus vielen einzelnen #acrpl("KN"), in @kuenstliches_neuron vereinfacht
 dargestellt. Sie sind im Grunde genommen mathematische Funktionen, die vom Prinzip biologischer
-Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name #footnote[vgl.
-  @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)].
+Neuronen des menschlichen Gehirns inspiriert sind, daher auch deren Name. #footnote[vgl.
+  @BrockhausNeuronaleNetze Abschnitt: Neuronale Netze (Informatik)]
 
 Das #acr("KN") in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und lässt sich in
-Abschnitte einteilen.
-
-Der erste ist die *Eingabeschicht*, diese kann beliebig viele Eingabewerte $x_1$ bis $x_n$
-entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes.
-
-Jeder Eingabewert wird danach mit festgelegten *Gewichtungen* in seinem Einfluss auf den Ausgabewert
-vermindert oder verstärkt #footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
-  Neuron]. Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert.
-
-In der *Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des
-vorherigen Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$
-
-Diese Summe wird zum Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$
-zu erhalten. Diese werden in ihrem Wertebereich durch die Art der Funktion begrenzt #footnote[vgl.
+Abschnitte einteilen. Der erste ist die *Eingabeschicht*, diese kann beliebig viele Eingabewerte
+$x_1$ bis $x_n$ entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes. Jeder
+Eingabewert wird danach mit festgelegten *Gewichtungen* in seinem Einfluss auf den Ausgabewert
+vermindert oder verstärkt. #footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
+  Neuron] Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert. In der
+*Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des vorherigen
+Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$ Diese Summe wird zum
+Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$ zu erhalten. Diese
+werden in ihrem Wertebereich durch die Art der Funktion begrenzt. #footnote[vgl.
   @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S.23, Die
-  Transferfunktionen].
-
-Die Ausgänge mehrerer einzelnen #acrpl("KN") können an Eingänge weiterer KNs geschaltet werden, um
-so große Netze zu bilden.
+  Transferfunktionen] Die Ausgänge mehrerer einzelnen #acrpl("KN") können an Eingänge weiterer KNs
+geschaltet werden, um so große Netze zu bilden.
 
 
 
-== Trainieren von künstlichen neuronalen Netzen
+== Trainieren von künstlichen neuronalen Netzen <trainieren>
 
 Die #acrpl("KNN") haben jetzt sehr viele Gewichtungen, welche vor dem Training mit zufälligen Werten
 festgelegt werden#footnote[vgl. @loockNeuralNetworksBasis2025].
@@ -263,27 +257,41 @@ oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
 
 In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden wo die Quelle des
 resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
-mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen #footnote[vgl.
-  @jornfischerGrundlagenNeuronaleNetze S.38, Gewichtsänderung versteckte Schicht].
-
-Dies benötigt allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
+mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen. #footnote[vgl.
+  @jornfischerGrundlagenNeuronaleNetze S.38, Gewichtsänderung versteckte Schicht] Dies benötigt
+allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
 
 Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und Ausgabewert
-bekannt, nur der Weg dahin muss gefunden werden #footnote[vgl. @Kriesel2007NeuralNetworks S.55,
-  Abschnitt 4.1.3].
+bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl. @Kriesel2007NeuralNetworks S.55,
+  Abschnitt 4.1.3]
 
 Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber genauso auf dem Prinzip,
-der Teilung zwischen Lern- und Abfrage-Modus #footnote[vgl. @BrockhausNeuronaleNetze]. Überwachtes
+der Teilung zwischen Lern- und Abfrage-Modus. #footnote[vgl. @BrockhausNeuronaleNetze] Überwachtes
 Lernen als Beispiel zeigt gut, dass Trainieren von immer größeren Systemen auf Grund von zyklischer
 Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
 // === Kosten
 // === Dauer
 // === Bedingungen
+#pagebreak() // erstmal nur zur Übersicht
+= Das "bessere“ Leben durch KI
 
-= Das "bessere" Leben durch KI
-== Für welche Einsatzfelder sind aktuelle KI Systeme geeignet?
-=== Positive Auswirkungen und ihre Grenzen
+== Fähigkeiten aktueller KI-Systeme
+
+Anhand der Technischen umsetzung wie in @trainieren angedeutet, kann man herausarbeiten, wozu
+KI-Systeme fähig sind.
+
+
+
+#pagebreak() // erstmal nur zur Übersicht
+*Bildgenerierung*
+
+*Empfehlungsalgorythmen*
+
+
+== Auswirkungen auf das Leben
+=== Positive Auswirkungen
+=== Grenzen und Probleme
 
 #pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
@@ -359,8 +367,8 @@ schrittweise erleutert werden.
 Soll ein Preis für Erschöpfbare, nicht Recyckelbarer Ressourcen gefunden werden, wird dieser Preis
 bei konstanter Nachfrage vermutlich über einen Zeitraum steigen. Dies ist darauf zurückzuführen, das
 der Bestand und somit das Angebot nur sinken kann. Dieses Prinzip wird als Verkäufermarkt
-bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt] Der Verkäufer gibt dabei maßgeblich den Preis an und
-der Käufer muss die verfügbare Bedingungen weitgehend akzeptieren.
+bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt] Der Verkäufer gibt dabei maßgeblich den Preis
+an und der Käufer muss die verfügbare Bedingungen weitgehend akzeptieren.
 
 Dieses Verhalten wird verändert wenn Erschöpfbare aber Recycelbare Ressourcen betrachtet werden. Da
 dies bei ihrer Nutzung nicht Zerstört werden, können sie Recycelet werden. Dies hat zur folge, das
@@ -371,13 +379,9 @@ Auswirkung auf den Preis.
 Ein anderes Prinzip kann bei vielen Erneuerbaren Ressourcen beobachtet werden. Durch das potentielle
 hohe Angebot kann es zu einem Angebotsüberhang kommen. Die Gegebenheiten sind gegensätzlich zum
 Verkäufermarkt weshalb hier von einem Käufermarkt gesprochen wird. #footnote[vgl.
-  @BrockhausKaufermarkt] Masgeblich für den Ressourcenpreis sind hier oft nicht der Materialwert,
-sondern die Kosten, welche für die Bereitstellung der Ressource anfallen. Hier Kann der Käufer aus
-dem Überangebot auswählen was in der Regel zu sinkenden Preisen führt.
-
-== Verfügbarkeit von Ressourcen
-
-// Anhand dieser Eigenschaften kann
+  @BrockhausKaufermarkt] Hier Kann der Käufer aus dem Überangebot auswählen was in der Regel zu
+sinkenden Preisen führt. Masgeblich für den Ressourcenpreis sind dabei oft nicht der Materialwert,
+sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
@@ -392,8 +396,6 @@ dem Überangebot auswählen was in der Regel zu sinkenden Preisen führt.
 // werden sie rechtlich nicht als Preis eingestuft, #footnote[vgl. OLG Stuttgart, Urteil vom
 //   23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
 // spielen wird.
-== Ressourcen Knappheit
-
 
 = Die Kosten der Künstlichen Intelligenz
 == Monetäre Kosten für die Gesellschaft
