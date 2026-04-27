@@ -354,25 +354,30 @@ nimmt der Gesamtbestand stetig ab.
 
 Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung für Ressourcen
 ausgehandelt. Anhand der Eigenschaften in @EigenschaftenRessourcen kann das Verhalten des Angebots
-schrittweise erleutert werden. Soll ein Preis für Erschöpfbare, nicht Recyckelbare Ressourcen
-gefunden werden, wird dieser Preis bei konstanter Nachfrage vermutlich über einen Zeitraum steigen.
-Dies ist darauf zurückzuführen, das der Bestand und somit das Angebot nur sinken kann. Dieses
-Prinzip wird als Verkäufermarkt bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt]
+schrittweise erleutert werden.
+
+Soll ein Preis für Erschöpfbare, nicht Recyckelbarer Ressourcen gefunden werden, wird dieser Preis
+bei konstanter Nachfrage vermutlich über einen Zeitraum steigen. Dies ist darauf zurückzuführen, das
+der Bestand und somit das Angebot nur sinken kann. Dieses Prinzip wird als Verkäufermarkt
+bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt] Der Verkäufer gibt dabei maßgeblich den Preis an und
+der Käufer muss die verfügbare Bedingungen weitgehend akzeptieren.
 
 Dieses Verhalten wird verändert wenn Erschöpfbare aber Recycelbare Ressourcen betrachtet werden. Da
-dies bei ihrer Nutzung nicht verbraucht werden, können diese Recycelet werden. Somit ist eine
-Preissteigerung nur im Ramen der Recyclekosten zu erwarten. Diese Bestimmen maßgeblich ob es ein
-wirtschaftliches Verfahren ist.
+dies bei ihrer Nutzung nicht Zerstört werden, können sie Recycelet werden. Dies hat zur folge, das
+die Verfügbarkeit stabilisiert werden kann, wodurch Preissteigerungen üblicherweise durch die
+Recyclingkosten verursacht werden. Trozdem hat das Prinzip der Nahchfrage und Angebots eine
+Auswirkung auf den Preis.
 
-Ein anderes Prinzip kann bei vielen Erneuerbaren Ressourcen beobachtet werden. Durch das oft sehr
-hohe Angebot kommt es zu einem Angebotsüberhang. Die Gegebenheiten sind gegensätzlich der
-Verkäufermarkt weshalb es Käufermakrt genannt wird #footnote[vgl. @BrockhausKaufermarkt]. Masgeblich
-für den Ressourcenpreis sind hier oft nicht der Materialwert, sondern die Kosten, welche anfallen um
-die Ressource zu Gewinnen.
+Ein anderes Prinzip kann bei vielen Erneuerbaren Ressourcen beobachtet werden. Durch das potentielle
+hohe Angebot kann es zu einem Angebotsüberhang kommen. Die Gegebenheiten sind gegensätzlich zum
+Verkäufermarkt weshalb hier von einem Käufermarkt gesprochen wird. #footnote[vgl.
+  @BrockhausKaufermarkt] Masgeblich für den Ressourcenpreis sind hier oft nicht der Materialwert,
+sondern die Kosten, welche für die Bereitstellung der Ressource anfallen. Hier Kann der Käufer aus
+dem Überangebot auswählen was in der Regel zu sinkenden Preisen führt.
 
 == Verfügbarkeit von Ressourcen
 
-Anhand dieser Eigenschaften kann j
+// Anhand dieser Eigenschaften kann
 
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
