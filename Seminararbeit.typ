@@ -162,8 +162,8 @@ beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 Systeme, deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise autonome
 Waffensysteme oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
 weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen operieren und
-keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme hingegen zeichnen sich
-durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
+keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme hingegen zeichnen
+sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 #pagebreak() // erstmal nur zur Übersicht
 
@@ -255,8 +255,8 @@ einen zufälligen Wert und nicht die erwartete *Eins*. Deshalb muss das Netz tra
 Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
 Nach dem Anlegen eines Datensatzes wird vereinfacht gesagt über eine sogenannte Fehlerfunktion
 berechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
-Durchlauf beginnt von neuem #footnote[vgl. @bildungWasIstKI2024; @jornfischerGrundlagenNeuronaleNetze
-  S.35, Fehlerrückführung].
+Durchlauf beginnt von neuem #footnote[vgl. @bildungWasIstKI2024;
+  @jornfischerGrundlagenNeuronaleNetze S.35, Fehlerrückführung].
 
 Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
 oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
@@ -300,9 +300,6 @@ Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware sowie 
 Diese Dimension kann als Systemressource betitelt werden #footnote[vgl. @RessourcenInformatik]. Dies
 können konkret beispielsweise die #acrpl("GPU") in Rechenzentren sein.
 
-Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung für die Ressource
-ausgehandelt.
-
 Für die Arbeit sind folgende Merkmale dieses Ressourcentypen wichtig. Zum einen ist sein Verbrauch
 meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden.
 
@@ -318,12 +315,11 @@ bestimmen." #footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objekti
 Diese Definition ermöglicht es, das Spektrum, welches festlegt, was als Ressource betitelt wird, zu
 erweitern. Sie legt fest, dass Ressourcen keine festen Gegebenheiten sind, sondern rein vom Kontext
 abhängig sind. Erst durch das Nutzen in einer konkreten Situation kann es zum Erreichen eines Ziels
-beisteuern und erhält so einen Wert. Mit eingeschlossen werden kann jetzt beispielsweise Wissen,
-das in einer spezifischen Situation von Nutzen ist, welches sonst wertlos wäre. Ebenso können Zeit
-oder soziale Kontakte zum Erreichen eines Ziels dienen und somit als Ressource definiert werden.
+beisteuern und erhält so einen Wert. Mit eingeschlossen werden kann jetzt beispielsweise Wissen, das
+in einer spezifischen Situation von Nutzen ist, welches sonst wertlos wäre. Ebenso können Zeit oder
+soziale Kontakte zum Erreichen eines Ziels dienen und somit als Ressource definiert werden.
 
-
-== Verfügbarkeit von Ressourcen
+== Eigenschaften von Ressourcen <EigenschaftenRessourcen>
 
 Aufbauend auf die Kategorisierung in @ArtenRessourcen, kann man diese weiter differenzieren in dem
 man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant, dabei
@@ -354,6 +350,20 @@ werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge, welche 
 nimmt der Gesamtbestand stetig ab.
 
 
+== Kosten von Ressourcen
+
+Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung für Ressourcen
+ausgehandelt. Anhand der Eigenschaften in @EigenschaftenRessourcen kann das Verhalten des Angebots
+schrittweise erleutert werden. Soll ein Preis für Erschöpfbare, nicht Recyckelbare Ressourcen
+gefunden werden, wird dieser Preis bei konstanter Nachfrage vermutlich über einen Zeitraum steigen.
+Dies ist darauf zurückzuführen, das der Bestand und somit das Angebot nur sinken kann. Dieses
+Prinzip nennt sich Verkäufermarkt. #footnote[vgl. @BrockhausVerkaufermarkt]
+
+
+
+== Verfügbarkeit von Ressourcen
+
+Anhand dieser Eigenschaften kann j
 
 
 // Flaschenhals wandert weiter nach unten in der Produktionskette
@@ -368,7 +378,8 @@ nimmt der Gesamtbestand stetig ab.
 // werden sie rechtlich nicht als Preis eingestuft, #footnote[vgl. OLG Stuttgart, Urteil vom
 //   23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
 // spielen wird.
-== Was unterscheidet physische Ressourcen von abstrakten Ressourcen und warum werden sie Wertvoller?
+== Ressourcen Knappheit
+
 
 = Die Kosten der Künstlichen Intelligenz
 == Monetäre Kosten für die Gesellschaft
