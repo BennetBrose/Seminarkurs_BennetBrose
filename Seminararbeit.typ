@@ -359,7 +359,10 @@ gefunden werden, wird dieser Preis bei konstanter Nachfrage vermutlich über ein
 Dies ist darauf zurückzuführen, das der Bestand und somit das Angebot nur sinken kann. Dieses
 Prinzip nennt sich Verkäufermarkt. #footnote[vgl. @BrockhausVerkaufermarkt]
 
-
+Dieses Verhalten wird verändert wenn Erschöpfbare aber Recycelbare Ressourcen betrachtet werden. Da
+dies bei ihrer Nutzung nicht verbraucht werden, können diese Recycelet werden. Somit ist eine
+Preissteigerung nur im Ramen der Recyclekosten zu erwarten. Diese Bestimmen maßgeblich ob es ein
+wirtschaftliches Verfahren ist.
 
 == Verfügbarkeit von Ressourcen
 
