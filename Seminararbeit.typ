@@ -297,7 +297,12 @@ entsprechen.
 Komunikationsmediums mit Menschen oder anderen Systemen zu Komunizieren und so wechselseitig
 aufeinander zu reagieren.
 
-
+An der auflistung wird deutlich, das die Fähigkeiten aufeinander aufbauen und teilweise miteinander
+Kaskadiert sind. Dadurch können sie kombiniert werden, um komplexere Systeme und Funktionalitäten zu
+ermöglichen. Empfehlungsalgorithmen beispielsweise kombinieren Mustererkennung und Vorhersage.
+Zuerst werden Daten über das Nutzerverhalten auf wiederkehrende Strukturen analysiert. Auf dieser
+Grundlagen wird eine statistische Prognose über Interesse oder zukünftiges Verhalten erstellt.
+#footnote[vgl. @hirtRecommenderSystems2021 S.69-70 "Herausforderungen für Empfehlungssysteme"]
 
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
