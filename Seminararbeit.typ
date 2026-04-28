@@ -293,7 +293,9 @@ Vorhersage zu treffen.
 grundlage erlernter Mustern, neue Inhalte zu erzeugen, welche in ihrer Struktur den Trainingsdaten
 entsprechen.
 
-*Interaktion*
+*Interaktion* Diese Fähigkeit ermöglicht es KI-Systeme, durch die Verarbeitung eines
+Komunikationsmediums mit Menschen oder anderen Systemen zu Komunizieren und so wechselseitig
+aufeinander zu reagieren.
 
 
 
