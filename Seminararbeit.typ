@@ -263,32 +263,37 @@ allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
 
 Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und Ausgabewert
 bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl. @Kriesel2007NeuralNetworks S.55,
-  Abschnitt 4.1.3]
+  Abschnitt 4.1.3] Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber
+genauso auf dem Prinzip, der Teilung zwischen Lern- und Abfrage-Modus. #footnote[vgl.
+  @BrockhausNeuronaleNetze] Überwachtes Lernen als Beispiel zeigt gut, dass Trainieren von immer
+größeren Systemen auf Grund von zyklischer Optimierung des Systems sehr viele Rechenressourcen und
+somit Energie benötigt.
 
-Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber genauso auf dem Prinzip,
-der Teilung zwischen Lern- und Abfrage-Modus. #footnote[vgl. @BrockhausNeuronaleNetze] Überwachtes
-Lernen als Beispiel zeigt gut, dass Trainieren von immer größeren Systemen auf Grund von zyklischer
-Optimierung des Systems sehr viele Rechenressourcen und somit Energie benötigt.
 
-// === Kosten
-// === Dauer
-// === Bedingungen
 #pagebreak() // erstmal nur zur Übersicht
 = Das "bessere“ Leben durch KI
 
 == Fähigkeiten aktueller KI-Systeme
 
-Anhand der Technischen umsetzung wie in @trainieren angedeutet, kann man herausarbeiten, wozu
-KI-Systeme fähig sind.
+Anhand der Technischen umsetzung wie in @trainieren dargestellt, lassen sich durch unterschiedliche
+Trainingsverfahren, Modelle entwicheln, welche je nach Ausrichtung spezifische Stärken in
+unterschiedlichen Diszpilinen aufweisen.
+
+
+*Mustererkennung:* Durch diese Fähigkeit ist es Modellen möglich, Strukturen und Regelmäßigkeiten in
+zuvor unbekannten Datensätzen zu identifizieren. Dazu erkennen sie statistische Zusammengänge und
+können so Aussagen über neue Datensätze machen.
+
+*Vorhersage*
+
+
+*Generierung*
+
+*Interaktion*
 
 
 
 #pagebreak() // erstmal nur zur Übersicht
-*Bildgenerierung*
-
-*Empfehlungsalgorythmen*
-
-
 == Auswirkungen auf das Leben
 === Positive Auswirkungen
 === Grenzen und Probleme
