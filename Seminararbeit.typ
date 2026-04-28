@@ -304,6 +304,13 @@ Zuerst werden Daten über das Nutzerverhalten auf wiederkehrende Strukturen anal
 Grundlagen wird eine statistische Prognose über Interesse oder zukünftiges Verhalten erstellt.
 #footnote[vgl. @hirtRecommenderSystems2021 S.69-70 "Herausforderungen für Empfehlungssysteme"]
 
+Bildgenerierende Systeme nutzen nicht nur Kombination von mehreren Fähigkeiten sondern auch eine
+Kaskadierung von Prozessen. Zuerst wird ein Promt durch ein Sprachmodell verarbeitet welches die
+gewünschte Bildbeschreibung möglichst präzise ausformuliert. Anschließend kann diese Beschreibung an
+ein Difusionsmodell übergeben werden welches die beschriebenen Elemente aus einem Zufälligen
+Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstlicher S.1,
+  "Text-Bild-Modell"] Es wird also Mustererkennung, vorhersage und Generierung genutzt.
+
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
 === Positive Auswirkungen
