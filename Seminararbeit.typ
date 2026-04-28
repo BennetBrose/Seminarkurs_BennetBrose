@@ -284,8 +284,10 @@ unterschiedlichen Diszpilinen aufweisen.
 zuvor unbekannten Datensätzen zu identifizieren. Dazu erkennen sie statistische Zusammengänge und
 können so Aussagen über neue Datensätze machen.
 
-*Vorhersage*
-
+*Vorhersage:* Die KI-Systeme sind auf Grund ihres Trainings in der Lage, statistische Vorhersagen
+über zuvor unbekannte Situationen zu treffen. Voraussetzung dafür ist, dass es Muster in ähnlichen
+Situationen identifizieren kann und diese auf neue Fälle übertragen, um daraus eine entsprechende
+Vorhersage zu treffen.
 
 *Generierung*
 
