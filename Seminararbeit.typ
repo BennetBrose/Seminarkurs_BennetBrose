@@ -289,7 +289,9 @@ können so Aussagen über neue Datensätze machen.
 Situationen identifizieren kann und diese auf neue Fälle übertragen, um daraus eine entsprechende
 Vorhersage zu treffen.
 
-*Generierung*
+*Generierung:* KI-Systeme welche die Fertigkeit des generierens beherschen, sind in der Lage, auf
+grundlage erlernter Mustern, neue Inhalte zu erzeugen, welche in ihrer Struktur den Trainingsdaten
+entsprechen.
 
 *Interaktion*
 
