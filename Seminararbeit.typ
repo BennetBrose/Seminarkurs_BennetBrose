@@ -311,6 +311,18 @@ ein Difusionsmodell übergeben werden welches die beschriebenen Elemente aus ein
 Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstlicher S.1,
   "Text-Bild-Modell"] Es wird also Mustererkennung, vorhersage und Generierung genutzt.
 
+#acrpl("LLM") stellen eine komplexe Form der KI dar da sie sehr viele der grundlegenden Fähigkeiten
+vereinen. Sie Verbinden Mustererkennung, vorhersage, Gererierung sowie Interaktion, um Promts
+entgegen zu nehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext
+passende Antworten vorherzusagen so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language"
+(Sprache) schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Um diese Grenzen
+zu überwinden, nutzen manche KI-Systeme Sprachmodelle mit andern Modellen wie beispielsweise
+Bildgenerierenden. Fordert ein Promt die Generierung eines Bildes, wird diese Aufgabe automatisch and
+das Passende Modell weitergegeben.
+
+
+
+
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
 === Positive Auswirkungen
