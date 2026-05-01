@@ -275,13 +275,13 @@ somit Energie benötigt.
 
 == Fähigkeiten aktueller KI-Systeme
 
-Anhand der Technischen umsetzung wie in @trainieren dargestellt, lassen sich durch unterschiedliche
-Trainingsverfahren, Modelle entwicheln, welche je nach Ausrichtung spezifische Stärken in
-unterschiedlichen Diszpilinen aufweisen.
+Anhand der technischen Umsetzung wie in @trainieren dargestellt, lassen sich durch unterschiedliche
+Trainingsverfahren, Modelle entwickeln, welche je nach Ausrichtung spezifische Stärken in
+unterschiedlichen Disziplinen aufweisen.
 
 
 *Mustererkennung:* Durch diese Fähigkeit ist es Modellen möglich, Strukturen und Regelmäßigkeiten in
-zuvor unbekannten Datensätzen zu identifizieren. Dazu erkennen sie statistische Zusammengänge und
+zuvor unbekannten Datensätzen zu identifizieren. Dazu erkennen sie statistische Zusammenhänge und
 können so Aussagen über neue Datensätze machen.
 
 *Vorhersage:* Die KI-Systeme sind auf Grund ihres Trainings in der Lage, statistische Vorhersagen
@@ -289,36 +289,37 @@ können so Aussagen über neue Datensätze machen.
 Situationen identifizieren kann und diese auf neue Fälle übertragen, um daraus eine entsprechende
 Vorhersage zu treffen.
 
-*Generierung:* KI-Systeme welche die Fertigkeit des generierens beherschen, sind in der Lage, auf
-grundlage erlernter Mustern, neue Inhalte zu erzeugen, welche in ihrer Struktur den Trainingsdaten
+*Generierung:* KI-Systeme, welche die Fertigkeit des Generierens beherrschen, sind in der Lage, auf
+Grundlage erlernter Muster, neue Inhalte zu erzeugen, welche in ihrer Struktur den Trainingsdaten
 entsprechen.
 
-*Interaktion* Diese Fähigkeit ermöglicht es KI-Systeme, durch die Verarbeitung eines
-Komunikationsmediums mit Menschen oder anderen Systemen zu Komunizieren und so wechselseitig
+*Interaktion:* Diese Fähigkeit ermöglicht es KI-Systemen, durch die Verarbeitung eines
+Kommunikationsmediums mit Menschen oder anderen Systemen zu kommunizieren und so wechselseitig
 aufeinander zu reagieren.
 
-An der auflistung wird deutlich, das die Fähigkeiten aufeinander aufbauen und teilweise miteinander
-Kaskadiert sind. Dadurch können sie kombiniert werden, um komplexere Systeme und Funktionalitäten zu
+An der Auflistung wird deutlich, dass die Fähigkeiten aufeinander aufbauen und teilweise miteinander
+kaskadiert sind. Dadurch können sie kombiniert werden, um komplexere Systeme und Funktionalitäten zu
 ermöglichen. Empfehlungsalgorithmen beispielsweise kombinieren Mustererkennung und Vorhersage.
 Zuerst werden Daten über das Nutzerverhalten auf wiederkehrende Strukturen analysiert. Auf dieser
-Grundlagen wird eine statistische Prognose über Interesse oder zukünftiges Verhalten erstellt.
+Grundlage wird eine statistische Prognose über Interessen oder zukünftiges Verhalten erstellt.
 #footnote[vgl. @hirtRecommenderSystems2021 S.69-70 "Herausforderungen für Empfehlungssysteme"]
 
-Bildgenerierende Systeme nutzen nicht nur Kombination von mehreren Fähigkeiten sondern auch eine
-Kaskadierung von Prozessen. Zuerst wird ein Promt durch ein Sprachmodell verarbeitet welches die
+Bildgenerierende Systeme nutzen nicht nur Kombinationen von mehreren Fähigkeiten sondern auch eine
+Kaskadierung von Prozessen. Zuerst wird ein Prompt durch ein Sprachmodell verarbeitet, welches die
 gewünschte Bildbeschreibung möglichst präzise ausformuliert. Anschließend kann diese Beschreibung an
-ein Difusionsmodell übergeben werden welches die beschriebenen Elemente aus einem Zufälligen
+ein Diffusionsmodell übergeben werden welches die beschriebenen Elemente aus einem zufälligen
 Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstlicher S.1,
-  "Text-Bild-Modell"] Es wird also Mustererkennung, vorhersage und Generierung genutzt.
+  "Text-Bild-Modell"] Es wird also Mustererkennung, Vorhersage und Generierung genutzt.
 
 #acrpl("LLM") stellen eine komplexe Form der KI dar da sie sehr viele der grundlegenden Fähigkeiten
-vereinen. Sie Verbinden Mustererkennung, vorhersage, Gererierung sowie Interaktion, um Promts
-entgegen zu nehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext
-passende Antworten vorherzusagen so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language"
+vereinen. Sie verbinden Mustererkennung, Vorhersage, Generierung sowie Interaktion, um Prompts
+entgegenzunehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext
+passende Antworten vorherzusagen, so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language"
 (Sprache) schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Um diese Grenzen
-zu überwinden, nutzen manche KI-Systeme Sprachmodelle mit andern Modellen wie beispielsweise
-Bildgenerierenden. Fordert ein Promt die Generierung eines Bildes, wird diese Aufgabe automatisch and
-das Passende Modell weitergegeben.
+zu überwinden, nutzen manche KI-Systeme Sprachmodelle zusammen mit anderen Modellen wie beispielsweise
+Bildgeneratoren. Fordert ein Prompt die Generierung eines Bildes, wird diese Aufgabe automatisch
+an das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S.32,
+  "Applications"]
 
 
 
@@ -397,25 +398,25 @@ nimmt der Gesamtbestand stetig ab.
 
 Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung für Ressourcen
 ausgehandelt. Anhand der Eigenschaften in @EigenschaftenRessourcen kann das Verhalten des Angebots
-schrittweise erleutert werden.
+schrittweise erläutert werden.
 
-Soll ein Preis für Erschöpfbare, nicht Recyckelbarer Ressourcen gefunden werden, wird dieser Preis
-bei konstanter Nachfrage vermutlich über einen Zeitraum steigen. Dies ist darauf zurückzuführen, das
+Soll ein Preis für erschöpfbare, nicht recycelbare Ressourcen gefunden werden, wird dieser Preis
+bei konstanter Nachfrage vermutlich über einen Zeitraum steigen. Dies ist darauf zurückzuführen, dass
 der Bestand und somit das Angebot nur sinken kann. Dieses Prinzip wird als Verkäufermarkt
 bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt] Der Verkäufer gibt dabei maßgeblich den Preis
-an und der Käufer muss die verfügbare Bedingungen weitgehend akzeptieren.
+an und der Käufer muss die verfügbaren Bedingungen weitgehend akzeptieren.
 
-Dieses Verhalten wird verändert wenn Erschöpfbare aber Recycelbare Ressourcen betrachtet werden. Da
-dies bei ihrer Nutzung nicht Zerstört werden, können sie Recycelet werden. Dies hat zur folge, das
+Dieses Verhalten wird verändert, wenn erschöpfbare, aber recycelbare Ressourcen betrachtet werden. Da
+dies bei ihrer Nutzung nicht zerstört werden, können sie recycelt werden. Dies hat zur Folge, das
 die Verfügbarkeit stabilisiert werden kann, wodurch Preissteigerungen üblicherweise durch die
-Recyclingkosten verursacht werden. Trozdem hat das Prinzip der Nahchfrage und Angebots eine
+Recyclingkosten verursacht werden. Trotzdem hat das Prinzip der Nachfrage und des Angebots eine
 Auswirkung auf den Preis.
 
-Ein anderes Prinzip kann bei vielen Erneuerbaren Ressourcen beobachtet werden. Durch das potentielle
+Ein anderes Prinzip kann bei vielen erneuerbaren Ressourcen beobachtet werden. Durch das potentiell
 hohe Angebot kann es zu einem Angebotsüberhang kommen. Die Gegebenheiten sind gegensätzlich zum
-Verkäufermarkt weshalb hier von einem Käufermarkt gesprochen wird. #footnote[vgl.
-  @BrockhausKaufermarkt] Hier Kann der Käufer aus dem Überangebot auswählen was in der Regel zu
-sinkenden Preisen führt. Masgeblich für den Ressourcenpreis sind dabei oft nicht der Materialwert,
+Verkäufermarkt, weshalb hier von einem Käufermarkt gesprochen wird. #footnote[vgl.
+  @BrockhausKaufermarkt] Hier kann der Käufer aus dem Überangebot auswählen, was in der Regel zu
+sinkenden Preisen führt. Maßgeblich für den Ressourcenpreis sind dabei oft nicht der Materialwert,
 sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 
 
