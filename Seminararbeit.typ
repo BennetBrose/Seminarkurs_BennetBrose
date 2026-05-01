@@ -273,7 +273,7 @@ somit Energie benötigt.
 #pagebreak() // erstmal nur zur Übersicht
 = Das "bessere“ Leben durch KI
 
-== Fähigkeiten aktueller KI-Systeme
+== Fähigkeiten aktueller KI-Systeme <fähigkeiten>
 
 Anhand der technischen Umsetzung wie in @trainieren dargestellt, lassen sich durch unterschiedliche
 Trainingsverfahren, Modelle entwickeln, welche je nach Ausrichtung spezifische Stärken in
@@ -328,11 +328,20 @@ Intelligent, oder ist es alles nur ein Schein?
 == Grenzen und Probleme
 
 Aktuelle KI-Systeme werden in der Forschung als sogenannte (schwache) "weak" KI bezeichnet. Sie
-Grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum haben. So können sie zwar
+Grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum abdecken. So können sie zwar
 manche Aufgaben verrichten andere aber garnicht. Dieses gewünschte Verhalten wird als #acr("AGI"),
 zu Deutsch künstliche allgemeine Intelligenz, bezeichnet. Dieses Theoretische Konzept soll die
 menschliche Intelligenz in allen Aspekten nachahmen oder sogar übertreffen und sich so nicht von ihr
-unterschieden lassen.
+unterschieden lassen. Durch die Bedingungen der schwachen KI und der Technischen Limitierungen,
+müssen manche Aspekte mit vorsicht genossen werden.
+
+In @fähigkeiten wurde die Fähigkeit, Inhalte zu erstellen eingeführt. Wenn durch einen Prompt
+Menschliche Emmotionen ins spiel kommen, muss die Art und Weise betrachtet werden, wie die
+generierten Antworten entstehen. Zuerst musten Trainingsdaten auf Muster analysiert werden. So sind
+das System in der Lage, festzustellen wie Menschliche auf Emotionen reagieren. Auf dieser Grundlagen
+kann nun auf Grund einer Statistischen Wahrscheinlichkeit vorhergesat werden, wie ein Mensch auf die
+gegebene Situation reagieren würde. Die Systeme können Emmotionen also nur nachahmen bzw. simulieren
+da sie über keine subjektiven Erfahrungen verfügen.
 
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
