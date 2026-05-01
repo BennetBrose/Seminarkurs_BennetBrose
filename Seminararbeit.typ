@@ -352,6 +352,19 @@ Denken nicht möglich sind #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_20
 Wahrscheinlichkeiten sagen das sie Existieren, aber das Verstehen welches beispielsweise der Mensch
 über seine Existenz hat, können sie nur vortäuschen.
 
+Eine weitere Grenze lässt sich an den #acrpl("GPT") gut Darstellen. Die Natur dieser Architektur
+bestimmt, das die Modelle vortrainiert wurden und somit der Informationsstand nicht aktuell ist. So
+kann es vorkommen, das Problemstellungen nicht beantwortet werden können da die benötigten
+informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen die KI-Systeme trozdem
+eine Antwort zu vormulieren ohne das die benötigte Information vorhanden ist. Dies kann zu
+sogenannten haluzinationen führen. Darunter versteht man, dass die Generierte Antwort möclicherweise
+überzeugend aussieht aber in realität entweder teilweise oder vollkommen falsch frei erfunden wurde.
+Hierfür gibt es mehrere Ursachen
+
+Dies zeigt auch, das die Qualität der Antwort abhängig von der Qualität der Trainingsdaten ist. Ist
+ein Themenbereich öfter vertreten, kann eine vielzahl an Positionen Analysiert werden, was die
+statistische Vorhersage erleichtert.
+
 
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
