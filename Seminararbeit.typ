@@ -313,16 +313,26 @@ Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstliche
 
 #acrpl("LLM") stellen eine komplexe Form der KI dar da sie sehr viele der grundlegenden Fähigkeiten
 vereinen. Sie verbinden Mustererkennung, Vorhersage, Generierung sowie Interaktion, um Prompts
-entgegenzunehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext
-passende Antworten vorherzusagen, so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language"
-(Sprache) schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Um diese Grenzen
-zu überwinden, nutzen manche KI-Systeme Sprachmodelle zusammen mit anderen Modellen wie beispielsweise
-Bildgeneratoren. Fordert ein Prompt die Generierung eines Bildes, wird diese Aufgabe automatisch
-an das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S.32,
+entgegenzunehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext passende
+Antworten vorherzusagen, so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language" (Sprache)
+schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Um diese Grenzen zu
+überwinden, nutzen manche KI-Systeme Sprachmodelle zusammen mit anderen Modellen wie beispielsweise
+Bildgeneratoren. Fordert ein Prompt die Generierung eines Bildes, wird diese Aufgabe automatisch an
+das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S.32,
   "Applications"]
 
+All diese Beispiele zeigen auf, das durch viele #acr("KN") welche recht simpel aufgebaut sind,
+scheinbar sehr Inelligente Systeme konstruiert werden können. Aber sind die Systeme tatsächlich
+Intelligent, oder ist es alles nur ein Schein?
 
+== Grenzen und Probleme
 
+Aktuelle KI-Systeme werden in der Forschung als sogenannte (schwache) "weak" KI bezeichnet. Sie
+Grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum haben. So können sie zwar
+manche Aufgaben verrichten andere aber garnicht. Dieses gewünschte Verhalten wird als #acr("AGI"),
+zu Deutsch künstliche allgemeine Intelligenz, bezeichnet. Dieses Theoretische Konzept soll die
+menschliche Intelligenz in allen Aspekten nachahmen oder sogar übertreffen und sich so nicht von ihr
+unterschieden lassen.
 
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
@@ -400,14 +410,14 @@ Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung f
 ausgehandelt. Anhand der Eigenschaften in @EigenschaftenRessourcen kann das Verhalten des Angebots
 schrittweise erläutert werden.
 
-Soll ein Preis für erschöpfbare, nicht recycelbare Ressourcen gefunden werden, wird dieser Preis
-bei konstanter Nachfrage vermutlich über einen Zeitraum steigen. Dies ist darauf zurückzuführen, dass
+Soll ein Preis für erschöpfbare, nicht recycelbare Ressourcen gefunden werden, wird dieser Preis bei
+konstanter Nachfrage vermutlich über einen Zeitraum steigen. Dies ist darauf zurückzuführen, dass
 der Bestand und somit das Angebot nur sinken kann. Dieses Prinzip wird als Verkäufermarkt
 bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt] Der Verkäufer gibt dabei maßgeblich den Preis
 an und der Käufer muss die verfügbaren Bedingungen weitgehend akzeptieren.
 
-Dieses Verhalten wird verändert, wenn erschöpfbare, aber recycelbare Ressourcen betrachtet werden. Da
-dies bei ihrer Nutzung nicht zerstört werden, können sie recycelt werden. Dies hat zur Folge, das
+Dieses Verhalten wird verändert, wenn erschöpfbare, aber recycelbare Ressourcen betrachtet werden.
+Da dies bei ihrer Nutzung nicht zerstört werden, können sie recycelt werden. Dies hat zur Folge, das
 die Verfügbarkeit stabilisiert werden kann, wodurch Preissteigerungen üblicherweise durch die
 Recyclingkosten verursacht werden. Trotzdem hat das Prinzip der Nachfrage und des Angebots eine
 Auswirkung auf den Preis.
