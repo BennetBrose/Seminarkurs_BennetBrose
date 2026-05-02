@@ -388,9 +388,15 @@ einstufen oder sogar mögliche Phisching Attacken unterbinden. #footnote[vgl.
 Repetitive Aufgaben of Zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark verbessert
 in dem der er erst garnicht damit konfrontiert wird.
 
+Auch durch Bilderkennung ist es möglich, verschiedene Prozesse des Alltags zu Automatisieren. Durch
+den Einsatz von Hinderniserkennung in Selbstnavigierenden Robotern wie Rasenmäher oder Staubsauger,
+ist es möglich, Arbeitsschritte welche zuvor menschliches Eingreifen erforderten zu Automatisieren.
+Dabei wird durch Bilderkennung mit einem Kamera-Feed die Navigation ermöglicht. Dadurch können
+körperliche Entlastung und freie Zeitressourcen folgen.
+
 - Bilderkennung
   - Überwachungssysteme
-  - Hinderniserkennung z.b. Saug/Mähroboter
+  - Hinderniserkennung z.b. Saug/Mähroboter #sym.checkmark
 
 - Effizienzsteigerung
   - Prognosebasiertes Laladen bei PV Systemen
