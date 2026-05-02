@@ -394,15 +394,26 @@ es möglich, Arbeitsschritte welche zuvor menschliches Eingreifen erforderten zu
 Dabei wird durch Bilderkennung in einem Kamera-Feed die Navigation ermöglicht. Dadurch können
 körperliche Entlastung und freie Zeitressourcen folgen.
 
-Prognosemodelle können genutzt werden um Lade- und Entlade- Vorgänge bei #acr("PV") -
-Batteriespeichern zu verbessern. Aus Wetterbericht, stromverbrauch und und vielen anderen
-Parametern, können diese Systeme, für bestmögliche Nutzung der Batteriekapazität sorgen. Daraus
-resultieren für den Benutzer mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar
-auch manuell von einem Menschen gesteuert werden, währe aber aufgrund des hohen Arbeitsaufwand nicht
-alltagstauglich. Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der
-Eingabedaten. Liegt beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt
-Auswirkungen auf die effektivität die Ladeprognose. #footnote[vgl.
-  @michaelkainSicherheitstechnischeAspekteSpeichern2018 S.14, "Prognosebasiertes Laden"]
+Prognosemodelle können genutzt werden um Lade- und Entladvorgänge bei #acr("PV") - Batteriespeichern
+zu verbessern. Aus Wetterbericht, stromverbrauch und und vielen anderen Parametern, können diese
+Systeme, für bestmögliche Nutzung der Batteriekapazität sorgen. Daraus resultieren für den Benutzer
+mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar auch manuell von einem
+Menschen gesteuert werden, währe aber aufgrund des hohen Arbeitsaufwand nicht alltagstauglich.
+Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der Eingabedaten. Liegt
+beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt Auswirkungen auf die
+effektivität die Ladeprognose. #footnote[vgl. @michaelkainSicherheitstechnischeAspekteSpeichern2018
+  S.14, "Prognosebasiertes Laden"]
+
+Empfehlungsalgorithmen sind die wohl am weitverbreitetsten KI-Systeme. Eine Studie zeigt, dass nur
+etwa 4 Prozent der Befragten keine algorithmisches Empfehlungssystem genutzt haben. #footnote[vgl.
+  @kieslichAlgorithmischeEmpfehlungssystemeWas2022 "Nutzung vor allem bei Konsumentscheidungen"]
+Vorallem in Mediatheken und auf Musikplattformen werden diese oft genutzt und von etwa der Hälfte
+der Befragten als (sehr) nützlich eingestuft. 
+
+
+
+
+
 
 - Bilderkennung
   - Überwachungssysteme
