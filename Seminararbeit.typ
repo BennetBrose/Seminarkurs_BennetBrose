@@ -401,15 +401,16 @@ resultieren für den Benutzer mehr Eigenverbrauch und folglich weniger Stromkost
 auch manuell von einem Menschen gesteuert werden, währe aber aufgrund des hohen Arbeitsaufwand nicht
 alltagstauglich. Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der
 Eingabedaten. Liegt beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt
-Auswirkungen auf die effektivität die Ladeprognose.
+Auswirkungen auf die effektivität die Ladeprognose. #footnote[vgl.
+  @michaelkainSicherheitstechnischeAspekteSpeichern2018 S.14, "Prognosebasiertes Laden"]
 
 - Bilderkennung
   - Überwachungssysteme
-  - Hinderniserkennung z.b. Saug/Mähroboter #sym.checkmark
+  - Hinderniserkennung z.b. Saug/Mähroboter #sym.checkmark.light
 
 - Effizienzsteigerung
-  - Prognosebasiertes Laladen bei PV Systemen
-  - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark
+  - Prognosebasiertes Laden bei PV Systemen #sym.checkmark.light
+  - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark.light
   - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung)
 
 - Empfehlungsalgorithmen
