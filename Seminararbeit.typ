@@ -329,47 +329,47 @@ aber bei bestimmten Aufgaben die über statistische Mustererkennun hinausgehen a
 
 Aktuelle KI-Systeme werden in der Forschung als sogenannte (schwache) "weak" KI bezeichnet. Sie
 Grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum abdecken. So können sie zwar
-manche Aufgaben verrichten andere aber garnicht. Dieses gewünschte Verhalten wird als #acr("AGI"),
-zu Deutsch künstliche allgemeine Intelligenz, bezeichnet. Dieses Theoretische Konzept soll die
+manche Aufgaben verrichten, andere aber gar nicht. Dieses gewünschte Verhalten wird als #acr("AGI"),
+zu Deutsch künstliche allgemeine Intelligenz, bezeichnet. Dieses theoretische Konzept soll die
 menschliche Intelligenz in allen Aspekten nachahmen oder sogar übertreffen und sich so nicht von ihr
-unterschieden lassen.,,, Durch die Bedingungen der schwachen KI und der Technischen Limitierungen,
+unterscheiden lassen. Durch die Bedingungen der schwachen KI und der technischen Limitierungen,
 müssen manche Aspekte mit vorsicht genossen werden.
 
-In @fähigkeiten wurde die Fähigkeit, Inhalte zu erstellen eingeführt. Wenn durch einen Prompt
-Menschliche Emmotionen ins spiel kommen, muss die Art und Weise betrachtet werden, wie die
+In @fähigkeiten wurde die Fähigkeit, Inhalte zu erstellen, eingeführt. Wenn durch einen Prompt
+menschliche Emotionen ins Spiel kommen, muss die Art und Weise betrachtet werden, wie die
 generierten Antworten entstehen. Zuerst müssen Trainingsdaten auf Muster analysiert werden. So sind
-die System in der Lage, festzustellen wie Menschen auf Emotionen reagieren. Auf dieser Grundlagen
-kann nun durch eine Statistischen Wahrscheinlichkeitsrechnung vorhergesat werden, wie ein Mensch in
-der gegebene Situation antworten würde. Die Systeme können Emmotionen also nur nachahmen bzw.
-simulieren da sie über keine subjektiven Erfahrungen verfügen, folglich besitzen sie keine
-Emmotionale Intelligenz.
+die Systeme in der Lage festzustellen, wie Menschen auf Emotionen reagieren. Auf diesen Grundlagen
+kann nun durch statistische Wahrscheinlichkeitsrechnungen vorhergesagt werden, wie ein Mensch in der
+gegebenen Situation antworten würde. Die Systeme können Emotionen also nur nachahmen bzw.
+simulieren, da sie über keine subjektiven Erfahrungen verfügen. Folglich besitzen sie keine
+emotionale Intelligenz.
 
-Dies ist auf das Mangelnde des Selbstbewustsein der KI-Systeme zurückzuführen. Kurzgefasst bedeutet
-dies im Philosophischem Sinn, das die Systeme ihrer eigenen Existen nicht verstehen. Dies ist jedoch
-ein Kernkonzept des Selbstbewustseins ohne welches auch Wmpfinden, Wahrnehmen und eigenständiges
-Denken nicht möglich sind #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_2000 S.21, "Leitfrage,
-  Ausganbspunkt und Ziel"]. KI-Systeme können zwar auf Grund der Trainingsdaten und statistischen
-Wahrscheinlichkeiten sagen das sie Existieren, aber das Verstehen welches beispielsweise der Mensch
-über seine Existenz hat, können sie nur vortäuschen.
+Dies ist auf das mangelnde Selbstbewusstsein der KI-Systeme zurückzuführen. Kurzgefasst bedeutet
+dies im philosophischen Sinn, dass die Systeme ihre eigene Existenz nicht verstehen. Dies ist jedoch
+ein Kernkonzept des Selbstbewusstseins ohne welches auch Empfinden, Wahrnehmen und eigenständiges
+Denken nicht möglich sind. #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_2000 S.21, "Leitfrage,
+  Ausganbspunkt und Ziel"] KI-Systeme können zwar auf Grund der Trainingsdaten und statistischen
+Wahrscheinlichkeiten sagen, dass sie existieren, aber das Verstehen, welches beispielsweise der
+Mensch über seine Existenz hat, können sie nur vortäuschen.
 
-Eine weitere Grenze lässt sich an den #acrpl("GPT") gut Darstellen. Die Natur dieser Architektur
-bestimmt, das die Modelle vortrainiert wurden und somit der Informationsstand nicht aktuell ist. So
-kann es vorkommen, das Problemstellungen nicht beantwortet werden können da die benötigten
-informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen die KI-Systeme trozdem
-eine Antwort zu vormulieren ohne das die benötigte Information vorhanden ist. Dies kann zu
-sogenannten haluzinationen führen. #footnote[vgl. @siebertHalluzinationenGenerativerKI2024] Darunter
-versteht man, dass die Generierte Antwort möclicherweise überzeugend aussieht aber in realität
-entweder teilweise oder vollkommen falsch sind und frei erfunden wurde. Eine Ursache auf die dieses
-Verhalten zurrückgeführt werden knan, ist das Reinforced learning, bei dem die Systeme dafür belohnt
-wurde, in erster linie eine sprachlich verständliche Antwort zu verfassen. Dabei kann in
-Einzelfällen die inhaltliche Genauigkeit beeinträchtigt werden. #footnote[vgl.
+Eine weitere Grenze lässt sich an den #acrpl("GPT") gut darstellen. Die Natur dieser Architektur
+bestimmt, dass die Modelle vortrainiert wurden und somit der Informationsstand nicht aktuell ist. So
+kann es vorkommen, dass Problemstellungen nicht beantwortet werden können, da die benötigten
+Informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen die KI-Systeme
+trotzdem eine Antwort zu formulieren ohne, dass die benötigte Information vorhanden ist. Dies kann
+zu sogenanntem Halluzinieren führen. #footnote[vgl. @siebertHalluzinationenGenerativerKI2024]
+Darunter versteht man, dass die generierten Antworten möglicherweise überzeugend aussehen, aber in
+Realität entweder teilweise oder vollkommen falsch sind und frei erfunden wurden. Eine Ursache, auf
+die dieses Verhalten zurückgeführt werden kann, ist das Reinforcement Learning, bei dem die Systeme
+dafür belohnt wurden, in erster Linie eine sprachlich verständliche Antwort zu verfassen. Dabei kann
+in Einzelfällen die inhaltliche Genauigkeit beeinträchtigt werden. #footnote[vgl.
   @onlineKIUndHalluzinationen2025]
 
-Dies zeigt auch, das die Qualität der Antwort abhängig von der Qualität der Trainingsdaten ist. Im
-genannten Beispiel waren die benötigten Grundlagen auf Grund ihrer aktualität nicht in den
-Traininsdaten vorhanden. Gleiches gilt aber auch für Informationen welche es aus anderen Gründen
+Dies zeigt auch, dass die Qualität der Antwort abhängig von der Qualität der Trainingsdaten ist. Im
+genannten Beispiel waren die benötigten Grundlagen aufgrund ihrer Aktualität nicht in den
+Trainingsdaten vorhanden. Gleiches gilt aber auch für Informationen, welche aus anderen Gründen
 nicht oder nur sporadisch vertreten sind. All diese Faktoren beeinträchtigen das Ergebnis. Ist ein
-Themenbereich öfter vertreten, kann eine vielzahl an Positionen Analysiert werden, was die
+Themenbereich öfter vertreten, kann eine Vielzahl an Positionen analysiert werden, was die
 statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
 
