@@ -388,11 +388,20 @@ einstufen oder sogar mögliche Phisching Attacken unterbinden. #footnote[vgl.
 Repetitive Aufgaben of Zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark verbessert
 in dem der er erst garnicht damit konfrontiert wird.
 
-Auch durch Bilderkennung ist es möglich, verschiedene Prozesse des Alltags zu Automatisieren. Durch
-den Einsatz von Hinderniserkennung in Selbstnavigierenden Robotern wie Rasenmäher oder Staubsauger,
-ist es möglich, Arbeitsschritte welche zuvor menschliches Eingreifen erforderten zu Automatisieren.
-Dabei wird durch Bilderkennung mit einem Kamera-Feed die Navigation ermöglicht. Dadurch können
+Auch durch Bilderkennung ist es möglich, verschiedene Prozesse des Alltags zu Optimieren. Durch den
+Einsatz von Hinderniserkennung in Selbstnavigierenden Robotern wie Rasenmäher oder Staubsauger, ist
+es möglich, Arbeitsschritte welche zuvor menschliches Eingreifen erforderten zu Automatisieren.
+Dabei wird durch Bilderkennung in einem Kamera-Feed die Navigation ermöglicht. Dadurch können
 körperliche Entlastung und freie Zeitressourcen folgen.
+
+Prognosemodelle können genutzt werden um Lade- und Entlade- Vorgänge bei #acr("PV") -
+Batteriespeichern zu verbessern. Aus Wetterbericht, stromverbrauch und und vielen anderen
+Parametern, können diese Systeme, für bestmögliche Nutzung der Batteriekapazität sorgen. Daraus
+resultieren für den Benutzer mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar
+auch manuell von einem Menschen gesteuert werden, währe aber aufgrund des hohen Arbeitsaufwand nicht
+alltagstauglich. Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der
+Eingabedaten. Liegt beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt
+Auswirkungen auf die effektivität die Ladeprognose.
 
 - Bilderkennung
   - Überwachungssysteme

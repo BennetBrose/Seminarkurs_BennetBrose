@@ -13,4 +13,5 @@
   "EU AI Act": ("EU Artificial Intelligence Act", none),
   EKD: ("Evangelische Kirche in Deutschland"),
   AGI: ("Artificial General Intelligence"),
+  PV: ("Photovoltaik"),
 )
