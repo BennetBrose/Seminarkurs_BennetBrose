@@ -249,8 +249,8 @@ einen zufälligen Wert und nicht die erwartete *Eins*. Deshalb muss das Netz tra
 Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den dazugehörigen Ausgaben.
 Nach dem Anlegen eines Datensatzes wird vereinfacht gesagt über eine sogenannte Fehlerfunktion
 berechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
-Durchlauf beginnt von neuem #footnote[vgl. @bildungWasIstKI2024;
-  @jornfischerGrundlagenNeuronaleNetze S.35, Fehlerrückführung].
+Durchlauf beginnt von neuem. #footnote[vgl. @bildungWasIstKI2024;
+  @jornfischerGrundlagenNeuronaleNetze S.35, Fehlerrückführung]
 
 Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
 oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
@@ -348,7 +348,7 @@ Dies ist auf das mangelnde Selbstbewusstsein der KI-Systeme zurückzuführen. Ku
 dies im philosophischen Sinn, dass die Systeme ihre eigene Existenz nicht verstehen. Dies ist jedoch
 ein Kernkonzept des Selbstbewusstseins ohne welches auch Empfinden, Wahrnehmen und eigenständiges
 Denken nicht möglich sind. #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_2000 S.21, "Leitfrage,
-  Ausganbspunkt und Ziel"] KI-Systeme können zwar auf Grund der Trainingsdaten und statistischen
+  Ausgangspunkt und Ziel"] KI-Systeme können zwar auf Grund der Trainingsdaten und statistischen
 Wahrscheinlichkeiten sagen, dass sie existieren, aber das Verstehen, welches beispielsweise der
 Mensch über seine Existenz hat, können sie nur vortäuschen.
 
@@ -375,10 +375,27 @@ statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
 #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
-=== Positive Auswirkungen
-=== Grenzen und Probleme
 
-#pagebreak() // erstmal nur zur Übersicht
+Durch ihre Fähigkeiten bieten KI-Systeme in vielen Berreichen des Alltags konkrete Vorteile, welche
+zu spürbaren Verbesserungen beitragen können.
+
+
+
+ - Bilderkennung
+    - Überwachungssysteme
+    - Hinderniserkennung z.b. Saug/Mähroboter
+
+ - Effizienzsteigerung
+    - Prognosebasiertes Laladne bei PV Systemen
+    - Automatische Klassifizierung und Labelung von z.b. Emails
+    - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung)
+
+ - Empfehlungsalgorithmen
+    - steigerung der Nutzerzufriedenheit
+    - zeitersparnis durch geziehlte Vorauswahl
+
+
+ #pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
 == Arten von Ressourcen <ArtenRessourcen>
 // Ressourcen im klassischen Sinn
@@ -419,23 +436,23 @@ man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Ar
 sind Kombinationen dieser Eigenschaften möglich und der Regelfall. #footnote[vgl.
   @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
-*Erschöpfbarkeit: * Diese Eigenschaft sagt über eine Ressource aus, dass sie sich im menschlichen
+*Erschöpfbarkeit:* Diese Eigenschaft sagt über eine Ressource aus, dass sie sich im menschlichen
 Zeithorizont nicht ausreichend erneuert. Die Erneuerung dieser Ressourcen erfolgt über geologische
 Zeiträume. Mit dem vorhandenen Bestand kann zum Ist-Zeitpunkt gehandelt und gearbeitet werden.
 Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht nachgeschafft werden.
 
-*Recycelbarkeit: * Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
+*Recycelbarkeit:* Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
 unterschiedlichste Verfahren wieder in einen verwendbaren Zustand versetzt werden. So lassen sich
 auch manche erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden. Ressourcen ohne
 diese Eigenschaft werden durch die Nutzung zerstört.
 
-*Erneuerbarkeit: * Gibt an, ob die Ressource reproduzierbar ist. Dabei ist eine Unterscheidung
+*Erneuerbarkeit:* Gibt an, ob die Ressource reproduzierbar ist. Dabei ist eine Unterscheidung
 zwischen natürlicher und aktiver Erneuerung vorzunehmen. Natürliche Erneuerung bezeichnet die
 Fähigkeit einer Ressource, den Erneuerungszyklus ohne Intervention des Menschen durchzuführen.
 Aktive Regeneration hingegen ermöglicht es, durch gezieltes Handeln eine Ressource zu
 vervielfältigen.
 
-*Vorratsminderung* Man unterscheidet außerdem zwischen erneuerbaren Ressourcen mit und ohne
+*Vorratsminderung:* Man unterscheidet außerdem zwischen erneuerbaren Ressourcen mit und ohne
 Vorratsminderung. Erneuerbare Ressourcen ohne Vorratsminderung können abgegriffen werden, ohne dass
 dies auswirkung auf den Gesamtbestand hat. Bei erneuerbaren Ressourcen mit Vorratsminderung hingegen
 kann bei übermäßigem Nutzen der Gesamtbestand über einen Zeitraum nicht mehr vollständig regeneriert
