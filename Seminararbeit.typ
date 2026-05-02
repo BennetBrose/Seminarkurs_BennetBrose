@@ -377,25 +377,32 @@ statistische Vorhersage für vielfältigere Positionen ermöglicht.
 == Auswirkungen auf das Leben
 
 Durch ihre Fähigkeiten bieten KI-Systeme in vielen Berreichen des Alltags konkrete Vorteile, welche
-zu spürbaren Verbesserungen beitragen können.
+zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vorallem dann erziehlt
+werden, wenn sich die anwendungsfällen die Fähigkeiten der Modelle vollumfänglich zu nutzen machen.
+
+So sind die KI-Systeme zur bewältigung von Repetetiven Aufgaben ein Klares Beispiel für
+verbesserung. Die Klassifizierung von E-Mails, oder die Einordnung in Labels zeigt die Stärke der
+KI. Anhand festgelegter Parameter kann sie mit wenig Zeitaufwand E-Mails priorisieren, als Spam
+einstufen oder sogar mögliche Phisching Attacken unterbinden. #footnote[vgl.
+  @schweigerEntwicklungUndEvaluierung2026] Für den Nutzer bietet dies eine klare erleichterung, da
+Repetitive Aufgaben of Zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark verbessert
+in dem der er erst garnicht damit konfrontiert wird.
+
+- Bilderkennung
+  - Überwachungssysteme
+  - Hinderniserkennung z.b. Saug/Mähroboter
+
+- Effizienzsteigerung
+  - Prognosebasiertes Laladen bei PV Systemen
+  - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark
+  - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung)
+
+- Empfehlungsalgorithmen
+  - steigerung der Nutzerzufriedenheit
+  - zeitersparnis durch geziehlte Vorauswahl
 
 
-
- - Bilderkennung
-    - Überwachungssysteme
-    - Hinderniserkennung z.b. Saug/Mähroboter
-
- - Effizienzsteigerung
-    - Prognosebasiertes Laladne bei PV Systemen
-    - Automatische Klassifizierung und Labelung von z.b. Emails
-    - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung)
-
- - Empfehlungsalgorithmen
-    - steigerung der Nutzerzufriedenheit
-    - zeitersparnis durch geziehlte Vorauswahl
-
-
- #pagebreak() // erstmal nur zur Übersicht
+#pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
 == Arten von Ressourcen <ArtenRessourcen>
 // Ressourcen im klassischen Sinn
