@@ -357,13 +357,20 @@ bestimmt, das die Modelle vortrainiert wurden und somit der Informationsstand ni
 kann es vorkommen, das Problemstellungen nicht beantwortet werden können da die benötigten
 informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen die KI-Systeme trozdem
 eine Antwort zu vormulieren ohne das die benötigte Information vorhanden ist. Dies kann zu
-sogenannten haluzinationen führen. Darunter versteht man, dass die Generierte Antwort möclicherweise
-überzeugend aussieht aber in realität entweder teilweise oder vollkommen falsch frei erfunden wurde.
-Hierfür gibt es mehrere Ursachen
+sogenannten haluzinationen führen. #footnote[vgl. @siebertHalluzinationenGenerativerKI2024] Darunter
+versteht man, dass die Generierte Antwort möclicherweise überzeugend aussieht aber in realität
+entweder teilweise oder vollkommen falsch sind und frei erfunden wurde. Eine Ursache auf die dieses
+Verhalten zurrückgeführt werden knan, ist das Reinforced learning, bei dem die Systeme dafür belohnt
+wurde, in erster linie eine sprachlich verständliche Antwort zu verfassen. Dabei kann in
+Einzelfällen die inhaltliche Genauigkeit beeinträchtigt werden. #footnote[vgl.
+  @onlineKIUndHalluzinationen2025]
 
-Dies zeigt auch, das die Qualität der Antwort abhängig von der Qualität der Trainingsdaten ist. Ist
-ein Themenbereich öfter vertreten, kann eine vielzahl an Positionen Analysiert werden, was die
-statistische Vorhersage erleichtert.
+Dies zeigt auch, das die Qualität der Antwort abhängig von der Qualität der Trainingsdaten ist. Im
+genannten Beispiel waren die benötigten Grundlagen auf Grund ihrer aktualität nicht in den
+Traininsdaten vorhanden. Gleiches gilt aber auch für Informationen welche es aus anderen Gründen
+nicht oder nur sporadisch vertreten sind. All diese Faktoren beeinträchtigen das Ergebnis. Ist ein
+Themenbereich öfter vertreten, kann eine vielzahl an Positionen Analysiert werden, was die
+statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
 
 #pagebreak() // erstmal nur zur Übersicht
