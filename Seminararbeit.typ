@@ -404,11 +404,14 @@ beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt A
 effektivität die Ladeprognose. #footnote[vgl. @michaelkainSicherheitstechnischeAspekteSpeichern2018
   S.14, "Prognosebasiertes Laden"]
 
-Empfehlungsalgorithmen sind die wohl am weitverbreitetsten KI-Systeme. Eine Studie zeigt, dass nur
-etwa 4 Prozent der Befragten keine algorithmisches Empfehlungssystem genutzt haben. #footnote[vgl.
+Empfehlungsalgorithmen sind die am weitverbreitetsten KI-Systeme. Eine Studie zeigt, dass nur etwa 4
+Prozent der Befragten keine algorithmisches Empfehlungssystem genutzt haben. #footnote[vgl.
   @kieslichAlgorithmischeEmpfehlungssystemeWas2022 "Nutzung vor allem bei Konsumentscheidungen"]
 Vorallem in Mediatheken und auf Musikplattformen werden diese oft genutzt und von etwa der Hälfte
-der Befragten als (sehr) nützlich eingestuft. 
+der Befragten als (sehr) nützlich eingestuft. Auf die Frage ob Empfehlungsalgorythmen Zeit sparen
+konnte jedoch nur von rund einem viertel mit voller Zustimmung bestätigt werden. In bestimmten
+Anwendungsfällen können Empfehlungsalgorithmen also durchaus Orientierung geben und Zeitsparen, in dem
+geziehlt manche Produkte oder Services aus einem Größerem Angebot bevorzugt vorgeschlagen werden.
 
 
 
@@ -424,9 +427,9 @@ der Befragten als (sehr) nützlich eingestuft.
   - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark.light
   - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung)
 
-- Empfehlungsalgorithmen
-  - steigerung der Nutzerzufriedenheit
-  - zeitersparnis durch geziehlte Vorauswahl
+- Empfehlungsalgorithmen #sym.checkmark.light
+  - steigerung der Nutzerzufriedenheit #sym.checkmark.light
+  - zeitersparnis durch geziehlte Vorauswahl #sym.checkmark.light
 
 
 #pagebreak() // erstmal nur zur Übersicht
