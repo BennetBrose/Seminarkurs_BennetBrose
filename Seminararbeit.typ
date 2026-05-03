@@ -315,7 +315,8 @@ Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstliche
 vereinen. Sie verbinden Mustererkennung, Vorhersage, Generierung sowie Interaktion, um Prompts
 entgegenzunehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext passende
 Antworten vorherzusagen, so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language" (Sprache)
-schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Um diese Grenzen zu
+schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Dies wird zum Problem,
+wenn der Prompt Fähigkeiten erfordert, die über Sprachverarbeitung hinausgehen. Um diese Grenzen zu
 überwinden, nutzen manche KI-Systeme Sprachmodelle zusammen mit anderen Modellen wie beispielsweise
 Bildgeneratoren. Fordert ein Prompt die Generierung eines Bildes, wird diese Aufgabe automatisch an
 das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S.32,
@@ -414,8 +415,18 @@ Produkte oder Services aus einem Größerem Angebot bevorzugt vorgeschlagen werd
   @kieslichAlgorithmischeEmpfehlungssystemeWas2022 "Nutzung vor allem bei Konsumentscheidungen"]
 
 
+KI-Systeme welche auf #acrpl("LLM") basieren, bieten viele möglichkeiten vorallem beim Arbeiten mit
+Texten. Sie sind in der Lage, nach bedarf des Anwenders, verschiedenste Texte in ihrem Umfang,
+Komplexität, Detailreichtum und vielen weiteren Aspekten zu Transformieren. So lassen sich Texte
+beispielsweise Zusammengefassen und werden damit für den Nutzer leichter zu begreifen, da nur die
+wesentliche Punkte herrausgefiltert werden. Vorallem wenn ein schneller Überblick über Komplexe
+Zusammenhänge gebildet werden soll, bietet dies eine effektive Option.
 
-
+Die große Bandbreite an sprachen in in Trainingsdaten ermöglicht es den Modellen, mit Texte in einem
+breitem Sprachspektrum zu Arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
+Alltag in einer globalisierten Welt erleichtert und Sprachbarieren abbaut.
+#footnote[vgl. @seemannKuenstlicheIntelligenzLarge S.26-28, "Unstrittige Fähigkeiten und
+  Unzulänglichkeiten von Large Language Models"]
 
 
 - Bilderkennung
@@ -425,7 +436,7 @@ Produkte oder Services aus einem Größerem Angebot bevorzugt vorgeschlagen werd
 - Effizienzsteigerung
   - Prognosebasiertes Laden bei PV Systemen #sym.checkmark.light
   - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark.light
-  - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung)
+  - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung) 30% #sym.checkmark.light
 
 - Empfehlungsalgorithmen #sym.checkmark.light
   - steigerung der Nutzerzufriedenheit #sym.checkmark.light
