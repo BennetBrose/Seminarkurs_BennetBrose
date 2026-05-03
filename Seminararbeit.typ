@@ -405,13 +405,13 @@ effektivität die Ladeprognose. #footnote[vgl. @michaelkainSicherheitstechnische
   S.14, "Prognosebasiertes Laden"]
 
 Empfehlungsalgorithmen sind die am weitverbreitetsten KI-Systeme. Eine Studie zeigt, dass nur etwa 4
-Prozent der Befragten keine algorithmisches Empfehlungssystem genutzt haben. #footnote[vgl.
+Prozent der Befragten keine algorithmisches Empfehlungssystem genutzt haben. Vorallem in Mediatheken
+und auf Musikplattformen werden diese oft genutzt und von etwa der Hälfte der Befragten als (sehr)
+nützlich eingestuft. Auf die Frage ob Empfehlungsalgorythmen Zeit sparen konnte jedoch nur von rund
+einem viertel mit voller Zustimmung bestätigt werden. In bestimmten Anwendungsfällen können
+Empfehlungsalgorithmen also durchaus Orientierung geben und Zeitsparen, in dem geziehlt manche
+Produkte oder Services aus einem Größerem Angebot bevorzugt vorgeschlagen werden. #footnote[vgl.
   @kieslichAlgorithmischeEmpfehlungssystemeWas2022 "Nutzung vor allem bei Konsumentscheidungen"]
-Vorallem in Mediatheken und auf Musikplattformen werden diese oft genutzt und von etwa der Hälfte
-der Befragten als (sehr) nützlich eingestuft. Auf die Frage ob Empfehlungsalgorythmen Zeit sparen
-konnte jedoch nur von rund einem viertel mit voller Zustimmung bestätigt werden. In bestimmten
-Anwendungsfällen können Empfehlungsalgorithmen also durchaus Orientierung geben und Zeitsparen, in dem
-geziehlt manche Produkte oder Services aus einem Größerem Angebot bevorzugt vorgeschlagen werden.
 
 
 
