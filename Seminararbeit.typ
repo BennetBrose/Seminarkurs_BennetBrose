@@ -376,95 +376,102 @@ statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
 // #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
+Durch ihre Fähigkeiten bieten KI-Systeme in vielen Bereichen des Alltags konkrete Vorteile, welche
+zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vor allem dann erzielt
+werden, wenn die Anwendungsfälle die Fähigkeiten der Modelle vollumfänglich zunutzen machen.
 
-Durch ihre Fähigkeiten bieten KI-Systeme in vielen Berreichen des Alltags konkrete Vorteile, welche
-zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vorallem dann erziehlt
-werden, wenn sich die anwendungsfällen die Fähigkeiten der Modelle vollumfänglich zu nutzen machen.
+So sind die KI-Systeme zur Bewältigung von repetitiven Repetetiven Aufgaben ein klares Beispiel für
+Verbesserung. Die Klassifizierung von E-Mails oder die Einordnung in Labels zeigt die Stärke der KI.
+Anhand festgelegter Parameter kann sie mit wenig Zeitaufwand E-Mails priorisieren, als Spam
+einstufen oder sogar mögliche Phishing-Attacken unterbinden. #footnote[vgl.
+  @schweigerEntwicklungUndEvaluierung2026] Für den Nutzer bietet dies eine klare Erleichterung, da
+repetitive Aufgaben oft zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark verbessert
+indem der Nutzer erst gar nicht damit konfrontiert wird.
 
-So sind die KI-Systeme zur bewältigung von Repetetiven Aufgaben ein Klares Beispiel für
-verbesserung. Die Klassifizierung von E-Mails, oder die Einordnung in Labels zeigt die Stärke der
-KI. Anhand festgelegter Parameter kann sie mit wenig Zeitaufwand E-Mails priorisieren, als Spam
-einstufen oder sogar mögliche Phisching Attacken unterbinden. #footnote[vgl.
-  @schweigerEntwicklungUndEvaluierung2026] Für den Nutzer bietet dies eine klare erleichterung, da
-Repetitive Aufgaben of Zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark verbessert
-in dem der er erst garnicht damit konfrontiert wird.
+Auch durch Bilderkennung ist es möglich, verschiedene Prozesse des Alltags zu optimieren. Durch den
+Einsatz von Hinderniserkennung in selbstnavigierenden Robotern wie Rasenmähern oder Staubsaugern,
+ist es möglich, Arbeitsschritte, welche zuvor menschliches Eingreifen erforderten, zu
+automatisieren. Dabei wird durch Bilderkennung in einem Kamera-Feed die Navigation ermöglicht.
+Dadurch können körperliche Entlastung und freie Zeitressourcen folgen.
 
-Auch durch Bilderkennung ist es möglich, verschiedene Prozesse des Alltags zu Optimieren. Durch den
-Einsatz von Hinderniserkennung in Selbstnavigierenden Robotern wie Rasenmäher oder Staubsauger, ist
-es möglich, Arbeitsschritte welche zuvor menschliches Eingreifen erforderten zu Automatisieren.
-Dabei wird durch Bilderkennung in einem Kamera-Feed die Navigation ermöglicht. Dadurch können
-körperliche Entlastung und freie Zeitressourcen folgen.
+Prognosemodelle können genutzt werden, um Lade- und Entladvorgänge bei #acr("PV") -
+Batteriespeichern zu verbessern. Anhand von Wetterbericht, Stromverbrauch und und vielen anderen
+Parametern können diese Systeme für die bestmögliche Nutzung der Batteriekapazität sorgen. Daraus
+resultieren für den Benutzer mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar
+auch manuell von einem Menschen gesteuert werden, wäre aber aufgrund des hohen Arbeitsaufwands nicht
+alltagstauglich. Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der
+Eingabedaten. Liegt beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt
+Auswirkungen auf die Effektivität der Ladeprognose. #footnote[vgl.
+  @michaelkainSicherheitstechnischeAspekteSpeichern2018 S.14, "Prognosebasiertes Laden"]
 
-Prognosemodelle können genutzt werden um Lade- und Entladvorgänge bei #acr("PV") - Batteriespeichern
-zu verbessern. Aus Wetterbericht, stromverbrauch und und vielen anderen Parametern, können diese
-Systeme, für bestmögliche Nutzung der Batteriekapazität sorgen. Daraus resultieren für den Benutzer
-mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar auch manuell von einem
-Menschen gesteuert werden, währe aber aufgrund des hohen Arbeitsaufwand nicht alltagstauglich.
-Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der Eingabedaten. Liegt
-beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt Auswirkungen auf die
-effektivität die Ladeprognose. #footnote[vgl. @michaelkainSicherheitstechnischeAspekteSpeichern2018
-  S.14, "Prognosebasiertes Laden"]
-
-Empfehlungsalgorithmen sind die am weitverbreitetsten KI-Systeme. Eine Studie zeigt, dass nur etwa 4
-Prozent der Befragten keine algorithmisches Empfehlungssystem genutzt haben. Vorallem in Mediatheken
-und auf Musikplattformen werden diese oft genutzt und von etwa der Hälfte der Befragten als (sehr)
-nützlich eingestuft. Auf die Frage ob Empfehlungsalgorythmen Zeit sparen konnte jedoch nur von rund
-einem viertel mit voller Zustimmung bestätigt werden. In bestimmten Anwendungsfällen können
-Empfehlungsalgorithmen also durchaus Orientierung geben und Zeitsparen, in dem geziehlt manche
-Produkte oder Services aus einem Größerem Angebot bevorzugt vorgeschlagen werden. #footnote[vgl.
+Empfehlungsalgorithmen sind die am weitesten verbreiteten KI-Systeme. Eine Studie zeigt, dass nur
+etwa 4 Prozent der Befragten keine algorithmischen Empfehlungssysteme genutzt haben. Vor allem in
+Mediatheken und auf Musikplattformen werden diese oft genutzt und von etwa der Hälfte der Befragten
+als (sehr) nützlich eingestuft. Auf die Frage, ob Empfehlungsalgorithmen Zeit sparen, konnte jedoch
+nur von rund einem Viertel mit voller Zustimmung bestätigt werden. In bestimmten Anwendungsfällen
+können Empfehlungsalgorithmen also durchaus Orientierung geben und Zeit sparen, indem gezielt manche
+Produkte oder Services aus einem größeren Angebot bevorzugt vorgeschlagen werden. #footnote[vgl.
   @kieslichAlgorithmischeEmpfehlungssystemeWas2022 "Nutzung vor allem bei Konsumentscheidungen"]
 
 
-KI-Systeme welche auf #acrpl("LLM") basieren, bieten viele möglichkeiten vorallem beim Arbeiten mit
-Texten. Sie sind in der Lage, nach bedarf des Anwenders, verschiedenste Texte in ihrem Umfang,
-Komplexität, Detailreichtum und vielen weiteren Aspekten zu Transformieren. So lassen sich Texte
-beispielsweise Zusammengefassen und werden damit für den Nutzer leichter zu begreifen, da nur die
-wesentliche Punkte herrausgefiltert werden. Vorallem wenn ein schneller Überblick über Komplexe
-Zusammenhänge gebildet werden soll, bietet dies eine effektive Option.
+KI-Systeme, welche auf #acrpl("LLM") basieren, bieten viele Möglichkeiten, vor allem beim Arbeiten
+mit Texten. Sie sind in der Lage, nach Bedarf des Anwenders verschiedenste Texte in ihrem Umfang,
+ihrer Komplexität, ihrem Detailreichtum und vielen weiteren Aspekten zu transformieren. So lassen
+sich Texte beispielsweise zusammenfassen und werden damit für den Nutzer leichter zu begreifen, da
+nur die wesentlichen Punkte herausgefiltert werden. Vor allem wenn ein schneller Überblick über
+komplexe Zusammenhänge gebildet werden soll, bietet dies eine effektive Option.
 
-Die große Bandbreite an sprachen in Trainingsdaten ermöglicht es den Modellen, mit Texte in einem
-breitem Sprachspektrum zu Arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
-Alltag in einer globalisierten Welt erleichtert und Sprachbarieren abbaut.
+Die große Bandbreite an Sprachen in Trainingsdaten ermöglicht es den Modellen, mit Texten in einem
+breiten Sprachspektrum zu Arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
+Alltag in einer globalisierten Welt erleichtert und Sprachbarrieren abbaut.
 
 
 //hier villeicht etwas erweitern für mehr Material bei der Gerechtigkeitsbestimmung
-Die Fähigkeit neue Inhalte zu Generieren, näher beschrieben in @fähigkeiten, ermöglicht es Texte zu
-fast jedem Thema erstellen zu lassen. Erleichtert wird dies bei Texten welche klaren formen wie
-einem Brief oder Lebenslauf folgen. Es gibt aber auch einen Bereich, bei dem die besonderst
-hervorsticht. Die Natürliche Sprache ist aufgebaut aus Syntaktischen #footnote[vgl.
-  @BrockhausSyntaxSprachwissenschaft] und Semantischen #footnote[vgl.
-  @BrockhausSemantikBedeutungslehrea] Elementen, gleiches gilt für eine andere Art der Sprachen, den
+Die Fähigkeit, neue Inhalte zu generieren, näher beschrieben in @fähigkeiten, ermöglicht es, Texte
+zu fast jedem Thema erstellen zu lassen. Erleichtert wird dies bei Texten, welche klaren Formen wie
+einem Brief oder Lebenslauf folgen. Es gibt aber auch einen Bereich, bei dem die besonders
+hervorsticht. Die Natürliche Sprache ist aufgebaut aus syntaktischen #footnote[vgl.
+  @BrockhausSyntaxSprachwissenschaft] und semantischen #footnote[vgl.
+  @BrockhausSemantikBedeutungslehrea] Elementen, gleiches gilt für eine andere Art der Sprachen, die
 Programmiersprachen.
 
-Die Syntax sagt beispielsweise aus, wie einzelne Code-Teile aufgebaut, ausgeschrieben und aneinander
-gereiht werden müssen. #footnote[vgl. @BrockhausSyntaxInformatik] Die Semantik die Bedeutung
-syntaktisch korrekter Anweisungen. #footnote[vgl. @BrockhausSemantikInformatik] Werden diese nicht
-befolgt, kann die gewünschte funktionsweise nicht realisiert werden. Die Syntax in der
-Programmierung kennt im gegensatz zur Syntax in der natürlichen Sprache nur richtig oder falsch, was
-es ermöglicht, den Code zu Testen und daraus zu schließen ob er funktioniert wie er soll oder nicht.
+Die Syntax sagt beispielsweise aus, wie einzelne Code-Teile aufgebaut, ausgeschrieben und
+aneinandergereiht werden müssen. #footnote[vgl. @BrockhausSyntaxInformatik] Die Semantik legt die
+Bedeutung syntaktisch korrekter Anweisungen fest. #footnote[vgl. @BrockhausSemantikInformatik]
+Werden diese nicht befolgt, kann die gewünschte Funktionsweise nicht realisiert werden. Die Syntax
+in der Programmierung kennt im Gegensatz zur Syntax in der natürlichen Sprache nur richtig oder
+falsch, was es ermöglicht, den Code zu testen und daraus zu schließen, ob er funktioniert, wie er
+soll, oder nicht.
 
-Da ein substazieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
-vielfald an Programmiersprachen besteht, können #acrpl("LLM") auch die Stukturen dieser Sprachen
-erkennen und so immer Komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Persohnen ohen
-Programmiererfahrung von den Vorteilen welche zum Beilpiel durch flexible Automationen möglich sind,
-zu Profitieren.
+Da ein substantieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
+Vielfalt an Programmiersprachen besteht, können #acrpl("LLM") auch die Strukturen dieser Sprachen
+erkennen und so immer komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Personen ohen
+Programmiererfahrung, von den Vorteilen, welche zum Beispiel durch flexible Automationen möglich
+sind, zu profitieren.
 
-#footnote[vgl. @seemannKuenstlicheIntelligenzLarge S.26-28, "Unstrittige Fähigkeiten und
-  Unzulänglichkeiten von Large Language Models"]
+Diese Liste könnte um viele weitere Punkte ergänzt werden. #footnote[vgl.
+  @seemannKuenstlicheIntelligenzLarge S.26-28, "Unstrittige Fähigkeiten und Unzulänglichkeiten von
+  Large Language Models"] Sie zeigt aber jetzt schon, wie umfangreich der Begriff #acr(
+  "KI",
+)-Systeme ist und das große Potenzial, das durch sie entsteht. Da dieses Kapitel nur die Vorteile
+beleuchtet und eine vollständige Bewertung die Betrachtung aus mehreren Perspektiven vordert, werden
+diese anhand der geforderten Ressourcen und der Gerechtigkeit in @Ressourcen bis @Gerrechtigkeit
+beleuchtet.
 
 
-- Bilderkennung
-  - Überwachungssysteme
-  - Hinderniserkennung z.b. Saug/Mähroboter #sym.checkmark.light
 
-- Effizienzsteigerung
-  - Prognosebasiertes Laden bei PV Systemen #sym.checkmark.light
-  - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark.light
-  - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung) 30% #sym.checkmark.light
+// - Bilderkennung
+//   - Überwachungssysteme
+//   - Hinderniserkennung z.b. Saug/Mähroboter #sym.checkmark.light
 
-- Empfehlungsalgorithmen #sym.checkmark.light
-  - steigerung der Nutzerzufriedenheit #sym.checkmark.light
-  - zeitersparnis durch geziehlte Vorauswahl #sym.checkmark.light
+// - Effizienzsteigerung
+//   - Prognosebasiertes Laden bei PV Systemen #sym.checkmark.light
+//   - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark.light
+//   - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung) 30% #sym.checkmark.light
+
+// - Empfehlungsalgorithmen #sym.checkmark.light
+//   - steigerung der Nutzerzufriedenheit #sym.checkmark.light
+//   - zeitersparnis durch geziehlte Vorauswahl #sym.checkmark.light
 
 
 #pagebreak() // erstmal nur zur Übersicht
@@ -576,7 +583,7 @@ sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 == Privatsphäre als Preis der KI-Nutzung
 
 #pagebreak() // erstmal nur zur Übersicht
-= Gerechtigkeit
+= Gerechtigkeit <Gerrechtigkeit>
 == Gerechtigkeitsbegriffe
 "Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
 Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen Lebens."
