@@ -436,7 +436,18 @@ hervorsticht. Die Natürliche Sprache ist aufgebaut aus Syntaktischen #footnote[
   @BrockhausSemantikBedeutungslehrea] Elementen, gleiches gilt für eine andere Art der Sprachen, den
 Programmiersprachen.
 
+Die Syntax sagt beispielsweise aus, wie einzelne Code-Teile aufgebaut, ausgeschrieben und aneinander
+gereiht werden müssen. #footnote[vgl. @BrockhausSyntaxInformatik] Die Semantik die Bedeutung
+syntaktisch korrekter Anweisungen. #footnote[vgl. @BrockhausSemantikInformatik] Werden diese nicht
+befolgt, kann die gewünschte funktionsweise nicht realisiert werden. Die Syntax in der
+Programmierung kennt im gegensatz zur Syntax in der natürlichen Sprache nur richtig oder falsch, was
+es ermöglicht, den Code zu Testen und daraus zu schließen ob er funktioniert wie er soll oder nicht.
 
+Da ein substazieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
+vielfald an Programmiersprachen besteht, können #acrpl("LLM") auch die Stukturen dieser Sprachen
+erkennen und so immer Komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Persohnen ohen
+Programmiererfahrung von den Vorteilen welche zum Beilpiel durch flexible Automationen möglich sind,
+zu Profitieren.
 
 #footnote[vgl. @seemannKuenstlicheIntelligenzLarge S.26-28, "Unstrittige Fähigkeiten und
   Unzulänglichkeiten von Large Language Models"]
