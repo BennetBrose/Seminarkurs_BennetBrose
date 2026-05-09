@@ -374,7 +374,7 @@ Themenbereich öfter vertreten, kann eine Vielzahl an Positionen analysiert werd
 statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
 
-#pagebreak() // erstmal nur zur Übersicht
+// #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben
 
 Durch ihre Fähigkeiten bieten KI-Systeme in vielen Berreichen des Alltags konkrete Vorteile, welche
@@ -422,9 +422,22 @@ beispielsweise Zusammengefassen und werden damit für den Nutzer leichter zu beg
 wesentliche Punkte herrausgefiltert werden. Vorallem wenn ein schneller Überblick über Komplexe
 Zusammenhänge gebildet werden soll, bietet dies eine effektive Option.
 
-Die große Bandbreite an sprachen in in Trainingsdaten ermöglicht es den Modellen, mit Texte in einem
+Die große Bandbreite an sprachen in Trainingsdaten ermöglicht es den Modellen, mit Texte in einem
 breitem Sprachspektrum zu Arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
 Alltag in einer globalisierten Welt erleichtert und Sprachbarieren abbaut.
+
+
+//hier villeicht etwas erweitern für mehr Material bei der Gerechtigkeitsbestimmung
+Die Fähigkeit neue Inhalte zu Generieren, näher beschrieben in @fähigkeiten, ermöglicht es Texte zu
+fast jedem Thema erstellen zu lassen. Erleichtert wird dies bei Texten welche klaren formen wie
+einem Brief oder Lebenslauf folgen. Es gibt aber auch einen Bereich, bei dem die besonderst
+hervorsticht. Die Natürliche Sprache ist aufgebaut aus Syntaktischen #footnote[vgl.
+  @BrockhausSyntaxSprachwissenschaft] und Semantischen #footnote[vgl.
+  @BrockhausSemantikBedeutungslehrea] Elementen, gleiches gilt für eine andere Art der Sprachen, den
+Programmiersprachen.
+
+
+
 #footnote[vgl. @seemannKuenstlicheIntelligenzLarge S.26-28, "Unstrittige Fähigkeiten und
   Unzulänglichkeiten von Large Language Models"]
 
