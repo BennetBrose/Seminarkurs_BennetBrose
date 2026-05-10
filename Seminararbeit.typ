@@ -578,9 +578,42 @@ sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 //   23.09.2025, Az. 6 UKl 2/25] eine Diskrepanz, die im weiteren Verlauf dieser Arbeit noch eine Rolle
 // spielen wird.
 
+#pagebreak()
 = Die Kosten der Künstlichen Intelligenz
-== Monetäre Kosten für die Gesellschaft
-== Privatsphäre als Preis der KI-Nutzung
+
+// Nur Gedanken
+Großer Punkt: Unterscheidung der Leiustungsfähigkeit und Anwendungsfälle der Systeme. Die Kosten
+variieren stark je nach Größe und Einsatzbereich
+
+
+
+- Herstellung Hardware
+- Unterhalt
+  + Strom
+  + Wasser
+- Training
+  + Daten
+- Recall
+
+Herstellung der Hardware, Darstellen das in bestimmten sektoren der Demand für bestimmte Ressourcen
+(bezug zu @Ressourcen) höher wird.
+
+Es muss einmal Trainiert werden, die Kosten sind also flexible. Kosten Sind Ressourcen wie beim
+Recall aber auch Trainingsdaten
+
+Bezug aus @Ressourcen
+
+Beim Abrufen der Fähigkeiten, kommt es auf die Nutzung an, wie viel Ressourcen verbraucht werden
+
+Potenziel Recyclen der Nutzerdaten
+
+
+
+
+Grundlage fürs Beantworten der Frage beziehungsweise als Teilgrundlage des Aspekts teurer Auch
+bezogen auf Eingrenzung der Antwort
+
+
 
 #pagebreak() // erstmal nur zur Übersicht
 = Gerechtigkeit <Gerrechtigkeit>
