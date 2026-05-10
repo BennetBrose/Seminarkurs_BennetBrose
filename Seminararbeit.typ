@@ -613,8 +613,17 @@ Potenziel Recyclen der Nutzerdaten
 Grundlage fürs Beantworten der Frage beziehungsweise als Teilgrundlage des Aspekts teurer Auch
 bezogen auf Eingrenzung der Antwort
 
+== Warum die Kosten von KI-Systemen schwer vergleichbar sind
 
+== Herstellung der technischen Infrastruktur
 
+== Kosten des Trainings
+
+== Kosten während der Nutzung
+
+== Daten als wirtschaftliche Ressource
+
+== Wer trägt die Kosten?
 #pagebreak() // erstmal nur zur Übersicht
 = Gerechtigkeit <Gerrechtigkeit>
 == Gerechtigkeitsbegriffe
