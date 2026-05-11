@@ -615,6 +615,14 @@ bezogen auf Eingrenzung der Antwort
 
 == Warum die Kosten von KI-Systemen schwer vergleichbar sind
 
+In @trainieren wurde bereits erläutertn das beim Trainieren von #acr("KI")-Systemen, Parameter
+(variable Gewichtungen) angepasst werden. Dazu werden unterschiedlicher Trainingsverfahren
+angewendet. Die Modelle lassen sich in ihrer Größe durch die Anzahl an Parameter inerhalb eines
+#acr("KNN") kategorisieren. Hierbei sind auch die zu erziehlten Fähigkeiten wie in @fähigkeiten
+erwähnt relevant.
+
+
+
 == Herstellung der technischen Infrastruktur
 
 == Kosten des Trainings
