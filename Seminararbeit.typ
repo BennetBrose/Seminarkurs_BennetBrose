@@ -635,6 +635,11 @@ oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen mehr
 des Benutzers trainiert und genutzt werden. Bei großen #acrpl("LLM") währe dies zwar auch möglich,
 aber wegen der oft mehreren Milliarden Parameter der Modelle, nicht Praktikabel.
 
+Aus diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden von dedizierter
+Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2] überlassen. Troz der
+Parallelen Verarbeitung kann das Training oft mehrere Wochen dauern. Ein erheblicher Teil der im
+Lebenszyklus eines Modells benötigten Energie wird daher bereits während des Trainings verbraucht.
+
 
 == Herstellung der technischen Infrastruktur
 
