@@ -375,7 +375,7 @@ statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
 
 // #pagebreak() // erstmal nur zur Übersicht
-== Auswirkungen auf das Leben
+== Auswirkungen auf das Leben <vorteile>
 Durch ihre Fähigkeiten bieten KI-Systeme in vielen Bereichen des Alltags konkrete Vorteile, welche
 zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vor allem dann erzielt
 werden, wenn die Anwendungsfälle die Fähigkeiten der Modelle vollumfänglich zunutzen machen.
@@ -615,18 +615,26 @@ bezogen auf Eingrenzung der Antwort
 
 == Warum die Kosten von KI-Systemen schwer vergleichbar sind
 
+In @vorteile wurden ein großes Spektrum an KI-Systemen angesprochen. Darunter fallen #acrpl("LLM")
+so wie Empfehlungsalgorithmen. Die Kosten des Jeweiligen Systems lassen soch ohne
+vereinheitlichungder Karakteristiken nur schwer vergleichen
+
 In @trainieren wurde bereits erläutertn das beim Trainieren von #acr("KI")-Systemen, Parameter
 (variable Gewichtungen) angepasst werden. Dazu werden unterschiedlicher Trainingsverfahren
 angewendet. Die Modelle lassen sich in ihrer Größe durch die Anzahl an Parameter inerhalb eines
 #acr("KNN") kategorisieren. Hierbei sind auch die zu erziehlten Fähigkeiten wie in @fähigkeiten
 erwähnt relevant.
 
-
-
 Größere Modelle sind im vergleich zu kleineren Modellen mit ähnlichen angestrebten fähigkeiten oft
 in der Lage, komplexere sprachliche oder logische Zusammenhänge zu erkennen. Dadurch nimmt man aber
 auch in kauf, dass Trainieren und das Betreiben oft Ressourcenintensiver ist. Dabei sind vorallem
 die Systemressourcen wie Speicherplatz, Rechenleistung und Energieversorgung von großer Relevanz.
+
+Entstehende Kosten unterscheiden sich nach der Art des Systems oft deutlich. Kleinere Modelle kommen
+oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen mehraufwand nach Wünschen
+des Benutzers trainiert und genutzt werden. Bei großen #acrpl("LLM") währe dies zwar auch möglich,
+aber wegen der oft mehreren Milliarden Parameter der Modelle, nicht Praktikabel.
+
 
 == Herstellung der technischen Infrastruktur
 
