@@ -623,6 +623,11 @@ erwähnt relevant.
 
 
 
+Größere Modelle sind im vergleich zu kleineren Modellen mit ähnlichen angestrebten fähigkeiten oft
+in der Lage, komplexere sprachliche oder logische Zusammenhänge zu erkennen. Dadurch nimmt man aber
+auch in kauf, dass Trainieren und das Betreiben oft Ressourcenintensiver ist. Dabei sind vorallem
+die Systemressourcen wie Speicherplatz, Rechenleistung und Energieversorgung von großer Relevanz.
+
 == Herstellung der technischen Infrastruktur
 
 == Kosten des Trainings
