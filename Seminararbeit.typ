@@ -613,7 +613,7 @@ Potenziel Recyclen der Nutzerdaten
 Grundlage fürs Beantworten der Frage beziehungsweise als Teilgrundlage des Aspekts teurer Auch
 bezogen auf Eingrenzung der Antwort
 
-== Warum die Kosten von KI-Systemen schwer vergleichbar sind
+== Warum die Kosten von KI-Systemen schwer vergleichbar sind <vergleich>
 
 In @vorteile wurden ein großes Spektrum an KI-Systemen angesprochen. Darunter fallen #acrpl("LLM")
 so wie Empfehlungsalgorithmen. Die Kosten des Jeweiligen Systems lassen soch ohne
@@ -625,10 +625,11 @@ angewendet. Die Modelle lassen sich in ihrer Größe durch die Anzahl an Paramet
 #acr("KNN") kategorisieren. Hierbei sind auch die zu erziehlten Fähigkeiten wie in @fähigkeiten
 erwähnt relevant.
 
-Größere Modelle sind im vergleich zu kleineren Modellen mit ähnlichen angestrebten fähigkeiten oft
-in der Lage, komplexere sprachliche oder logische Zusammenhänge zu erkennen. Dadurch nimmt man aber
-auch in kauf, dass Trainieren und das Betreiben oft Ressourcenintensiver ist. Dabei sind vorallem
-die Systemressourcen wie Speicherplatz, Rechenleistung und Energieversorgung von großer Relevanz.
+Größere Modelle sind im vergleich zu kleineren Modellen mit ähnlichen angestrebten fähigkeiten
+häufig in der Lage, komplexere sprachliche oder logische Zusammenhänge zu erkennen. Dadurch nimmt
+man aber auch in kauf, dass Trainieren und das Betreiben dieser größeren Modellen oft
+Ressourcenintensiver ist. Dabei sind vorallem die Systemressourcen wie Speicherplatz, Rechenleistung
+und Energieversorgung von großer Relevanz.
 
 Entstehende Kosten unterscheiden sich nach der Art des Systems oft deutlich. Kleinere Modelle kommen
 oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen mehraufwand nach Wünschen
@@ -640,17 +641,25 @@ Diese Faktoren erschwähren einen direkten Verglisch unterschiedlichen #acr("KI"
 
 
 == Kosten des Trainings
-Beim Training eines Modells kommt es in mehreren Schritten zu Kosten. Zuerst muss ein
-Trainingsdatensatz von hochqualitativen Daten aus einer größeren Datenmenge gefiltert werden, da
-deren Qualität oft nicht genügt. Soll ein breites Spektrum an Wissen wie beispielsweise in #acrpl(
-  "LLM",
-) abgebildet werden, fällt dieser Schritt um so mehr ins Gewicht.
+Da viele organisationen ihre Entwicklungskosten nicht vollständig offenlegen, sind genaue
+wirtschaftliche Angaben häufig nur bedingt möglich. Trozdessen kann an verschiedenen Faktoren eine
+Größenordnung der Kosten festgelegt werden. Beim Training von Modellen kommt es in mehreren
+Schritten zu Kosten.
 
-Gleiches gilt auch für den Schritt des eigentlichen Trainings. Im vorherigen Abschnitt wurde
+Zuerst muss ein Trainingsdatensatz von hochqualitativen Daten aus einer
+größeren Datenmenge gefiltert werden, da deren Qualität oft nicht genügt. Soll ein breites Spektrum
+an Wissen wie beispielsweise in #acrpl(
+  "LLM",
+) abgebildet werden, fällt dieser Schritt um so mehr ins Gewicht. Im Gegensatz dazu, bei
+spezialisierten anwendungen wie in der Robotik ist nur ein schmaler Grad dieses Spektrums gefordert,
+was zu weniger Kosten in diesem Schritt führt.
+
+Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wurde
 erläutert, dass das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht
 Praktikabel sei. Aus diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden
-von dedizierter Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2]
-überlassen. Troz der Parallelen Verarbeitung kann das Training oft mehrere Wochen dauern.
+von dedizierter Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche
+sehr teuer sind, überlassen. Troz der Parallelen Verarbeitung kann das Training oft mehrere Wochen
+dauern.
 #footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S.2, Kapitel 1]
 
 
