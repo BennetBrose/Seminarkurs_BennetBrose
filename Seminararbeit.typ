@@ -205,7 +205,7 @@ ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert
 großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
   Absatz "Deep Learning"].
 
-== Künstliche neuronale Netze
+== Künstliche neuronale Netze <knn>
 #v(0.5em)
 #figure(
   image("grafiken/künstliches_neuron.drawio.png", width: 88%),
@@ -325,7 +325,7 @@ das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLa
   "Applications"]
 
 All diese Beispiele zeigen auf, das durch viele #acr("KN") welche recht simpel aufgebaut sind,
-scheinbar sehr Inelligente Systeme konstruiert werden können. Diese scheinbare Intelligenz stößt
+scheinbar sehr Intelligente Systeme konstruiert werden können. Diese scheinbare Intelligenz stößt
 aber bei bestimmten Aufgaben die über statistische Mustererkennun hinausgehen an ihre Grenzen.
 
 == Grenzen aktueller KI-Systeme
@@ -382,7 +382,7 @@ Durch ihre Fähigkeiten bieten KI-Systeme in vielen Bereichen des Alltags konkre
 zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vor allem dann erzielt
 werden, wenn die Anwendungsfälle die Fähigkeiten der Modelle vollumfänglich zunutzen machen.
 
-So sind die KI-Systeme zur Bewältigung von repetitiven Repetetiven Aufgaben ein klares Beispiel für
+So sind die KI-Systeme zur Bewältigung von repetitiven Aufgaben ein klares Beispiel für
 Verbesserung. Die Klassifizierung von E-Mails oder die Einordnung in Labels zeigt die Stärke der KI.
 Anhand festgelegter Parameter kann sie mit wenig Zeitaufwand E-Mails priorisieren, als Spam
 einstufen oder sogar mögliche Phishing-Attacken unterbinden. #footnote[vgl.
@@ -648,28 +648,30 @@ wirtschaftliche Angaben häufig nur bedingt möglich. Trozdem kann an verschiede
 Größenordnung der Kosten festgelegt werden. Beim Training von Modellen kommt es in mehreren
 Schritten zu Kosten.
 
-Zuerst muss ein Trainingsdatensatz von hochqualitativen Daten aus einer größeren Datenmenge
+Zuerst muss ein Trainingsdatensatz von qualitativ hochwertige Daten aus einer größeren Datenmenge
 gefiltert werden, da deren Qualität oft nicht genügt. Soll ein breites Spektrum an Wissen wie
 beispielsweise in #acrpl("LLM") abgebildet werden, fällt dieser Schritt umso mehr ins Gewicht. Im
-Gegensatz dazu ist bei spezialisierten Anwendungen wie in der Robotik nur ein schmaler Grad dieses
+Gegensatz dazu ist bei spezialisierten Anwendungen wie in der Robotik nur ein Teilbereich dieses
 Spektrums gefordert, was zu weniger Kosten in diesem Schritt führt.
 
 Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wurde erläutert, dass
 das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht praktikabel sei. Aus
 diesem Grund, werden diese ressourcenintensiven Berechnungen großen Verbänden von dedizierter
-Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche sehr teuer sind,
-überlassen. Trotz der parallelen Verarbeitung kann das Training oft mehrere Wochen dauern.
+Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche mit hohen
+Anschaffungskosten verbunden sind sind, überlassen. Trotz der parallelen Verarbeitung kann das
+Training oft mehrere Wochen dauern.
 #footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S. 2, Kapitel 1]
 
 Während die Anschaffung der Hardware meist Fixkosten sind, entstehen durch deren Betreibung und
-energetische Versorgung zusätzliche variable Kosten. Werden die Modelle über längere Zeiträume
-trainiert, steigen dadurch auch die Kosten.
+Stromversorgung zusätzliche variable Kosten. Werden die Modelle über längere Zeiträume trainiert,
+steigen dadurch auch die Kosten. #footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S. 2,
+  Kapitel 1]
 
 Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage nach Energie bei.
 Wie bereits in @Ressourcen beschrieben wurde, kann langfristiger Einfluss auf Verfügbarkeit und den
 wirtschaftlichen Wert bestimmter Ressourcen durch eine steigende Nachfrage genommen werden.
 
-In Bezug auf die Ausgangsfrage kann man dadurch ableiten, das R ressourcenintensiven #acr(
+In Bezug auf die Ausgangsfrage kann man dadurch ableiten, das ressourcenintensiven #acr(
   "KI",
 )-Systeme indirekt zu steigenden Energiekosten beitragen können. Dadurch entstehen wirtschaftliche
 Belastungen, welche nicht nur die entwickelnden Unternehmen selber betreffen, sondern sich auch auf
@@ -680,6 +682,21 @@ gesellschaftliche Bereiche und alltägliche Kosten auswirken.
 
 
 == Herstellung der technischen Infrastruktur
+
+Für das Training und die Nutzung der Modelle wird Technische Infrastruktur benötigt. Ein wichtiger
+Gesichtspunkt ist auch hier, die Preissteigerung durch Nachfrage bestimmter Ressourcen. Der
+Ressource Systemleistung liegen mehrere Komponenten zu Grunde. Zum einen die öfters erwähnten
+#acrpl("GPU") welche Hauptsächlich für die Rechenleistung verantwortlich sind. Auf diesen #acrpl(
+  "GPU",
+) sind der #acr("GPU")-Chip welche die in @knn angeführten berechnungen durchführen so wie #acr(
+  "RAM",
+) der benötigt wird da alle Parameter während des Trainings und der Nutzung für schnellen Zugriff
+vorgehalten werden müssen.
+
+Bei steigender Parameteranzahl wächst auch der #acr("RAM") Bedarf. Technische Limitierungen sind oft
+der Grund weshalb sehr große Modelle auf Clustering von Hardware angewiesen ist. Eine einzelne #acr(
+  "GPU",
+) hat schlicht nicht genügend #acr("RAM") um alle Parameter zu fassen.
 
 == Kosten während der Nutzung
 
