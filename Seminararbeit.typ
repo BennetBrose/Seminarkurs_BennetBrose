@@ -69,7 +69,9 @@
 // Verzeichnisse
 //selbst eingefügt um die Nummerierung nicht mit Römischen Zahlen zu gestalten
 #set heading(numbering: "1.")
-#outline()
+#outline(
+    depth: 3,
+)
 
 #outline(
   title: [Abbildungsverzeichnis],
@@ -582,36 +584,36 @@ sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 = Die Kosten der Künstlichen Intelligenz
 
 // Nur Gedanken
-Großer Punkt: Unterscheidung der Leiustungsfähigkeit und Anwendungsfälle der Systeme. Die Kosten
-variieren stark je nach Größe und Einsatzbereich
+// Großer Punkt: Unterscheidung der Leiustungsfähigkeit und Anwendungsfälle der Systeme. Die Kosten
+// variieren stark je nach Größe und Einsatzbereich
 
 
 
-- Herstellung Hardware
-- Unterhalt
-  + Strom
-  + Wasser
-- Training
-  + Daten
-- Recall
+// - Herstellung Hardware
+// - Unterhalt
+//   + Strom
+//   + Wasser
+// - Training
+//   + Daten
+// - Recall
 
-Herstellung der Hardware, Darstellen das in bestimmten sektoren der Demand für bestimmte Ressourcen
-(bezug zu @Ressourcen) höher wird.
+// Herstellung der Hardware, Darstellen das in bestimmten sektoren der Demand für bestimmte Ressourcen
+// (bezug zu @Ressourcen) höher wird.
 
-Es muss einmal Trainiert werden, die Kosten sind also flexible. Kosten Sind Ressourcen wie beim
-Recall aber auch Trainingsdaten
+// Es muss einmal Trainiert werden, die Kosten sind also flexible. Kosten Sind Ressourcen wie beim
+// Recall aber auch Trainingsdaten
 
-Bezug aus @Ressourcen
+// Bezug aus @Ressourcen
 
-Beim Abrufen der Fähigkeiten, kommt es auf die Nutzung an, wie viel Ressourcen verbraucht werden
+// Beim Abrufen der Fähigkeiten, kommt es auf die Nutzung an, wie viel Ressourcen verbraucht werden
 
-Potenziel Recyclen der Nutzerdaten
-
-
+// Potenziel Recyclen der Nutzerdaten
 
 
-Grundlage fürs Beantworten der Frage beziehungsweise als Teilgrundlage des Aspekts teurer Auch
-bezogen auf Eingrenzung der Antwort
+
+
+// Grundlage fürs Beantworten der Frage beziehungsweise als Teilgrundlage des Aspekts teurer Auch
+// bezogen auf Eingrenzung der Antwort
 
 == Warum die Kosten von KI-Systemen schwer vergleichbar sind <vergleich>
 
@@ -669,6 +671,10 @@ Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage 
 bereits in @Ressourcen beschrieben wurde, kann langfristiger Einfluss auf Verfügbarkeit und den
 wirtschaftlichen Wert bestimmter Ressourcen durch durch eine steigende Nachfrage genommen werden.
 
+In Bezug auf die Ausgangsfrage kann dadurch ableiten, das Ressourcenintensive #acr("KI")-Systeme
+indirekt zu steigenden Energiekosten beitragen können. Dadurch entstehen wirtschaftliche Belastungen
+welche nicht nur die entwickelnden Unternehmen selber betreffen, sonder sich auch für
+gesellschaftliche Bereiche und alltägliche Kosten auswirken.
 
 // Ein erheblicher Teil der im
 // Lebenszyklus eines Modells benötigten Energie wird daher bereits während des Trainings verbraucht.
