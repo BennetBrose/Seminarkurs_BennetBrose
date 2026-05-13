@@ -635,15 +635,30 @@ oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen mehr
 des Benutzers trainiert und genutzt werden. Bei großen #acrpl("LLM") währe dies zwar auch möglich,
 aber wegen der oft mehreren Milliarden Parameter der Modelle, nicht Praktikabel.
 
-Aus diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden von dedizierter
-Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2] überlassen. Troz der
-Parallelen Verarbeitung kann das Training oft mehrere Wochen dauern. Ein erheblicher Teil der im
-Lebenszyklus eines Modells benötigten Energie wird daher bereits während des Trainings verbraucht.
+
+Diese Faktoren erschwähren einen direkten Verglisch unterschiedlichen #acr("KI")-Systemen.
+
+
+== Kosten des Trainings
+Beim Training eines Modells kommt es in mehreren Schritten zu Kosten. Zuerst muss ein
+Trainingsdatensatz von hochqualitativen Daten aus einer größeren Datenmenge gefiltert werden, da
+deren Qualität oft nicht genügt. Soll ein breites Spektrum an Wissen wie beispielsweise in #acrpl(
+  "LLM",
+) abgebildet werden, fällt dieser Schritt um so mehr ins Gewicht.
+
+Gleiches gilt auch für den Schritt des eigentlichen Trainings. Im vorherigen Abschnitt wurde
+erläutert, dass das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht
+Praktikabel sei. Aus diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden
+von dedizierter Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2]
+überlassen. Troz der Parallelen Verarbeitung kann das Training oft mehrere Wochen dauern.
+#footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S.2, Kapitel 1]
+
+
+// Ein erheblicher Teil der im
+// Lebenszyklus eines Modells benötigten Energie wird daher bereits während des Trainings verbraucht.
 
 
 == Herstellung der technischen Infrastruktur
-
-== Kosten des Trainings
 
 == Kosten während der Nutzung
 
