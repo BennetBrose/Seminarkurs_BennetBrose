@@ -646,21 +646,28 @@ wirtschaftliche Angaben häufig nur bedingt möglich. Trozdessen kann an verschi
 Größenordnung der Kosten festgelegt werden. Beim Training von Modellen kommt es in mehreren
 Schritten zu Kosten.
 
-Zuerst muss ein Trainingsdatensatz von hochqualitativen Daten aus einer
-größeren Datenmenge gefiltert werden, da deren Qualität oft nicht genügt. Soll ein breites Spektrum
-an Wissen wie beispielsweise in #acrpl(
+Zuerst muss ein Trainingsdatensatz von hochqualitativen Daten aus einer größeren Datenmenge
+gefiltert werden, da deren Qualität oft nicht genügt. Soll ein breites Spektrum an Wissen wie
+beispielsweise in #acrpl(
   "LLM",
 ) abgebildet werden, fällt dieser Schritt um so mehr ins Gewicht. Im Gegensatz dazu, bei
 spezialisierten anwendungen wie in der Robotik ist nur ein schmaler Grad dieses Spektrums gefordert,
 was zu weniger Kosten in diesem Schritt führt.
 
-Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wurde
-erläutert, dass das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht
-Praktikabel sei. Aus diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden
-von dedizierter Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche
-sehr teuer sind, überlassen. Troz der Parallelen Verarbeitung kann das Training oft mehrere Wochen
-dauern.
+Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wurde erläutert, dass
+das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht Praktikabel sei. Aus
+diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden von dedizierter
+Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche sehr teuer sind,
+überlassen. Troz der Parallelen Verarbeitung kann das Training oft mehrere Wochen dauern.
 #footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S.2, Kapitel 1]
+
+Während die Anschaffung der Hardware meist Fixkosten sind, entstehen durch deren Betreibung und
+Energetische Versorgung zusätzliche variable Kosten. Werden die Modelle über längere Zeiträume
+trainiert, steigen dadurch auch die Kosten.
+
+Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage nach Energie. Wie
+bereits in @Ressourcen beschrieben wurde, kann langfristiger Einfluss auf Verfügbarkeit und den
+wirtschaftlichen Wert bestimmter Ressourcen durch durch eine steigende Nachfrage genommen werden.
 
 
 // Ein erheblicher Teil der im
