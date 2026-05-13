@@ -70,7 +70,7 @@
 //selbst eingefügt um die Nummerierung nicht mit Römischen Zahlen zu gestalten
 #set heading(numbering: "1.")
 #outline(
-    depth: 3,
+  depth: 3,
 )
 
 #outline(
@@ -172,7 +172,7 @@ sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zug�
 == Weshalb technische Grundlagen
 
 "Jeder beurteilt nur dasjenige richtig, was er kennt, und ist darin ein guter Richter"
-#footnote[@NikomachischeEthikUbersetzt S.3, Z.13f]
+#footnote[@NikomachischeEthikUbersetzt S. 3, Z.13f]
 
 Dieses Zitat von Aristoteles verdeutlicht, dass ein fundiertes Urteil nur auf Grundlage
 ausreichenden Wissens möglich ist. Da im weiteren Verlauf dieser Arbeit eine Bewertung von #acr(
@@ -226,13 +226,13 @@ Das #acr("KN") in @kuenstliches_neuron agiert nach dem #acr("EVA")-Prinzip und l
 Abschnitte einteilen. Der erste ist die *Eingabeschicht*, diese kann beliebig viele Eingabewerte
 $x_1$ bis $x_n$ entgegennehmen, beispielsweise Pixel eines Bildes oder Wörter eines Textes. Jeder
 Eingabewert wird danach mit festgelegten *Gewichtungen* in seinem Einfluss auf den Ausgabewert
-vermindert oder verstärkt. #footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S.16, 1.2.1 Das
+vermindert oder verstärkt. #footnote[vgl. @kinnebrockNeuronaleNetzeGrundlagen2018 S. 16, 1.2.1 Das
   Neuron] Aus mathematischer Sicht werden $x_n$ mit $w_n$ multipliziert. In der
 *Übertragungsfunktion* werden schließlich die Ergebnisse aller Multiplikationen des vorherigen
 Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$ Diese Summe wird zum
 Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$ zu erhalten. Diese
 werden in ihrem Wertebereich durch die Art der Funktion begrenzt. #footnote[vgl.
-  @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S.23, Die
+  @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S. 23, Die
   Transferfunktionen] Die Ausgänge mehrerer einzelnen #acrpl("KN") können an Eingänge weiterer KNs
 geschaltet werden, um so große Netze zu bilden.
 
@@ -252,7 +252,7 @@ Dafür benötigt man einen Datensatz von vielen Eingangsdatensätzen mit den daz
 Nach dem Anlegen eines Datensatzes wird vereinfacht gesagt über eine sogenannte Fehlerfunktion
 berechnet, ob die Gewichtungen zu groß oder zu klein sind. Schließlich werden sie angepasst und der
 Durchlauf beginnt von neuem. #footnote[vgl. @bildungWasIstKI2024;
-  @jornfischerGrundlagenNeuronaleNetze S.35, Fehlerrückführung]
+  @jornfischerGrundlagenNeuronaleNetze S. 35, Fehlerrückführung]
 
 Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
 oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
@@ -260,11 +260,11 @@ oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
 In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden wo die Quelle des
 resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
 mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen. #footnote[vgl.
-  @jornfischerGrundlagenNeuronaleNetze S.38, Gewichtsänderung versteckte Schicht] Dies benötigt
+  @jornfischerGrundlagenNeuronaleNetze S. 38, Gewichtsänderung versteckte Schicht] Dies benötigt
 allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
 
 Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und Ausgabewert
-bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl. @Kriesel2007NeuralNetworks S.55,
+bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl. @Kriesel2007NeuralNetworks S. 55,
   Abschnitt 4.1.3] Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber
 genauso auf dem Prinzip, der Teilung zwischen Lern- und Abfrage-Modus. #footnote[vgl.
   @BrockhausNeuronaleNetze] Überwachtes Lernen als Beispiel zeigt gut, dass Trainieren von immer
@@ -304,13 +304,13 @@ kaskadiert sind. Dadurch können sie kombiniert werden, um komplexere Systeme un
 ermöglichen. Empfehlungsalgorithmen beispielsweise kombinieren Mustererkennung und Vorhersage.
 Zuerst werden Daten über das Nutzerverhalten auf wiederkehrende Strukturen analysiert. Auf dieser
 Grundlage wird eine statistische Prognose über Interessen oder zukünftiges Verhalten erstellt.
-#footnote[vgl. @hirtRecommenderSystems2021 S.69-70 "Herausforderungen für Empfehlungssysteme"]
+#footnote[vgl. @hirtRecommenderSystems2021 S. 69-70 "Herausforderungen für Empfehlungssysteme"]
 
 Bildgenerierende Systeme nutzen nicht nur Kombinationen von mehreren Fähigkeiten sondern auch eine
 Kaskadierung von Prozessen. Zuerst wird ein Prompt durch ein Sprachmodell verarbeitet, welches die
 gewünschte Bildbeschreibung möglichst präzise ausformuliert. Anschließend kann diese Beschreibung an
 ein Diffusionsmodell übergeben werden welches die beschriebenen Elemente aus einem zufälligen
-Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstlicher S.1,
+Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstlicher S. 1,
   "Text-Bild-Modell"] Es wird also Mustererkennung, Vorhersage und Generierung genutzt.
 
 #acrpl("LLM") stellen eine komplexe Form der KI dar da sie sehr viele der grundlegenden Fähigkeiten
@@ -321,7 +321,7 @@ schon andeutet, sind die Modelle primär auf Sprachverarbeitung optimiert. Dies 
 wenn der Prompt Fähigkeiten erfordert, die über Sprachverarbeitung hinausgehen. Um diese Grenzen zu
 überwinden, nutzen manche KI-Systeme Sprachmodelle zusammen mit anderen Modellen wie beispielsweise
 Bildgeneratoren. Fordert ein Prompt die Generierung eines Bildes, wird diese Aufgabe automatisch an
-das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S.32,
+das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S. 32,
   "Applications"]
 
 All diese Beispiele zeigen auf, das durch viele #acr("KN") welche recht simpel aufgebaut sind,
@@ -350,10 +350,10 @@ emotionale Intelligenz.
 Dies ist auf das mangelnde Selbstbewusstsein der KI-Systeme zurückzuführen. Kurzgefasst bedeutet
 dies im philosophischen Sinn, dass die Systeme ihre eigene Existenz nicht verstehen. Dies ist jedoch
 ein Kernkonzept des Selbstbewusstseins ohne welches auch Empfinden, Wahrnehmen und eigenständiges
-Denken nicht möglich sind. #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_2000 S.21, "Leitfrage,
-  Ausgangspunkt und Ziel"] KI-Systeme können zwar auf Grund der Trainingsdaten und statistischen
-Wahrscheinlichkeiten sagen, dass sie existieren, aber das Verstehen, welches beispielsweise der
-Mensch über seine Existenz hat, können sie nur vortäuschen.
+Denken nicht möglich sind. #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_2000 S. 21,
+  "Leitfrage, Ausgangspunkt und Ziel"] KI-Systeme können zwar auf Grund der Trainingsdaten und
+statistischen Wahrscheinlichkeiten sagen, dass sie existieren, aber das Verstehen, welches
+beispielsweise der Mensch über seine Existenz hat, können sie nur vortäuschen.
 
 Eine weitere Grenze lässt sich an den #acrpl("GPT") gut darstellen. Die Natur dieser Architektur
 bestimmt, dass die Modelle vortrainiert wurden und somit der Informationsstand nicht aktuell ist. So
@@ -404,7 +404,7 @@ auch manuell von einem Menschen gesteuert werden, wäre aber aufgrund des hohen 
 alltagstauglich. Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der
 Eingabedaten. Liegt beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt
 Auswirkungen auf die Effektivität der Ladeprognose. #footnote[vgl.
-  @michaelkainSicherheitstechnischeAspekteSpeichern2018 S.14, "Prognosebasiertes Laden"]
+  @michaelkainSicherheitstechnischeAspekteSpeichern2018 S. 14, "Prognosebasiertes Laden"]
 
 Empfehlungsalgorithmen sind die am weitesten verbreiteten KI-Systeme. Eine Studie zeigt, dass nur
 etwa 4 Prozent der Befragten keine algorithmischen Empfehlungssysteme genutzt haben. Vor allem in
@@ -452,7 +452,7 @@ Programmiererfahrung, von den Vorteilen, welche zum Beispiel durch flexible Auto
 sind, zu profitieren.
 
 Diese Liste könnte um viele weitere Punkte ergänzt werden. #footnote[vgl.
-  @seemannKuenstlicheIntelligenzLarge S.26-28, "Unstrittige Fähigkeiten und Unzulänglichkeiten von
+  @seemannKuenstlicheIntelligenzLarge S. 26-28, "Unstrittige Fähigkeiten und Unzulänglichkeiten von
   Large Language Models"] Sie zeigt aber jetzt schon, wie umfangreich der Begriff #acr(
   "KI",
 )-Systeme ist und das große Potenzial, das durch sie entsteht. Da dieses Kapitel nur die Vorteile
@@ -501,7 +501,7 @@ meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet wer
 
 "Erst der Bezug auf den Kontext, d. h. auf die konkrete Situation und Aufgabenkonstellation, auf die
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
-bestimmen." #footnote[@RessourcenMerkmaleTheorien S.5, Subjektive und „objektive“ Ressourcen]
+bestimmen." #footnote[@RessourcenMerkmaleTheorien S. 5, Subjektive und „objektive“ Ressourcen]
 
 Diese Definition ermöglicht es, das Spektrum, welches festlegt, was als Ressource betitelt wird, zu
 erweitern. Sie legt fest, dass Ressourcen keine festen Gegebenheiten sind, sondern rein vom Kontext
@@ -515,7 +515,7 @@ soziale Kontakte zum Erreichen eines Ziels dienen und somit als Ressource defini
 Aufbauend auf die Kategorisierung in @ArtenRessourcen, kann man diese weiter differenzieren in dem
 man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant, dabei
 sind Kombinationen dieser Eigenschaften möglich und der Regelfall. #footnote[vgl.
-  @mildnerKonkurrenzUmKnappe S.4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
+  @mildnerKonkurrenzUmKnappe S. 4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
 *Erschöpfbarkeit:* Diese Eigenschaft sagt über eine Ressource aus, dass sie sich im menschlichen
 Zeithorizont nicht ausreichend erneuert. Die Erneuerung dieser Ressourcen erfolgt über geologische
@@ -617,63 +617,62 @@ sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 
 == Warum die Kosten von KI-Systemen schwer vergleichbar sind <vergleich>
 
-In @vorteile wurden ein großes Spektrum an KI-Systemen angesprochen. Darunter fallen #acrpl("LLM")
-so wie Empfehlungsalgorithmen. Die Kosten des Jeweiligen Systems lassen soch ohne
-vereinheitlichungder Karakteristiken nur schwer vergleichen
+In @vorteile wurde ein großes Spektrum an KI-Systemen angesprochen. Darunter fallen #acrpl("LLM")
+sowie Empfehlungsalgorithmen. Die Kosten des jeweiligen Systems lassen sich ohne Vereinheitlichung
+der Charakteristiken nur schwer vergleichen.
 
-In @trainieren wurde bereits erläutertn das beim Trainieren von #acr("KI")-Systemen, Parameter
-(variable Gewichtungen) angepasst werden. Dazu werden unterschiedlicher Trainingsverfahren
-angewendet. Die Modelle lassen sich in ihrer Größe durch die Anzahl an Parameter inerhalb eines
-#acr("KNN") kategorisieren. Hierbei sind auch die zu erziehlten Fähigkeiten wie in @fähigkeiten
+In @trainieren wurde bereits erläutert, dass beim Trainieren von #acr("KI")-Systemen Parameter
+(variable Gewichtungen) angepasst werden. Dazu werden unterschiedliche Trainingsverfahren
+angewendet. Die Modelle lassen sich in ihrer Größe durch die Anzahl an Parametern innerhalb eines
+#acr("KNN") kategorisieren. Hierbei sind auch die zu erzielenden Fähigkeiten wie in @fähigkeiten
 erwähnt relevant.
 
-Größere Modelle sind im vergleich zu kleineren Modellen mit ähnlichen angestrebten fähigkeiten
+Größere Modelle sind im Vergleich zu kleineren Modellen mit ähnlichen angestrebten Fähigkeiten
 häufig in der Lage, komplexere sprachliche oder logische Zusammenhänge zu erkennen. Dadurch nimmt
-man aber auch in kauf, dass Trainieren und das Betreiben dieser größeren Modellen oft
-Ressourcenintensiver ist. Dabei sind vorallem die Systemressourcen wie Speicherplatz, Rechenleistung
-und Energieversorgung von großer Relevanz.
+man aber auch in Kauf, dass Trainieren und das Betreiben dieser größeren Modelle oft
+ressourcenintensiver ist. Dabei sind vor allem die Systemressourcen wie Speicherplatz,
+Rechenleistung und Energieversorgung von großer Relevanz.
 
 Entstehende Kosten unterscheiden sich nach der Art des Systems oft deutlich. Kleinere Modelle kommen
-oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen mehraufwand nach Wünschen
-des Benutzers trainiert und genutzt werden. Bei großen #acrpl("LLM") währe dies zwar auch möglich,
-aber wegen der oft mehreren Milliarden Parameter der Modelle, nicht Praktikabel.
+oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen Mehraufwand nach Wünschen
+des Benutzers trainiert und genutzt werden. Bei großen #acrpl("LLM") wäre dies zwar auch möglich,
+aber wegen der oft mehreren Milliarden Parameter der Modelle nicht praktikabel.
 
 
-Diese Faktoren erschwähren einen direkten Verglisch unterschiedlichen #acr("KI")-Systemen.
+Diese Faktoren erschweren einen direkten Vergleich unterschiedlicher #acr("KI")-Systeme.
 
 
 == Kosten des Trainings
-Da viele organisationen ihre Entwicklungskosten nicht vollständig offenlegen, sind genaue
-wirtschaftliche Angaben häufig nur bedingt möglich. Trozdessen kann an verschiedenen Faktoren eine
+Da viele Organisationen ihre Entwicklungskosten nicht vollständig offenlegen, sind genaue
+wirtschaftliche Angaben häufig nur bedingt möglich. Trozdem kann an verschiedenen Faktoren eine
 Größenordnung der Kosten festgelegt werden. Beim Training von Modellen kommt es in mehreren
 Schritten zu Kosten.
 
 Zuerst muss ein Trainingsdatensatz von hochqualitativen Daten aus einer größeren Datenmenge
 gefiltert werden, da deren Qualität oft nicht genügt. Soll ein breites Spektrum an Wissen wie
-beispielsweise in #acrpl(
-  "LLM",
-) abgebildet werden, fällt dieser Schritt um so mehr ins Gewicht. Im Gegensatz dazu, bei
-spezialisierten anwendungen wie in der Robotik ist nur ein schmaler Grad dieses Spektrums gefordert,
-was zu weniger Kosten in diesem Schritt führt.
+beispielsweise in #acrpl("LLM") abgebildet werden, fällt dieser Schritt umso mehr ins Gewicht. Im
+Gegensatz dazu ist bei spezialisierten Anwendungen wie in der Robotik nur ein schmaler Grad dieses
+Spektrums gefordert, was zu weniger Kosten in diesem Schritt führt.
 
 Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wurde erläutert, dass
-das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht Praktikabel sei. Aus
-diesem Grund, werden diese Ressourcenintensive Berechnungen, großen Verbänden von dedizierter
+das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht praktikabel sei. Aus
+diesem Grund, werden diese ressourcenintensiven Berechnungen großen Verbänden von dedizierter
 Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche sehr teuer sind,
-überlassen. Troz der Parallelen Verarbeitung kann das Training oft mehrere Wochen dauern.
-#footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S.2, Kapitel 1]
+überlassen. Trotz der parallelen Verarbeitung kann das Training oft mehrere Wochen dauern.
+#footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S. 2, Kapitel 1]
 
 Während die Anschaffung der Hardware meist Fixkosten sind, entstehen durch deren Betreibung und
-Energetische Versorgung zusätzliche variable Kosten. Werden die Modelle über längere Zeiträume
+energetische Versorgung zusätzliche variable Kosten. Werden die Modelle über längere Zeiträume
 trainiert, steigen dadurch auch die Kosten.
 
-Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage nach Energie. Wie
-bereits in @Ressourcen beschrieben wurde, kann langfristiger Einfluss auf Verfügbarkeit und den
-wirtschaftlichen Wert bestimmter Ressourcen durch durch eine steigende Nachfrage genommen werden.
+Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage nach Energie bei.
+Wie bereits in @Ressourcen beschrieben wurde, kann langfristiger Einfluss auf Verfügbarkeit und den
+wirtschaftlichen Wert bestimmter Ressourcen durch eine steigende Nachfrage genommen werden.
 
-In Bezug auf die Ausgangsfrage kann dadurch ableiten, das Ressourcenintensive #acr("KI")-Systeme
-indirekt zu steigenden Energiekosten beitragen können. Dadurch entstehen wirtschaftliche Belastungen
-welche nicht nur die entwickelnden Unternehmen selber betreffen, sonder sich auch für
+In Bezug auf die Ausgangsfrage kann man dadurch ableiten, das R ressourcenintensiven #acr(
+  "KI",
+)-Systeme indirekt zu steigenden Energiekosten beitragen können. Dadurch entstehen wirtschaftliche
+Belastungen, welche nicht nur die entwickelnden Unternehmen selber betreffen, sondern sich auch auf
 gesellschaftliche Bereiche und alltägliche Kosten auswirken.
 
 // Ein erheblicher Teil der im
