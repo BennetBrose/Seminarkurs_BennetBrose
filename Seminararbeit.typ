@@ -689,14 +689,29 @@ Ressource Systemleistung liegen mehrere Komponenten zu Grunde. Zum einen die öf
 #acrpl("GPU") welche Hauptsächlich für die Rechenleistung verantwortlich sind. Auf diesen #acrpl(
   "GPU",
 ) sind der #acr("GPU")-Chip welche die in @knn angeführten berechnungen durchführen so wie #acr(
-  "RAM",
+  "DRAM",
 ) der benötigt wird da alle Parameter während des Trainings und der Nutzung für schnellen Zugriff
 vorgehalten werden müssen.
 
-Bei steigender Parameteranzahl wächst auch der #acr("RAM") Bedarf. Technische Limitierungen sind oft
-der Grund weshalb sehr große Modelle auf Clustering von Hardware angewiesen ist. Eine einzelne #acr(
+Bei steigender Parameteranzahl wächst auch der #acr("DRAM") Bedarf. Technische Limitierungen sind
+oft der Grund weshalb sehr große Modelle auf Clustering von Hardware angewiesen ist. Eine einzelne
+#acr(
   "GPU",
-) hat schlicht nicht genügend #acr("RAM") um alle Parameter zu fassen.
+) hat schlicht nicht genügend #acr("DRAM") um alle Parameter zu fassen.
+
+
+Die Herstellung dieser Komponenten basiert auf technologisch vortgeschrittenen Prozessen welche
+teilweise der limitierende Faktor für Produktionskapazität sind. Der drasitischen anstieg an
+Nachfrage nach komponenten welche fürs training und den Betrieb großer #acr("KI")-Systeme relevant
+sind belastet diese Situation um so mehr.
+
+So entsteht ein begrenztes Angebot und somit ein Verkäufermarkt wie in @Ressourcen erläutert. Die daraus folgende
+Preissteigerung welche vorallem bei dem benannten #acr("DRAM") angesprochen wurde belastet aber
+nicht nur die #acr(
+  "KI",
+)-Industrie sondern weitet sich auch großräumig auf den Massenmarkt aus. So müssen Endnutzer oft mit
+Preissteigerung von Alltagselektronik wie Smartphones rechnen. #footnote[vgl.
+  @alexanderwulfersChipkriseIstZuruck2026 S. 5]
 
 == Kosten während der Nutzung
 

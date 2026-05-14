@@ -14,5 +14,5 @@
   EKD: ("Evangelische Kirche in Deutschland"),
   AGI: ("Artificial General Intelligence"),
   PV: ("Photovoltaik"),
-  RAM: ("Random-Access Memory"),
+  DRAM: ("Dynamic Random-Access Memory"),
 )
