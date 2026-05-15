@@ -705,13 +705,22 @@ teilweise der limitierende Faktor für Produktionskapazität sind. Der drasitisc
 Nachfrage nach komponenten welche fürs training und den Betrieb großer #acr("KI")-Systeme relevant
 sind belastet diese Situation um so mehr.
 
-So entsteht ein begrenztes Angebot und somit ein Verkäufermarkt wie in @Ressourcen erläutert. Die daraus folgende
-Preissteigerung welche vorallem bei dem benannten #acr("DRAM") angesprochen wurde belastet aber
-nicht nur die #acr(
+So entsteht ein begrenztes Angebot und somit ein Verkäufermarkt wie in @Ressourcen erläutert. Die
+daraus folgende Preissteigerung welche vorallem bei dem benannten #acr("DRAM") angesprochen wurde
+belastet aber nicht nur die #acr(
   "KI",
 )-Industrie sondern weitet sich auch großräumig auf den Massenmarkt aus. So müssen Endnutzer oft mit
 Preissteigerung von Alltagselektronik wie Smartphones rechnen. #footnote[vgl.
   @alexanderwulfersChipkriseIstZuruck2026 S. 5]
+
+
+Abgesehen von der Rechenleistung benötigen die Rechenzentren eine adequate kühllösung. Ein
+verbreiteter ansatz sind Kühltürme in denen mit Wasser ein Phasenübergagn von Flüssig zu Gaßförmig
+ermöglicht wird. So verdanpft das Wasser welchem zuvor die thermische Energie die durch das
+Rechenzentrum entsteht, zugeführt wurde. Bei diesem vorgang wir der Umgebung des Rechenzentrums oft
+das Trinkwasser entzoge. Da das verdunstete Wasser erst den regionalen Wasserkreislauf durchlaufen
+muss bevor es wieder zur Verfügung steht, kann dies zu einer temporären lokalen Wasserknappheit für
+die umliegende Bevölkerung führen. #footnote[vgl. @liMakingAILess2025 S. 4]
 
 == Kosten während der Nutzung
 
