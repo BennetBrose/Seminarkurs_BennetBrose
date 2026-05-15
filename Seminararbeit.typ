@@ -447,9 +447,8 @@ soll, oder nicht.
 
 Da ein substantieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
 Vielfalt an Programmiersprachen besteht, können #acrpl("LLM") auch die Strukturen dieser Sprachen
-erkennen und so immer komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Personen ohen
-Programmiererfahrung, von den Vorteilen, welche zum Beispiel durch flexible Automationen möglich
-sind, zu profitieren.
+erkennen und so immer komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Personen ohne
+Programmiererfahrung, von den Vorteilen, wie zum Beispiel durch flexible Automationen, zu profitieren.
 
 Diese Liste könnte um viele weitere Punkte ergänzt werden. #footnote[vgl.
   @seemannKuenstlicheIntelligenzLarge S. 26-28, "Unstrittige Fähigkeiten und Unzulänglichkeiten von
@@ -717,12 +716,18 @@ dies oft sichtbar wird sind Spam-Filter oder Empfehlungsalgorithmen.
 == Daten als wirtschaftliche Ressource
 
 Die Notwendigkeit der Daten für das Training wurde schon in mehreren Abschnitten wie @trainieren
-oder @grenzen weitläufig belegt. Dabei ist aber zu beachten wie diese zustande kommen. Bevor #acr(
+oder @grenzen belegt. Dabei ist aber zu beachten wie diese zustande kommen. Bevor #acr(
   "KI",
 )-Systeme in der Gesellschafft zur Debatte standen wurde die Wissensbasis also Texte, Bilder oder
 auch Programmcode von Menschen Erstellt. Dem entsprechend konnten erste Modelle nur auf
-Menschengemachte Inhalte Trainiert werden welche teilweise aus Nutzerinteraktionen stammen, öffentlich
-verfügbar waren oder über andere Wege beschafft wurden.
+Menschengemachte Inhalte Trainiert werden welche teilweise aus Nutzerinteraktionen stammen oder
+öffentlich verfügbar waren.
+
+Eine verbreitete Methode zur Gewinnung vieler Datenpunkte in kurzer Zeit ist das Web Scraping. Dabei
+wird durch ein Automatische Programm eingesetzt um öffentlich zugängliche Inhalte aus Webseiten zu
+erfassen und zu sammenl. #footnote[vgl. @brownWebScrapingResearch2024 S.3, Kapitel 2]
+
+Die Rechtliche Beurteilung solcher Methoden sind teilweise Umstritten
 
 
 
