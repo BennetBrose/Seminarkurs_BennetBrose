@@ -726,6 +726,14 @@ Trainings verbraucht wird, spielt dies e auch bwährend der Nurtzung eine Rolle.
 Training abgeschlossen wurde, können eingaben der Benutzer verarbeitet und daraus Antworten erzeugt
 werden. Dazu sind erneut Berechnungen innerhalb des #acr("KNN") durchzuiführen.
 
+Im gegensatz zum Training bei dem parameter wiederhgohlt angepasst werden mussten, wird das bereits
+trainierte Modell genutzt, um neue Eingaben zu verarbeiten. Dabei ist der Ressourcenbedarf
+#footnote[Damit sind die für den Betrieb der technischen Infrastruktur benötigten Ressourcen wie
+  Strom, Kühlung oder Rechenleistung gemeint.] von der komplexität und der Eingabegröße abhängig.
+Zusätzlich wächst der gesamtbedarf der Ressourcen bei steigender Nutzung. Auch wenn der Bedarf einer
+einzelnen Anfrage unbedenklich erscheint, summieren diese sich bei Intensiven Nutzung von mehereren
+Benutzer zu größeren Gesamtkosten.
+
 
 
 
