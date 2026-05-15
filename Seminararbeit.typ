@@ -328,7 +328,7 @@ All diese Beispiele zeigen auf, das durch viele #acr("KN") welche recht simpel a
 scheinbar sehr Intelligente Systeme konstruiert werden können. Diese scheinbare Intelligenz stößt
 aber bei bestimmten Aufgaben die über statistische Mustererkennun hinausgehen an ihre Grenzen.
 
-== Grenzen aktueller KI-Systeme
+== Grenzen aktueller KI-Systeme <grenzen>
 
 Aktuelle KI-Systeme werden in der Forschung als sogenannte (schwache) "weak" KI bezeichnet. Sie
 Grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum abdecken. So können sie zwar
@@ -478,6 +478,9 @@ beleuchtet.
 
 #pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
+
+//noch zu ergänzen
+
 == Arten von Ressourcen <ArtenRessourcen>
 // Ressourcen im klassischen Sinn
 
@@ -583,37 +586,7 @@ sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 #pagebreak()
 = Die Kosten der Künstlichen Intelligenz
 
-// Nur Gedanken
-// Großer Punkt: Unterscheidung der Leiustungsfähigkeit und Anwendungsfälle der Systeme. Die Kosten
-// variieren stark je nach Größe und Einsatzbereich
-
-
-
-// - Herstellung Hardware
-// - Unterhalt
-//   + Strom
-//   + Wasser
-// - Training
-//   + Daten
-// - Recall
-
-// Herstellung der Hardware, Darstellen das in bestimmten sektoren der Demand für bestimmte Ressourcen
-// (bezug zu @Ressourcen) höher wird.
-
-// Es muss einmal Trainiert werden, die Kosten sind also flexible. Kosten Sind Ressourcen wie beim
-// Recall aber auch Trainingsdaten
-
-// Bezug aus @Ressourcen
-
-// Beim Abrufen der Fähigkeiten, kommt es auf die Nutzung an, wie viel Ressourcen verbraucht werden
-
-// Potenziel Recyclen der Nutzerdaten
-
-
-
-
-// Grundlage fürs Beantworten der Frage beziehungsweise als Teilgrundlage des Aspekts teurer Auch
-// bezogen auf Eingrenzung der Antwort
+//noch zu ergänzen
 
 == Warum die Kosten von KI-Systemen schwer vergleichbar sind <vergleich>
 
@@ -742,6 +715,16 @@ ohne mehrkosten für den Endbenutzer in bestehende Produkte zu integrieren. Beis
 dies oft sichtbar wird sind Spam-Filter oder Empfehlungsalgorithmen.
 
 == Daten als wirtschaftliche Ressource
+
+Die Notwendigkeit der Daten für das Training wurde schon in mehreren Abschnitten wie @trainieren
+oder @grenzen weitläufig belegt. Dabei ist aber zu beachten wie diese zustande kommen. Bevor #acr(
+  "KI",
+)-Systeme in der Gesellschafft zur Debatte standen wurde die Wissensbasis also Texte, Bilder oder
+auch Programmcode von Menschen Erstellt. Dem entsprechend konnten erste Modelle nur auf
+Menschengemachte Inhalte Trainiert werden welche teilweise aus Nutzerinteraktionen stammen, öffentlich
+verfügbar waren oder über andere Wege beschafft wurden.
+
+
 
 == Wer trägt die Kosten?
 #pagebreak() // erstmal nur zur Übersicht
