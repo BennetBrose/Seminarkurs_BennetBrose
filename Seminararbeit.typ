@@ -677,9 +677,6 @@ In Bezug auf die Ausgangsfrage kann man dadurch ableiten, das ressourcenintensiv
 Belastungen, welche nicht nur die entwickelnden Unternehmen selber betreffen, sondern sich auch auf
 gesellschaftliche Bereiche und alltägliche Kosten auswirken.
 
-// Ein erheblicher Teil der im
-// Lebenszyklus eines Modells benötigten Energie wird daher bereits während des Trainings verbraucht.
-
 
 == Herstellung der technischen Infrastruktur
 
@@ -714,7 +711,7 @@ Preissteigerung von Alltagselektronik wie Smartphones rechnen. #footnote[vgl.
   @alexanderwulfersChipkriseIstZuruck2026 S. 5]
 
 
-Abgesehen von der Rechenleistung benötigen die Rechenzentren eine adequate kühllösung. Ein
+Abgesehen von der Rechenleistung benötigen die Rechenzentren eine adequate Kühllösung. Ein
 verbreiteter ansatz sind Kühltürme in denen mit Wasser ein Phasenübergagn von Flüssig zu Gaßförmig
 ermöglicht wird. So verdanpft das Wasser welchem zuvor die thermische Energie die durch das
 Rechenzentrum entsteht, zugeführt wurde. Bei diesem vorgang wir der Umgebung des Rechenzentrums oft
@@ -723,6 +720,14 @@ muss bevor es wieder zur Verfügung steht, kann dies zu einer temporären lokale
 die umliegende Bevölkerung führen. #footnote[vgl. @liMakingAILess2025 S. 4]
 
 == Kosten während der Nutzung
+
+Obwohl ein erheblicher Teil der im Lebenszyklus eines Modells benötigten Energie bereits während des
+Trainings verbraucht wird, spielt dies e auch bwährend der Nurtzung eine Rolle. Nach dem das
+Training abgeschlossen wurde, können eingaben der Benutzer verarbeitet und daraus Antworten erzeugt
+werden. Dazu sind erneut Berechnungen innerhalb des #acr("KNN") durchzuiführen.
+
+
+
 
 == Daten als wirtschaftliche Ressource
 
