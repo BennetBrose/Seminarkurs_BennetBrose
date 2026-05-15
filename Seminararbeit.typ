@@ -734,8 +734,12 @@ Zusätzlich wächst der gesamtbedarf der Ressourcen bei steigender Nutzung. Auch
 einzelnen Anfrage unbedenklich erscheint, summieren diese sich bei Intensiven Nutzung von mehereren
 Benutzer zu größeren Gesamtkosten.
 
-
-
+So entstehen für die betreibene Unterhehmen fortlaufende Betriebskosten welche bei vielen
+Anwendungen direkt oder inirekt von den Nutzern finanziert werden. Dies wird oft durch Abbomodelle
+oder werbefinanzierte Dienste realisiert. Bei manchen spezialisierten Modellen mit geringen
+Ressourcenbedärfen können betriebskosten dagegen deutlich niedriger ausfallen, was ermöglicht, diese
+ohne mehrkosten für den Endbenutzer in bestehende Produkte zu integrieren. Beispiele bei welchen
+dies oft sichtbar wird sind Spam-Filter oder Empfehlungsalgorithmen.
 
 == Daten als wirtschaftliche Ressource
 
