@@ -740,6 +740,14 @@ und den Interessen des Urhebers. Obwohl die inhalte von vielen einzelnen Persohn
 werden sie oft nicht dafür entlohnt, dass ihre Werke beim trainieren moderner #acr("KI")-Systeme
 benutzt werden.
 
+Spannungen gibt es aber nicht nur bei einzelnen Werken sondern auch bei Daten welche durch
+Unternehmen von Nutzern erfasst werden. Das Landesgericht Stuttgart Urteilte, dass Unternehmen
+welche Produkte anbieten welche sie möglicherweise durch Nutzerdaten finanzieren, ihr Produkt
+tzozdessen als Kostenlos bewerben dürfen. Dem liegt zugrunde, das Daten Rechtlich nicht mit einem
+Preis versehen werden. Dem steht der sichtbare Wirtschaftliche Wert entgegen welche die Unternehmen
+daraus ziehen können. #footnote[vgl. @OLGStuttgartUrteil]
+
+
 
 == Wer trägt die Kosten?
 #pagebreak() // erstmal nur zur Übersicht
