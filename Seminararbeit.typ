@@ -741,15 +741,18 @@ werden sie oft nicht dafür entlohnt, dass ihre Werke beim trainieren moderner #
 benutzt werden.
 
 Spannungen gibt es aber nicht nur bei einzelnen Werken sondern auch bei Daten welche durch
-Unternehmen von Nutzern erfasst werden. Das Landesgericht Stuttgart Urteilte, dass Unternehmen
+Unternehmen von Nutzern erfasst werden. Das Oberlandesgericht Stuttgart Urteilte, dass Unternehmen
 welche Produkte anbieten welche sie möglicherweise durch Nutzerdaten finanzieren, ihr Produkt
-tzozdessen als Kostenlos bewerben dürfen. Dem liegt zugrunde, das Daten Rechtlich nicht mit einem
-Preis versehen werden. Dem steht der sichtbare Wirtschaftliche Wert entgegen welche die Unternehmen
-daraus ziehen können. #footnote[vgl. @OLGStuttgartUrteil]
+tzozdessen rechtlich weiterhin als kostenlos eingeordnet werden kann. Dem liegt zugrunde, das Daten
+Rechtlich nicht mit einem Preis versehen werden. Dazu steht der sichtbare Wirtschaftliche Wert
+entgegen welche die Unternehmen daraus ziehen können. #footnote[vgl. @OLGStuttgartUrteil]
+
+Dass ein Wirtschaftlicher Wert vorhanden ist, kann mit der in @ArtenRessourcen gegebenen Definition
+gezeigt werden. Eine Ressource benötigt einen Kontext als Nachfrage um Wertfoll zu werden. Im Fall
+von Daten wird klar, das #acr("KI") sehr viele davon benötigt. Sie ermöglichen den Aufstieg der
+miliardenschweren Geschäftsmodellen.
 
 
-
-== Wer trägt die Kosten?
 #pagebreak() // erstmal nur zur Übersicht
 = Gerechtigkeit <Gerrechtigkeit>
 == Gerechtigkeitsbegriffe
