@@ -735,7 +735,10 @@ zugänglicher Inhalte unter bestimmten Vorraussetzungen Uhrheberrechtlich zuläs
 #footnote[vgl.
   @LGHamburg270920242024]
 
-
+Das Urteil Zeigt auch direkt die Spannugn zwischen den Technischen Möglichkeiten zur Datennutzung
+und den Interessen des Urhebers. Obwohl die inhalte von vielen einzelnen Persohnen erstellt wurden
+werden sie oft nicht dafür entlohnt, dass ihre Werke beim trainieren moderner #acr("KI")-Systeme
+benutzt werden.
 
 
 == Wer trägt die Kosten?
