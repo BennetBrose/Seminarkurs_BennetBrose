@@ -448,7 +448,8 @@ soll, oder nicht.
 Da ein substantieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
 Vielfalt an Programmiersprachen besteht, können #acrpl("LLM") auch die Strukturen dieser Sprachen
 erkennen und so immer komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Personen ohne
-Programmiererfahrung, von den Vorteilen, wie zum Beispiel durch flexible Automationen, zu profitieren.
+Programmiererfahrung, von den Vorteilen, wie zum Beispiel durch flexible Automationen, zu
+profitieren.
 
 Diese Liste könnte um viele weitere Punkte ergänzt werden. #footnote[vgl.
   @seemannKuenstlicheIntelligenzLarge S. 26-28, "Unstrittige Fähigkeiten und Unzulänglichkeiten von
@@ -727,7 +728,13 @@ Eine verbreitete Methode zur Gewinnung vieler Datenpunkte in kurzer Zeit ist das
 wird durch ein Automatische Programm eingesetzt um öffentlich zugängliche Inhalte aus Webseiten zu
 erfassen und zu sammenl. #footnote[vgl. @brownWebScrapingResearch2024 S.3, Kapitel 2]
 
-Die Rechtliche Beurteilung solcher Methoden sind teilweise Umstritten
+Die Rechtliche Beurteilung solcher Methoden sind teilweise Umstritten. So entschied das Landgericht
+Hamburg als erstes „erstes Gericht in der #acr("EU"), dass bestimmte Formen des Web Scrapings manche
+Schranken des Text und Data-Minings passieren können. Daraus folgt, dass die nutzung öffentlich
+zugänglicher Inhalte unter bestimmten Vorraussetzungen Uhrheberrechtlich zulässig seien.
+#footnote[vgl.
+  @LGHamburg270920242024]
+
 
 
 
