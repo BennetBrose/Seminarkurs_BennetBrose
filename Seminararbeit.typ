@@ -618,8 +618,8 @@ Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wu
 das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht praktikabel sei. Aus
 diesem Grund, werden diese ressourcenintensiven Berechnungen großen Verbänden von dedizierter
 Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche mit hohen
-Anschaffungskosten verbunden sind, überlassen. Trotz der parallelen Verarbeitung kann das
-Training oft mehrere Wochen dauern.
+Anschaffungskosten verbunden sind, überlassen. Trotz der parallelen Verarbeitung kann das Training
+oft mehrere Wochen dauern.
 #footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S. 2, Kapitel 1]
 
 Während die Anschaffung der Hardware meist Fixkosten sind, entstehen durch deren Betreibung und
@@ -628,8 +628,8 @@ steigen dadurch auch die Kosten. #footnote[vgl. @jorgbienertKIInfrastrukturFurTr
   Kapitel 1]
 
 Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage nach Energie bei.
-Wie bereits in @Ressourcen beschrieben wurde, kann durch eine steigende Nachfrage langfristiger Einfluss auf Verfügbarkeit und den
-wirtschaftlichen Wert bestimmter Ressourcen genommen werden.
+Wie bereits in @Ressourcen beschrieben wurde, kann durch eine steigende Nachfrage langfristiger
+Einfluss auf Verfügbarkeit und den wirtschaftlichen Wert bestimmter Ressourcen genommen werden.
 
 In Bezug auf die Ausgangsfrage kann man dadurch ableiten, dass ressourcenintensive #acr(
   "KI",
@@ -641,11 +641,11 @@ gesellschaftliche Bereiche und alltägliche Kosten auswirken.
 == Herstellung der technischen Infrastruktur
 
 Für das Training und die Nutzung der Modelle wird technische Infrastruktur benötigt. Ein wichtiger
-Gesichtspunkt ist auch hier die Preissteigerung durch Nachfrage bestimmter Ressourcen. Der
-Ressource Systemleistung liegen mehrere Komponenten zugrunde. Zum einen die öfters erwähnten
-#acrpl("GPU"), welche hauptsächlich für die Rechenleistung verantwortlich sind. Auf diesen #acrpl(
+Gesichtspunkt ist auch hier die Preissteigerung durch Nachfrage bestimmter Ressourcen. Der Ressource
+Systemleistung liegen mehrere Komponenten zugrunde. Zum einen die öfters erwähnten #acrpl("GPU"),
+welche hauptsächlich für die Rechenleistung verantwortlich sind. Auf diesen #acrpl(
   "GPU",
-) sind der #acr("GPU")-Chip welcher die in @knn angeführten  Berechnungen durchführt, sowie #acr(
+) sind der #acr("GPU")-Chip welcher die in @knn angeführten Berechnungen durchführt, sowie #acr(
   "DRAM",
 ) der benötigt wird, da alle Parameter während des Trainings und der Nutzung für schnellen Zugriff
 vorgehalten werden müssen.
@@ -663,11 +663,11 @@ Nachfrage nach Komponenten, welche fürs Training und den Betrieb großer #acr("
 sind, belastet diese Situation umso mehr.
 
 So entsteht ein begrenztes Angebot und somit ein Verkäufermarkt wie in @Ressourcen erläutert. Die
-daraus folgende  Preissteigerung, welche vor allem bei dem benannten #acr("DRAM") angesprochen wurde,
+daraus folgende Preissteigerung, welche vor allem bei dem benannten #acr("DRAM") angesprochen wurde,
 belastet aber nicht nur die #acr(
   "KI",
-)-Industrie, sondern weitet sich auch großräumig auf den Massenmarkt aus. So müssen Endnutzer oft mit
-Preissteigerungen von Alltags-Elektronik wie Smartphones rechnen. #footnote[vgl.
+)-Industrie, sondern weitet sich auch großräumig auf den Massenmarkt aus. So müssen Endnutzer oft
+mit Preissteigerungen von Alltags-Elektronik wie Smartphones rechnen. #footnote[vgl.
   @alexanderwulfersChipkriseIstZuruck2026 S. 5]
 
 
@@ -682,22 +682,24 @@ die umliegende Bevölkerung führen. #footnote[vgl. @liMakingAILess2025 S. 4]
 == Kosten während der Nutzung
 
 Obwohl ein erheblicher Teil der im Lebenszyklus eines Modells benötigten Energie bereits während des
-Trainings verbraucht wird, spielt diese auch während der Nutzung eine Rolle. Nachdem das
-Training abgeschlossen wurde, können Eingaben der Benutzer verarbeitet und daraus Antworten erzeugt
-werden. Dazu sind erneut Berechnungen innerhalb des #acr("KNN") durchzuführen..
+Trainings verbraucht wird, spielt diese auch während der Nutzung eine Rolle. Nachdem das Training
+abgeschlossen wurde, können Eingaben der Benutzer verarbeitet und daraus Antworten erzeugt werden.
+Dazu sind erneut Berechnungen innerhalb des #acr("KNN") durchzuführen..
 
 Im Gegensatz zum Training, bei dem Parameter wiederholt angepasst werden mussten, wird das bereits
 trainierte Modell genutzt, um neue Eingaben zu verarbeiten. Dabei ist der Ressourcenbedarf
-#footnote[Damit sind die für den Betrieb der technischen Infrastruktur benötigten Ressourcen wie Strom, Kühlung oder Rechenleistung gemeint.] von der Komplexität und der Eingabegröße abhängig.
+#footnote[Damit sind die für den Betrieb der technischen Infrastruktur benötigten Ressourcen wie
+  Strom, Kühlung oder Rechenleistung gemeint.] von der Komplexität und der Eingabegröße abhängig.
 Zusätzlich wächst der Gesamtbedarf der Ressourcen bei steigender Nutzung. Auch wenn der Bedarf einer
-einzelnen Anfrage unbedenklich erscheint, summieren diese sich bei intensiver Nutzung von mehreren Benutzern zu größeren Gesamtkosten.
+einzelnen Anfrage unbedenklich erscheint, summieren diese sich bei intensiver Nutzung von mehreren
+Benutzern zu größeren Gesamtkosten.
 
 So entstehen für die betreibenden Unternehmen fortlaufende Betriebskosten, welche bei vielen
 Anwendungen direkt oder indirekt von den Nutzern finanziert werden. Dies wird oft durch Abo-Modelle
 oder werbefinanzierte Dienste realisiert. Bei manchen spezialisierten Modellen mit geringen
-Ressourcenbedarfen können die Betriebskosten dagegen deutlich niedriger ausfallen, was es ermöglicht, diese
-ohne Mehrkosten für den Endbenutzer in bestehende Produkte zu integrieren. Beispiele, bei welchen
-dies oft sichtbar wird, sind Spam-Filter oder Empfehlungsalgorithmen.
+Ressourcenbedarfen können die Betriebskosten dagegen deutlich niedriger ausfallen, was es
+ermöglicht, diese ohne Mehrkosten für den Endbenutzer in bestehende Produkte zu integrieren.
+Beispiele, bei welchen dies oft sichtbar wird, sind Spam-Filter oder Empfehlungsalgorithmen.
 
 == Daten als wirtschaftliche Ressource
 
@@ -728,7 +730,7 @@ benutzt werden.
 Spannungen gibt es aber nicht nur bei einzelnen Werken, sondern auch bei Daten, welche durch
 Unternehmen von Nutzern erfasst werden. Das Oberlandesgericht Stuttgart urteilte, dass Unternehmen,
 welche Produkte anbieten, welche sie möglicherweise durch Nutzerdaten finanzieren, ihr Produkt
- trotzdem weiterhin rechtlich als kostenlos eingeordnet werden kann. Dem liegt zugrunde, dass Daten
+trotzdem weiterhin rechtlich als kostenlos eingeordnet werden kann. Dem liegt zugrunde, dass Daten
 rechtlich nicht mit einem Preis versehen werden. Dazu steht der sichtbare wirtschaftliche Wert
 entgegen, welchen die Unternehmen daraus ziehen können. #footnote[vgl. @OLGStuttgartUrteil]
 
@@ -736,6 +738,11 @@ Dass ein wirtschaftlicher Wert vorhanden ist, kann mit der in @ArtenRessourcen g
 gezeigt werden. Eine Ressource benötigt einen Kontext als Nachfrage, um wertvoll zu werden. Im Fall
 von Daten wird klar, dass #acr("KI") sehr viele davon benötigt. Sie ermöglichen den Aufstieg der
 milliardenschweren Geschäftsmodelle.
+
+Mit diesem Kapitel wurden die notwendigen Perspektiven dargestellt, um die wiertschaftlichen und
+gesellschaftlcihen Auswirkungen #acr("KI")-Systeme besser einordnen zu können. Damit sind die
+Grundlagen geschaffen, um im folgenden Kapitel die Frage nach der Gerechtigkeit näher zu betrachten
+und anschließend ein abschließendes Fazit zur Ausgangsfrage zu ermöglichen.
 
 
 #pagebreak() // erstmal nur zur Übersicht
