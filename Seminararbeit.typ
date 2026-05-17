@@ -275,6 +275,12 @@ somit Energie benötigt.
 #pagebreak() // erstmal nur zur Übersicht
 = Das "bessere“ Leben durch KI
 
+Auch wenn die technische Umsetzung reibungslos funktioniert, bedeutet dies nicht, dass daraus auch
+ein Mehrwert generiert werden kann. Deshalb sollen in diesem Kapitel die Vorteile der #acr(
+  "KI",
+)-Systeme dargelegt werden. Dafür werden übergeordnete Fähigkeiten, aber auch konkrete Anwendungen
+analysiert.
+
 == Fähigkeiten aktueller KI-Systeme <fähigkeiten>
 
 Anhand der technischen Umsetzung wie in @trainieren dargestellt, lassen sich durch unterschiedliche
