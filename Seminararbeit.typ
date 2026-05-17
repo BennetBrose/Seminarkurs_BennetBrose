@@ -479,7 +479,9 @@ beleuchtet.
 #pagebreak() // erstmal nur zur Übersicht
 = Ressourcen <Ressourcen>
 
-//noch zu ergänzen
+Die Definition, was Ressourcen sind, wie sie gewonnen werden und wie ihr Preis zustande kommt,
+sipelt für den nächsten Abschnitt eine bedeutende Rolle, weshalb hier einige Begriffsbestimmungen
+und Grundlagen dargelegt werden.
 
 == Arten von Ressourcen <ArtenRessourcen>
 // Ressourcen im klassischen Sinn
@@ -571,7 +573,7 @@ sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 
 
 #pagebreak()
-= Die Kosten der Künstlichen Intelligenz
+= Die Kosten der Künstlichen Intelligenz <kosten>
 
 //noch zu ergänzen
 
