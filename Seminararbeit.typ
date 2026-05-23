@@ -78,11 +78,11 @@
   target: figure.where(kind: image),
 )
 
-#outline(
-  title: [Tabellenverzeichnis],
-  target: figure.where(kind: table),
-)
-// #print-index()
+// #outline(
+//   title: [Tabellenverzeichnis],
+//   target: figure.where(kind: table),
+// )
+//#print-index()
 
 #pagebreak()
 
@@ -755,7 +755,7 @@ und anschließend ein abschließendes Fazit zur Ausgangsfrage zu ermöglichen.
 
 #pagebreak() // erstmal nur zur Übersicht
 = Gerechtigkeit <Gerrechtigkeit>
-== Gerechtigkeitsbegriffe
+
 "Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
 Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen Lebens."
 #footnote[@Gerechtigkeit Definition]
@@ -773,7 +773,7 @@ distributive Gerechtigkeit und die korrektive Gerechtigkeit.
     Darstellung der Prinzipien der Distributiven Gerechtigkeit
     Darstellung der Prinzipien der Korrektiven Gerechtigkeit
 */
-=== Distributive Gerechtigkeit <distributiveGerechtigkeit>
+== Distributive Gerechtigkeit <distributiveGerechtigkeit>
 Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
 Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
 Ansatz wie die übergeordnete soziale Gerechtigkeit, welche eine allgemein faire Gesellschaft
@@ -786,7 +786,7 @@ Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen un
 Benachteiligungen Systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
 verhindert werden können.
 
-=== Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
+== Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
 kurativ, nachdem sie entstanden sind, auszugleichen.
@@ -805,7 +805,7 @@ die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nich
 rein rationalen Grundlagen beruhen, stößt man unter anderem auf den biblischen
 Gerechtigkeitsbegriff.
 
-=== Der biblische Gerechtigkeitsbegriff <biblischeGerechtigkeit>
+== Der biblische Gerechtigkeitsbegriff <biblischeGerechtigkeit>
 "Gerechtigkeit ist bei Gott mehr als eine ausgewogene Rechtsprechung."
 #footnote[@GerechtigkeitBasiswissenGlauben]
 
@@ -817,7 +817,7 @@ einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigke
 @korrektiveGerechtigkeit angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so
 viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
 
-Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
+Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale 
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
 Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
 wohlhabende Schichten erkannt werden. Der genutzte Wortlaut "ihr fetten Kühe auf dem Berge Samarias"
@@ -826,10 +826,7 @@ ausbeutenden Schicht. In drastischen Bildern wird die kommende Strafe für diese
 geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches vor allem den
 Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kritisch hinterfragt.
 #footnote[vgl. @BibelNachMartin2016 Amos 4, 1–4]
-== Anwendung der Gerechtigkeitsbegriffe
 
-== Veränderungen durch KI
-=== Veränderung in der Arbeitswelt
 
 = Mediale Umsetzung der Arbeit
 == Welches Ziel soll die mediale Umsetzung anstreben?
@@ -841,7 +838,6 @@ Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kri
 == Beantwortung der Leitfrage
 === Kann mithilfe von neuen Erkenntnissen die Ausgangsfrage beantwortet werden? Ja/ Nein/ Vielleicht bzw. unter welchen Bedingungen
 == Unter welchen Umständen macht KI das Leben besser?
-
 
 
 
