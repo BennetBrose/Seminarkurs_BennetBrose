@@ -775,9 +775,9 @@ distributive Gerechtigkeit und die korrektive Gerechtigkeit.
 */
 == Distributive Gerechtigkeit <distributiveGerechtigkeit>
 Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
-Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Somit ist es ein konkreter
-Ansatz wie die übergeordnete soziale Gerechtigkeit, welche eine allgemein faire Gesellschaft
-anstrebt, erreicht werden will, indem sie sowohl Verteilungsfragen als auch weitere soziale
+Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Damit beschreibt sie einen
+konkreten Ansatz, wie die übergeordnete soziale Gerechtigkeit erreicht werden will. Diese strebt
+eine allgemein faire Gesellschaft an, indem sie sowohl Verteilungsfragen als auch weitere soziale
 Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
 
 // Potenziell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
@@ -817,7 +817,7 @@ einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigke
 @korrektiveGerechtigkeit angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so
 viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
 
-Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale 
+Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
 Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
 wohlhabende Schichten erkannt werden. Der genutzte Wortlaut "ihr fetten Kühe auf dem Berge Samarias"
