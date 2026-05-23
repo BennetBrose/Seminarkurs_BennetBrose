@@ -736,9 +736,9 @@ werden sie oft nicht dafür entlohnt, dass ihre Werke beim Trainieren moderner #
 benutzt werden.
 
 Spannungen gibt es aber nicht nur bei einzelnen Werken, sondern auch bei Daten, welche durch
-Unternehmen von Nutzern erfasst werden. Das Oberlandesgericht Stuttgart urteilte, dass Unternehmen,
-welche Produkte anbieten, welche sie möglicherweise durch Nutzerdaten finanzieren, ihr Produkt
-trotzdem weiterhin rechtlich als kostenlos eingeordnet werden kann. Dem liegt zugrunde, dass Daten
+Unternehmen von Nutzern erfasst werden. Das Oberlandesgericht Stuttgart urteilte über Unternehmen,
+welche Produkte anbieten die sie möglicherweise durch Nutzerdaten finanzieren. Diese dürfen ihr
+Produkt trotzdem weiterhin rechtlich als kostenlos einordnen. Dem liegt zugrunde, dass Daten
 rechtlich nicht mit einem Preis versehen werden. Dazu steht der sichtbare wirtschaftliche Wert
 entgegen, welchen die Unternehmen daraus ziehen können. #footnote[vgl. @OLGStuttgartUrteil]
 
@@ -768,6 +768,9 @@ Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk
 #footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt. #footnote[vgl. @Gerechtigkeit
   Arten der Gerechtigkeit] Für diese Arbeit sind mehrere Dimensionen besonders wichtig: Die
 distributive Gerechtigkeit und die korrektive Gerechtigkeit.
+
+Zur Beantwortung der Leitfrage soll die jeweilige Definition auf #acr("KI")-Systeme angewendet
+werden.
 /*
   Idee Für die Mediale Umsetzung zu folgenden Unterpunkten:
     Darstellung der Prinzipien der Distributiven Gerechtigkeit
@@ -785,6 +788,14 @@ Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
 Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen und Lasten sollen
 Benachteiligungen Systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
 verhindert werden können.
+
+Dieser Gerechtigkeitsansatz eignet sich gut für die Beantwortung der Leitfrage, da gleich mehrere
+Aspekte berücksichtigt werden. Wird die distributive Gerechtigkeit auf #acr("KI") angewendet, geht
+es um das Nutzen welches die Gesellschaft gewinnt aber auch die Kosten welche dadurch entstehen.
+
+Anhand von Beispielen wurde in @vorteile verschiede Nutzten verdeutlicht. Ein anderer wichtiger
+Punkt wurde dadurch aber auch aufgezeigt nämlich beruht die Qualität der Modelle auf guten
+Trainingsdaten.
 
 == Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
@@ -814,8 +825,8 @@ durch mehrere der Bibel zu entnehmende Beispiele Perspektiven eröffnet werden. 
 das Gleichnis von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 Matthäus 20,1–16]
 dar, dass Gerechtigkeit vor Gott nicht von der Leistung des Einzelnen abhängig ist. Dies bietet
 einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigkeit und
-@korrektiveGerechtigkeit angesprochen wurden. Im Zustand der absoluten Gerechtigkeit erhält jeder so
-viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
+@korrektiveGerechtigkeit angesprochen wurden. Im Zustand der vollkommen gerechten Ordnung erhält
+jeder so viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
 
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
