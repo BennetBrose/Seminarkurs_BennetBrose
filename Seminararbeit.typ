@@ -806,6 +806,21 @@ beigetragen aber profitieren oft nicht unmittelbar von dem Wirtschaftlichen Erfo
 große Konzerne die Möglickeit haben ihr Produkt zu monetarisieren, fällt dies besonderst ins
 Gewicht.
 
+An dem Prominenten Beispiel des US-amerikanischen #acr("KI")-Forschungs und Entwicklungsunternehmen
+OpenAI können die Ansätze des Kritikpunkts weiter verfolgt werden. Gegründet wurdei dieses im Jahr
+2015 mit der mission sicherzustellen, "dass künstliche allgemeine Intelligenz der gesamten
+Menschheit zugute kommt". #footnote[@UnsereStruktur] Auch zu beachten ist, dass sich die
+Unternehmensstruktur von anfangs einer #acr("NPO") zu aktuell einem komplexen Verband aus
+unteranderm einer #acr("PBC") gewandelt hat. Diese US-Amerikanische Rechtsform fordert unteranderem
+einen positiven Einfluss auf die Gesellschaft und die Umwelt-
+#footnote[@woelkeProfitPurposeGesellschaften2023]
+
+
+
+
+// manche menschen haben werke kreirt für welche sie viel zeit ins lernen investiert habe, wodurch
+// schlussendlich andere ohne viel leistung durch KI gewinne machen
+
 == Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
