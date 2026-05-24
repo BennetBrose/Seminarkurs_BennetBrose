@@ -709,7 +709,7 @@ Ressourcenbedarfen können die Betriebskosten dagegen deutlich niedriger ausfall
 ermöglicht, diese ohne Mehrkosten für den Endbenutzer in bestehende Produkte zu integrieren.
 Beispiele, bei welchen dies oft sichtbar wird, sind Spam-Filter oder Empfehlungsalgorithmen.
 
-== Daten als wirtschaftliche Ressource
+== Daten als wirtschaftliche Ressource <Daten>
 
 Die Notwendigkeit der Daten für das Training wurde schon in mehreren Abschnitten wie @trainieren
 oder @grenzen belegt. Dabei ist aber zu beachten, wie diese zustande kommen. Bevor #acr(
@@ -793,9 +793,18 @@ Dieser Gerechtigkeitsansatz eignet sich gut für die Beantwortung der Leitfrage,
 Aspekte berücksichtigt werden. Wird die distributive Gerechtigkeit auf #acr("KI") angewendet, geht
 es um das Nutzen welches die Gesellschaft gewinnt aber auch die Kosten welche dadurch entstehen.
 
-Anhand von Beispielen wurde in @vorteile verschiede Nutzten verdeutlicht. Ein anderer wichtiger
-Punkt wurde dadurch aber auch aufgezeigt nämlich beruht die Qualität der Modelle auf guten
-Trainingsdaten.
+Anhand von Beispielen wurde in @vorteile verschiede Nutzten verdeutlicht. Dadurch wurde aber auch
+aufgezeigt, dass die Qualität der Modelle auf guten Trainingsdaten beruht. Wie schon in @Daten
+angschnitten, wurden die meisten Daten vor der zuname des #acr(
+  "LLM",
+) aufkommens auf menschengemachten Werken trainiert.
+
+Daten sind dementsprechen oft eine unvergütete Ressource, vorallem den Urhebern gegenüber. Es
+entsteht also ein ungleichgewicht in der direkten kompensation für Arbeit, und somit ein
+ungleichgewicht nach der distributiven Gerrechtigketi. Der Urheber hat aktiv zur Wertschöpfung
+beigetragen aber profitieren oft nicht unmittelbar von dem Wirtschaftlichen Erfolg. Da vorallem
+große Konzerne die Möglickeit haben ihr Produkt zu monetarisieren, fällt dies besonderst ins
+Gewicht.
 
 == Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
