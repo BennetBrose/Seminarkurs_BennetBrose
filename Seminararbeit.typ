@@ -821,7 +821,15 @@ betrachten, da die Grundlagen vieler Modelle auf Inhalten und Daten beruhen, die
 von der Gesellschaft bereitgestellt wurden. Troz dieses Beitrags fallen die direkten Gewinne für
 einzelne Personen der Gesellschaft nicht ihn vergleichbarem Maßstab an.
 
+Eine endgültige Bewertung dieses Aspekts ist jedoch schwer möglich da OpenAI mit ihrem Produkt
+ChatGPT zurzeit noch nicht profitabel ist. Investoren setzen dementsprechend eine "Wette auf die
+Zukunft".#footnote[@pascallagoOpenAIIst5002025]
 
+Dass #acr("KI")-Unternemen vorallem im Bereich generative KI oft unrentabel sind, ist oft auf die
+_Penetration-Pricing_ Strategie, #footnote[vgl. @BrockhausPenetrationMarketing] bei der das Produkt
+oder die Dinstleistung zu beginn des Produktlebenszyklus zu einem Preis angeboten wird der oft die
+Kosten nicht deckt. So soll eine Nutzergruppe aufgebaut werden, die auch bereit sind später
+steigende Preise zu zahlen.
 // manche menschen haben werke kreirt für welche sie viel zeit ins lernen investiert habe, wodurch
 // schlussendlich andere ohne viel leistung durch KI gewinne machen
 
@@ -854,7 +862,7 @@ das Gleichnis von den Arbeitern im Weinberg #footnote[vgl. @Luther1912Bibel1999 
 dar, dass Gerechtigkeit vor Gott nicht von der Leistung des Einzelnen abhängig ist. Dies bietet
 einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigkeit und
 @korrektiveGerechtigkeit angesprochen wurden. Im Zustand der vollkommen gerechten Ordnung erhält
-jeder so viel, wie viel er benötigt, unabhängig von erbrachten Leistungen.
+jeder so viel, wie er benötigt, unabhängig von erbrachten Leistungen.
 
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
 Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
