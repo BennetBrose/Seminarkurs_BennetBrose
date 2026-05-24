@@ -747,8 +747,8 @@ gezeigt werden. Eine Ressource benötigt einen Kontext als Nachfrage, um wertvol
 von Daten wird klar, dass #acr("KI") sehr viele davon benötigt. Sie ermöglichen den Aufstieg der
 milliardenschweren Geschäftsmodelle.
 
-Mit diesem Kapitel wurden die notwendigen Perspektiven dargestellt, um die wiertschaftlichen und
-gesellschaftlcihen Auswirkungen #acr("KI")-Systeme besser einordnen zu können. Damit sind die
+Mit diesem Kapitel wurden die notwendigen Perspektiven dargestellt, um die wirtschaftlichen und
+gesellschaftlichen Auswirkungen der #acr("KI")-Systeme besser einordnen zu können. Damit sind die
 Grundlagen geschaffen, um im folgenden Kapitel die Frage nach der Gerechtigkeit näher zu betrachten
 und anschließend ein abschließendes Fazit zur Ausgangsfrage zu ermöglichen.
 
@@ -812,10 +812,14 @@ OpenAI können die Ansätze des Kritikpunkts weiter verfolgt werden. Gegründet 
 Menschheit zugute kommt". #footnote[@UnsereStruktur] Auch zu beachten ist, dass sich die
 Unternehmensstruktur von anfangs einer #acr("NPO") zu aktuell einem komplexen Verband aus
 unteranderm einer #acr("PBC") gewandelt hat. Diese US-Amerikanische Rechtsform fordert unteranderem
-einen positiven Einfluss auf die Gesellschaft und die Umwelt-
+einen positiven Einfluss auf die Gesellschaft und die Umwelt
 #footnote[@woelkeProfitPurposeGesellschaften2023]
 
-
+Durch diesen Wandel konnte sich ein erheblicher Teil der direkten Gewinne auf vergleichsweise wenige
+Anteilseigner konzentrieren. Aus sicht der distributiven Gerrechtigkeit ist dies kritisch zu
+betrachten, da die Grundlagen vieler Modelle auf Inhalten und Daten beruhen, die in großem Umfang
+von der Gesellschaft bereitgestellt wurden. Troz dieses Beitrags fallen die direkten Gewinne für
+einzelne Personen der Gesellschaft nicht ihn vergleichbarem Maßstab an.
 
 
 // manche menschen haben werke kreirt für welche sie viel zeit ins lernen investiert habe, wodurch
