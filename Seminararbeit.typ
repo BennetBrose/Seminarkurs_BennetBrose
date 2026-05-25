@@ -94,13 +94,13 @@
 erscheint vielen immer mehr wie eine „Black Mirror #footnote[@brookerBlackMirror2016]"-Episode. Dies
 ist eine Serie, die bei Betrachtung des technologischen Fortschritts genauso auch heute spielen
 könnte. Sie beleuchtet in fiktiven Szenarien eine Dystopie, in welcher der Mensch die Kontrolle über
-sein eigenes Werk verliert und es sich gegen ihn wendet #footnote[vgl. @BlackMirror, Abschnitt
-  „Handlung"].
+sein eigenes Werk verliert und es sich gegen ihn wendet. #footnote[vgl. @BlackMirror, Abschnitt
+  „Handlung"]
 
 Aufgrund meines technologischen Interesses verfolge ich schon über einen längeren Zeitraum den
 Fortschritt in der Tech-Branche. Eine Quelle, die ich in den letzten zwei Jahren vermehrt
-angesteuert habe, ist der YouTube Kanal #footnote[@LouisRossmann] des US-Amerikaners Louis Rossmann.
-Hauptsächlich beschäftigt er sich mit dem "Right to Repair" aber angesichts der aktuellen
+angesteuert habe, ist der YouTube-Kanal #footnote[@LouisRossmann] des US-Amerikaners Louis Rossmann.
+Hauptsächlich beschäftigt er sich mit dem "Right to Repair", aber angesichts der aktuellen
 Entwicklungen in der KI-Branche zeigt dieses Thema auch vermehrt Präsenz. Seine Inhalte haben meine
 Einstellung zu aktuellem Fortschreiten in eine Welt, in welcher viele Produkte hinter Abomodellen
 versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI hat sich somit im
@@ -115,17 +115,17 @@ Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung 
 Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel
 verdeutlichen. Hier habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige
 Organisation mit der Gründungsmission gegründet wurde: „Wir wollen sicherstellen, dass künstliche
-allgemeine Intelligenz der gesamten Menschheit zugute kommt. Diese Mission steht hinter allem, was
+allgemeine Intelligenz der gesamten Menschheit zugutekommt. Diese Mission steht hinter allem, was
 wir tun." #footnote[@UnsereStruktur] Im weiteren Verlauf wurde das Unternehmen jedoch schrittweise
 immer weiter kommerzialisiert. Daraus ergibt sich die Frage, ob es gerecht ist, dass ein solches
 Unternehmen, dessen Gewinne maßgeblich von bereitgestellten oder ungeklärt verwendeten Daten
 abhängen, Profit erwirtschaftet, während der normale Bürger davon nicht gleichwertig profitiert.
 
 Auch in der Bibel finden wir eine Stelle, an der man Parallelen zu den gigantischen Tech-Konzernen
-schlagen kann. Amos spricht über die fetten Kühe. Damit meint er die wohlhabende Schicht welche, auf
+schlagen kann. Amos spricht über die fetten Kühe. Damit meint er die wohlhabende Schicht, welche auf
 Kosten der Armen lebt. Dieses Verhalten wird durch Amos scharf kritisiert.
 #footnote[vgl.@Luther1912Bibel1999, Amos 4, Verse 1–4] Auch aus diesem Aspekt heraus lässt sich die
-Frage aus biblischer Sicht beleuchten
+Frage aus biblischer Sicht beleuchten.
 
 == Methodisches Vorgehen
 In der Seminararbeit soll es nicht um die konkrete Beantwortung der Frage gehen, da diese aufgrund
@@ -158,21 +158,22 @@ kann.
 Beispiele für solche Systeme finden sich in unterschiedlichen Bereichen des Alltags. Weit verbreitet
 sind textbasierte Systeme wie ChatGPT oder Claude, welche zur Informationssuche oder Texterstellung
 genutzt werden. Auch Bildgeneratoren wie Midjourney erfüllen die geforderten Rahmenbedingungen.
-Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify sowie Sprachassistenten
+Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify sowie Sprachassistenten wie
 beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 
 Systeme, deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise autonome
-Waffensysteme oder medizinische Diagnosesoftware werden daher ausgeschlossen. Diese und weitere
-weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen operieren und
-keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme hingegen zeichnen
-sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
+Waffensysteme oder medizinische Diagnosesoftware sind, werden daher ausgeschlossen. Diese und
+weitere weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen
+operieren und keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme
+hingegen zeichnen sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse
+zugänglich ist.
 
 #pagebreak() // erstmal nur zur Übersicht
 
 == Weshalb technische Grundlagen
 
 "Jeder beurteilt nur dasjenige richtig, was er kennt, und ist darin ein guter Richter"
-#footnote[@NikomachischeEthikUbersetzt S. 3, Z.13f]
+#footnote[@NikomachischeEthikUbersetzt S. 3, Z. 13f]
 
 Dieses Zitat von Aristoteles verdeutlicht, dass ein fundiertes Urteil nur auf Grundlage
 ausreichenden Wissens möglich ist. Da im weiteren Verlauf dieser Arbeit eine Bewertung von #acr(
@@ -200,7 +201,7 @@ besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien,
 *#acr("ML")*. Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
 effektiv Vorhersagen oder Entscheidungen treffen zu können #footnote[vgl. @DeepLearningVs].
 
-Diesem Zweig der Forschung entspringt auch das *#acr("DL")*. Verwendet werden hier wie man am Namen
+Diesem Zweig der Forschung entspringt auch das *#acr("DL")*. Verwendet werden hier, wie man am Namen
 ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert werden, in sehr
 großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
   Absatz "Deep Learning"].
@@ -463,8 +464,8 @@ Diese Liste könnte um viele weitere Punkte ergänzt werden. #footnote[vgl.
   "KI",
 )-Systeme ist und das große Potenzial, das durch sie entsteht. Da dieses Kapitel nur die Vorteile
 beleuchtet und eine vollständige Bewertung die Betrachtung aus mehreren Perspektiven vordert, werden
-diese anhand der geforderten Ressourcen und der Gerechtigkeit in @Ressourcen bis @Gerrechtigkeit
-beleuchtet.
+diese anhand der geforderten Ressourcen und der Gerechtigkeit in @Ressourcen bis
+@kapitelGerechtigkeit beleuchtet.
 
 
 
@@ -754,7 +755,7 @@ und anschließend ein abschließendes Fazit zur Ausgangsfrage zu ermöglichen.
 
 
 #pagebreak() // erstmal nur zur Übersicht
-= Gerechtigkeit <Gerrechtigkeit>
+= Gerechtigkeit <kapitelGerechtigkeit>
 
 "Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
 Rechts- und Sozialphilosophie sowie des politischen, sozialen, religiösen und juristischen Lebens."
@@ -764,10 +765,10 @@ Aufgrund dieser offenen Definition existieren verschiedene Auffassungen davon, w
 Gerechtigkeit zu verstehen ist. Je nach Kontext können unterschiedliche Maßstäbe angelegt werden,
 nach denen beurteilt wird, ob eine Situation als gerecht oder ungerecht gilt.
 
-Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk Nikomachische Ethik
-#footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt. #footnote[vgl. @Gerechtigkeit
-  Arten der Gerechtigkeit] Für diese Arbeit sind mehrere Dimensionen besonders wichtig: Die
-distributive Gerechtigkeit und die korrektive Gerechtigkeit.
+Unterschiedliche Gerechtigkeitsvorstellungen wurden beispielsweise schon im Werk "Nikomachische
+Ethik" #footnote[@NikomachischeEthikAristoteles] von Aristoteles aufgeführt. #footnote[vgl.
+  @Gerechtigkeit Arten der Gerechtigkeit] Für diese Arbeit sind mehrere Dimensionen besonders
+wichtig: die distributive Gerechtigkeit und die korrektive Gerechtigkeit.
 
 Zur Beantwortung der Leitfrage soll die jeweilige Definition auf #acr("KI")-Systeme angewendet
 werden.
@@ -786,73 +787,74 @@ Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
 // Potenziell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
 
 Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen und Lasten sollen
-Benachteiligungen Systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
+Benachteiligungen systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
 verhindert werden können.
 
 Dieser Gerechtigkeitsansatz eignet sich gut für die Beantwortung der Leitfrage, da gleich mehrere
 Aspekte berücksichtigt werden. Wird die distributive Gerechtigkeit auf #acr("KI") angewendet, geht
-es um das Nutzen welches die Gesellschaft gewinnt aber auch die Kosten welche dadurch entstehen.
+es um den Nutzen, welchen die Gesellschaft gewinnt, aber auch um die Kosten, welche dadurch
+entstehen.
 
-Anhand von Beispielen wurde in @vorteile verschiede Nutzten verdeutlicht. Dadurch wurde aber auch
+Anhand von Beispielen wurde in @vorteile verschiedene Nutzten verdeutlicht. Dadurch wurde aber auch
 aufgezeigt, dass die Qualität der Modelle auf guten Trainingsdaten beruht. Wie schon in @Daten
-angschnitten, wurden die meisten Daten vor der zuname des #acr(
+angeschnitten, wurden die meisten Daten vor der Zunahme des #acr(
   "LLM",
 ) aufkommens auf menschengemachten Werken trainiert.
 
-Daten sind dementsprechen oft eine unvergütete Ressource, vorallem den Urhebern gegenüber. Es
-entsteht also ein ungleichgewicht in der direkten kompensation für Arbeit, und somit ein
-ungleichgewicht nach der distributiven Gerrechtigketi. Der Urheber hat aktiv zur Wertschöpfung
-beigetragen aber profitieren oft nicht unmittelbar von dem Wirtschaftlichen Erfolg. Da vorallem
-große Konzerne die Möglickeit haben ihr Produkt zu monetarisieren, fällt dies besonderst ins
+Daten sind dementsprechend oft eine unvergütete Ressource, vor allem den Urhebern gegenüber. Es
+entsteht also ein Ungleichgewicht in der direkten Kompensation für Arbeit und somit eine
+Ungerechtigkeit nach der distributiven Gerechtigkeit. Der Urheber hat aktiv zur Wertschöpfung
+beigetragen, aber profitiert oft nicht unmittelbar von dem wirtschaftlichen Erfolg. Da vor allem
+große Konzerne die Möglicheit haben, ihr Produkt zu monetarisieren, fällt dies besonders ins
 Gewicht.
 
-An dem Prominenten Beispiel des US-amerikanischen #acr("KI")-Forschungs und Entwicklungsunternehmen
-OpenAI können die Ansätze des Kritikpunkts weiter verfolgt werden. Gegründet wurdei dieses im Jahr
-2015 mit der mission sicherzustellen, "dass künstliche allgemeine Intelligenz der gesamten
-Menschheit zugute kommt". #footnote[@UnsereStruktur] Auch zu beachten ist, dass sich die
-Unternehmensstruktur von anfangs einer #acr("NPO") zu aktuell einem komplexen Verband aus
-unteranderm einer #acr("PBC") gewandelt hat. Diese US-Amerikanische Rechtsform fordert unteranderem
-einen positiven Einfluss auf die Gesellschaft und die Umwelt
+An dem prominenten Beispiel des US-amerikanischen #acr("KI")-Forschungs- und
+Entwicklungsunternehmens OpenAI können die Ansätze des Kritikpunkts weiterverfolgt werden. Gegründet
+wurde dieses im Jahr 2015 mit der Mission, sicherzustellen, "dass künstliche allgemeine Intelligenz
+der gesamten Menschheit zugutekommt". #footnote[@UnsereStruktur] Auch zu beachten ist, dass sich die
+Unternehmensstruktur von anfangs einer #acr("NPO") zu aktuell einem komplexen Verband aus unter
+anderm einer #acr("PBC") gewandelt hat. Diese US-amerikanische Rechtsform fordert unteranderem einen
+positiven Einfluss auf die Gesellschaft und die Umwelt.
 #footnote[@woelkeProfitPurposeGesellschaften2023]
 
 Durch diesen Wandel konnte sich ein erheblicher Teil der direkten Gewinne auf vergleichsweise wenige
-Anteilseigner konzentrieren. Aus sicht der distributiven Gerrechtigkeit ist dies kritisch zu
+Anteilseigner konzentrieren. Aus Sicht der distributiven Gerechtigkeit ist dies kritisch zu
 betrachten, da die Grundlagen vieler Modelle auf Inhalten und Daten beruhen, die in großem Umfang
-von der Gesellschaft bereitgestellt wurden. Troz dieses Beitrags fallen die direkten Gewinne für
-einzelne Personen der Gesellschaft nicht ihn vergleichbarem Maßstab an.
+von der Gesellschaft bereitgestellt wurden. Trotz dieses Beitrags fallen die direkten Gewinne für
+einzelne Personen der Gesellschaft nicht in vergleichbarem Maßstab an.
 
-Eine endgültige Bewertung dieses Aspekts ist jedoch schwer möglich da OpenAI mit ihrem Produkt
-ChatGPT zurzeit noch nicht profitabel ist. Investoren setzen dementsprechend eine "Wette auf die
-Zukunft".#footnote[@pascallagoOpenAIIst5002025]
+Eine endgültige Bewertung dieses Aspekts ist jedoch schwer möglich, da OpenAI mit ihrem Produkt
+ChatGPT zurzeit noch nicht profitabel ist. Investoren gehen dementsprechend eine "Wette auf die
+Zukunft" ein. #footnote[@pascallagoOpenAIIst5002025]
 
-Dass #acr("KI")-Unternemen vorallem im Bereich generative KI oft unrentabel sind, ist oft auf die
-Penetration-Pricing Strategie zurückzuführen, #footnote[vgl. @BrockhausPenetrationMarketing] bei der
-das Produkt oder die Dinstleistung zu beginn des Produktlebenszyklus zu einem Preis angeboten wird
-der oft die Kosten nicht deckt. So soll anfangs eine Nutzergruppe aufgebaut werden. Im späteren
-Verlauf müssen die Preise aber angehoben werden um das Produkt rentabel zu machen. Die Kunden sollen
-angelockt und an das Produkt gebunden werden wodurch sie mit einer höheren Warscheinlichkeit auch
-diese Preise zahlen werden.
+Dass #acr("KI")-Unternemen vor allem im Bereich generative KI oft unrentabel sind, ist oft auf die
+Penetration-Pricing-Strategie zurückzuführen, bei der das Produkt oder die Dienstleistung zu Beginn
+des Produktlebenszyklus zu einem Preis angeboten wird, der oft die Kosten nicht deckt. So soll
+anfangs eine Nutzergruppe aufgebaut werden. Im späteren Verlauf müssen die Preise aber angehoben
+werden, um das Produkt rentabel zu machen. Die Kunden sollen angelockt und an das Produkt gebunden
+werden, wodurch sie mit einer höheren Wahrscheinlichkeit auch diese Preise zahlen werden.
+#footnote[vgl. @BrockhausPenetrationMarketing]
 
 In @kostenTraining wurden die hohen Kosten für das Training moderner #acr("KI")-Modelle betrachtet.
 Diese finanziellen und technischen Anforderungen können häufig nur von großen Unternehmen getragen
 werden. Dadurch entsteht eine Konzentration technologischer Entwicklung und wirtschaftlicher
-Kontrolle auf wenige Akteure. Da moderne #acr("KI")-Systeme zunehmend zur Informationsbeschaffung
-und Verarbeitung genutzt werden, kann dies zugleich Einfluss auf digitale Informationsstrukturen und
-den Zugang zu Wissen nehmen.
+Kontrolle auf wenige Akteure. Da #acr("KI")-Systeme zunehmend zur Informationsbeschaffung und
+Verarbeitung genutzt werden, kann dies zugleich Einfluss auf digitale Informationsstrukturen und den
+Zugang zu Wissen nehmen.
 
-Viele der beschrieben Eintwicklungen beziehen sich auf große #acr("KI")-Modelle wie #acrpl("LLM").
+Viele der beschriebenen Entwicklungen beziehen sich auf große #acr("KI")-Modelle wie #acrpl("LLM").
 In @vorteile wurden aber viele Systeme beschrieben, welche ebenfalls unter den Begriff #acr("KI")
-fallen, aber oft deutlich Spezialisierter, kleiner und somit weniger Ressourcenintensiv sind.
-Dadurch sinken können die Kosten und somit auch die Eintrittsbarriere sinken.
+fallen, aber oft deutlich Spezialisierter, kleiner und somit weniger ressourcenintensiv sind.
+Dadurch können die Kosten und somit auch die Eintrittsbarriere sinken.
 
 In bestimmten Anwendungsbereichen ermöglicht dies einen Betrieb durch kleinere Unternehmen,
-Forschungseinrichtungen oder auch Private Nutzer. Einfache Gesichts- bzw. Objekterkennung kann
-beispielsweise in Überwachungssystemen oder bei der Kategorisierung von Bildern genutz und dabei oft
-lokal gehostet werden. Die genannten Entwicklungen wie Konzentration von Einfluss fallen in diesen
-Bereichen dadurch oft geringer aus.
+Forschungseinrichtungen oder auch private Nutzer. Einfache Gesichts- bzw. Objekterkennung kann
+beispielsweise in Überwachungssystemen oder bei der Kategorisierung von Bildern genutzt und dabei
+oft lokal gehostet werden. Die genannten Entwicklungen wie Konzentration von Einfluss fallen in
+diesen Bereichen dadurch oft geringer aus.
 
-Ob Ungerechtigkeit entsteht hängt also auch hier oft von der Art, Größe und Einsatzbereich des
-jeweiligen Systems ab. Genauso wie bei den Kosten in @vergleich angesprochen, verdeutlicht dies, wie
+Ob Ungerechtigkeit entsteht, hängt also auch hier oft von der Art, Größe und dem Einsatzbereich des
+jeweiligen Systems ab. Genauso wie bei den Kosten in @vergleich angesprochen verdeutlicht dies, wie
 groß die Vielfalt unter dem Begriff #acr("KI") ist.
 
 == Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
