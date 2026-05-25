@@ -610,7 +610,7 @@ aber wegen der oft mehreren Milliarden Parameter der Modelle nicht praktikabel.
 Diese Faktoren erschweren einen direkten Vergleich unterschiedlicher #acr("KI")-Systeme.
 
 
-== Kosten des Trainings
+== Kosten des Trainings <kostenTraining>
 Da viele Organisationen ihre Entwicklungskosten nicht vollständig offenlegen, sind genaue
 wirtschaftliche Angaben häufig nur bedingt möglich. Trozdem kann an verschiedenen Faktoren eine
 Größenordnung der Kosten festgelegt werden. Beim Training von Modellen kommt es in mehreren
@@ -826,10 +826,19 @@ ChatGPT zurzeit noch nicht profitabel ist. Investoren setzen dementsprechend ein
 Zukunft".#footnote[@pascallagoOpenAIIst5002025]
 
 Dass #acr("KI")-Unternemen vorallem im Bereich generative KI oft unrentabel sind, ist oft auf die
-_Penetration-Pricing_ Strategie, #footnote[vgl. @BrockhausPenetrationMarketing] bei der das Produkt
-oder die Dinstleistung zu beginn des Produktlebenszyklus zu einem Preis angeboten wird der oft die
-Kosten nicht deckt. So soll eine Nutzergruppe aufgebaut werden, die auch bereit sind später
-steigende Preise zu zahlen.
+Penetration-Pricing Strategie zurückzuführen, #footnote[vgl. @BrockhausPenetrationMarketing] bei der
+das Produkt oder die Dinstleistung zu beginn des Produktlebenszyklus zu einem Preis angeboten wird
+der oft die Kosten nicht deckt. So soll anfangs eine Nutzergruppe aufgebaut werden. Im späteren
+Verlauf müssen die Preise aber angehoben werden um das Produkt rentabel zu machen. Die Kunden sollen
+angelockt und an das Produkt gebunden werden wodurch sie mit einer höheren Warscheinlichkeit auch
+diese Preise zahlen werden.
+
+In @kostenTraining wurden die hohen Kosten für das Training moderner #acr("KI")-Modelle betrachtet.
+Diese finanziellen und technischen Anforderungen können häufig nur von großen Unternehmen getragen
+werden. Dadurch entsteht eine Konzentration technologischer Entwicklung und wirtschaftlicher
+Kontrolle auf wenige Akteure. Da moderne #acr("KI")-Systeme zunehmend zur Informationsbeschaffung
+und Verarbeitung genutzt werden, kann dies zugleich Einfluss auf digitale Informationsstrukturen und
+den Zugang zu Wissen nehmen.
 // manche menschen haben werke kreirt für welche sie viel zeit ins lernen investiert habe, wodurch
 // schlussendlich andere ohne viel leistung durch KI gewinne machen
 
