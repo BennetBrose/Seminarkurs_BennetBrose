@@ -839,8 +839,21 @@ werden. Dadurch entsteht eine Konzentration technologischer Entwicklung und wirt
 Kontrolle auf wenige Akteure. Da moderne #acr("KI")-Systeme zunehmend zur Informationsbeschaffung
 und Verarbeitung genutzt werden, kann dies zugleich Einfluss auf digitale Informationsstrukturen und
 den Zugang zu Wissen nehmen.
-// manche menschen haben werke kreirt für welche sie viel zeit ins lernen investiert habe, wodurch
-// schlussendlich andere ohne viel leistung durch KI gewinne machen
+
+Viele der beschrieben Eintwicklungen beziehen sich auf große #acr("KI")-Modelle wie #acrpl("LLM").
+In @vorteile wurden aber viele Systeme beschrieben, welche ebenfalls unter den Begriff #acr("KI")
+fallen, aber oft deutlich Spezialisierter, kleiner und somit weniger Ressourcenintensiv sind.
+Dadurch sinken können die Kosten und somit auch die Eintrittsbarriere sinken.
+
+In bestimmten Anwendungsbereichen ermöglicht dies einen Betrieb durch kleinere Unternehmen,
+Forschungseinrichtungen oder auch Private Nutzer. Einfache Gesichts- bzw. Objekterkennung kann
+beispielsweise in Überwachungssystemen oder bei der Kategorisierung von Bildern genutz und dabei oft
+lokal gehostet werden. Die genannten Entwicklungen wie Konzentration von Einfluss fallen in diesen
+Bereichen dadurch oft geringer aus.
+
+Ob Ungerechtigkeit entsteht hängt also auch hier oft von der Art, Größe und Einsatzbereich des
+jeweiligen Systems ab. Genauso wie bei den Kosten in @vergleich angesprochen, verdeutlicht dies, wie
+groß die Vielfalt unter dem Begriff #acr("KI") ist.
 
 == Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
 In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
