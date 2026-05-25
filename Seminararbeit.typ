@@ -199,12 +199,12 @@ um darauf aufbauend eine differenzierte Bewertung ihrer Auswirkungen vornehmen z
 Transformer-Architektur. Wie gut in der stark vereinfachten @hierarchie_teilbereiche zu erkennen,
 besteht der Wissenschaftsbereich der KI aus vielen untergeordneten Technologien, darunter auch das
 *#acr("ML")*. Dieser Zweig der KI erfordert einen großen Datensatz an strukturierten Daten, um
-effektiv Vorhersagen oder Entscheidungen treffen zu können #footnote[vgl. @DeepLearningVs].
+effektiv Vorhersagen oder Entscheidungen treffen zu können. #footnote[vgl. @DeepLearningVs]
 
 Diesem Zweig der Forschung entspringt auch das *#acr("DL")*. Verwendet werden hier, wie man am Namen
-ableiten kann, *tiefe*, mehrschichtige neuronalen Netze, welche darauf trainiert werden, in sehr
-großen unstrukturierten Datensätzen effektiv Muster zu erkennen#footnote[vgl. @bildungWasIstKI2024
-  Absatz "Deep Learning"].
+ableiten kann, *tiefe*, mehrschichtige neuronale Netze, welche darauf trainiert werden, in sehr
+großen unstrukturierten Datensätzen effektiv Muster zu erkennen. #footnote[vgl. @bildungWasIstKI2024
+  Absatz "Deep Learning"]
 
 == Künstliche neuronale Netze <knn>
 #v(0.5em)
@@ -234,7 +234,7 @@ Abschnittes summiert, mathematisch dargestellt als $sum_(i=1)^(n) x_i dot w_i$ D
 Schluss in die *Aktivierungsfunktion* $f$ eingesetzt, um den *Ausgangswert* $y$ zu erhalten. Diese
 werden in ihrem Wertebereich durch die Art der Funktion begrenzt. #footnote[vgl.
   @onlineKuenstlicheNeuronaleNetze2025; @jornfischerGrundlagenNeuronaleNetze S. 23, Die
-  Transferfunktionen] Die Ausgänge mehrerer einzelnen #acrpl("KN") können an Eingänge weiterer KNs
+  Transferfunktionen] Die Ausgänge mehrerer einzelner #acrpl("KN") können an Eingänge weiterer KNs
 geschaltet werden, um so große Netze zu bilden.
 
 
@@ -242,7 +242,7 @@ geschaltet werden, um so große Netze zu bilden.
 == Trainieren von künstlichen neuronalen Netzen <trainieren>
 
 Die #acrpl("KNN") haben jetzt sehr viele Gewichtungen, welche vor dem Training mit zufälligen Werten
-festgelegt werden#footnote[vgl. @loockNeuralNetworksBasis2025].
+festgelegt werden. #footnote[vgl. @loockNeuralNetworksBasis2025]
 
 Die Frage ist jetzt: Warum muss das Netz trainiert werden? Das lässt sich an einem Beispiel
 verdeutlichen. Angenommen, man gibt an die Eingänge des Netzes die Pixelwerte eines Hundebildes. Am
@@ -258,16 +258,17 @@ Durchlauf beginnt von neuem. #footnote[vgl. @bildungWasIstKI2024;
 Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
 oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
 
-In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden wo die Quelle des
+In mehrschichtigen Netzen ist es ohne Weiteres schwierig herauszufinden, wo die Quelle des
 resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
 mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen. #footnote[vgl.
   @jornfischerGrundlagenNeuronaleNetze S. 38, Gewichtsänderung versteckte Schicht] Dies benötigt
 allerdings, je komplexer das Netz ist, immer mehr Durchläufe.
 
-Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und Ausgabewert
-bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl. @Kriesel2007NeuralNetworks S. 55,
-  Abschnitt 4.1.3] Dies ist nur eine von mehreren Arten des Lernens. Die andern basieren aber
-genauso auf dem Prinzip, der Teilung zwischen Lern- und Abfrage-Modus. #footnote[vgl.
+Dieses Prinzip des Trainings wird überwachtes Lernen genannt. Hier sind der Eingabe- und der
+Ausgabewert bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl.
+  @Kriesel2007NeuralNetworks S. 55, Abschnitt 4.1.3] Dies ist nur eine von mehreren Arten des
+Lernens. Die andern basieren aber genauso auf dem Prinzip, der Teilung zwischen Lern- und
+Abfrage-Modus. #footnote[vgl.
   @BrockhausNeuronaleNetze] Überwachtes Lernen als Beispiel zeigt gut, dass Trainieren von immer
 größeren Systemen auf Grund von zyklischer Optimierung des Systems sehr viele Rechenressourcen und
 somit Energie benötigt.
@@ -284,8 +285,8 @@ analysiert.
 
 == Fähigkeiten aktueller KI-Systeme <fähigkeiten>
 
-Anhand der technischen Umsetzung wie in @trainieren dargestellt, lassen sich durch unterschiedliche
-Trainingsverfahren, Modelle entwickeln, welche je nach Ausrichtung spezifische Stärken in
+Anhand der technischen Umsetzung wie in @trainieren dargestellt lassen sich durch unterschiedliche
+Trainingsverfahren Modelle entwickeln, welche je nach Ausrichtung spezifische Stärken in
 unterschiedlichen Disziplinen aufweisen.
 
 
@@ -299,7 +300,7 @@ Situationen identifizieren kann und diese auf neue Fälle übertragen, um daraus
 Vorhersage zu treffen.
 
 *Generierung:* KI-Systeme, welche die Fertigkeit des Generierens beherrschen, sind in der Lage, auf
-Grundlage erlernter Muster, neue Inhalte zu erzeugen, welche in ihrer Struktur den Trainingsdaten
+Grundlage erlernter Muster neue Inhalte zu erzeugen, welche in ihrer Struktur den Trainingsdaten
 entsprechen.
 
 *Interaktion:* Diese Fähigkeit ermöglicht es KI-Systemen, durch die Verarbeitung eines
@@ -313,14 +314,14 @@ Zuerst werden Daten über das Nutzerverhalten auf wiederkehrende Strukturen anal
 Grundlage wird eine statistische Prognose über Interessen oder zukünftiges Verhalten erstellt.
 #footnote[vgl. @hirtRecommenderSystems2021 S. 69-70 "Herausforderungen für Empfehlungssysteme"]
 
-Bildgenerierende Systeme nutzen nicht nur Kombinationen von mehreren Fähigkeiten sondern auch eine
+Bildgenerierende Systeme nutzen nicht nur Kombinationen von mehreren Fähigkeiten, sondern auch eine
 Kaskadierung von Prozessen. Zuerst wird ein Prompt durch ein Sprachmodell verarbeitet, welches die
 gewünschte Bildbeschreibung möglichst präzise ausformuliert. Anschließend kann diese Beschreibung an
-ein Diffusionsmodell übergeben werden welches die beschriebenen Elemente aus einem zufälligen
+ein Diffusionsmodell übergeben werden, welches die beschriebenen Elemente aus einem zufälligen
 Rauschen konstruiert. #footnote[vgl. @noecker-priorBildgenerierungMitKuenstlicher S. 1,
-  "Text-Bild-Modell"] Es wird also Mustererkennung, Vorhersage und Generierung genutzt.
+  "Text-Bild-Modell"] Es werden also Mustererkennung, Vorhersage und Generierung genutzt.
 
-#acrpl("LLM") stellen eine komplexe Form der KI dar da sie sehr viele der grundlegenden Fähigkeiten
+#acrpl("LLM") stellen eine komplexe Form der KI dar, da sie sehr viele der grundlegenden Fähigkeiten
 vereinen. Sie verbinden Mustererkennung, Vorhersage, Generierung sowie Interaktion, um Prompts
 entgegenzunehmen, Kontextzusammenhänge zu erfassen und basierend auf dem gegebenen Kontext passende
 Antworten vorherzusagen, so wie neue Inhalte zu erzeugen. Wie die Bezeichnung "Language" (Sprache)
@@ -331,19 +332,19 @@ Bildgeneratoren. Fordert ein Prompt die Generierung eines Bildes, wird diese Auf
 das passende Modell weitergegeben. #footnote[vgl. @naveedComprehensiveOverviewLarge2024 S. 32,
   "Applications"]
 
-All diese Beispiele zeigen auf, das durch viele #acr("KN") welche recht simpel aufgebaut sind,
-scheinbar sehr Intelligente Systeme konstruiert werden können. Diese scheinbare Intelligenz stößt
-aber bei bestimmten Aufgaben die über statistische Mustererkennun hinausgehen an ihre Grenzen.
+All diese Beispiele zeigen auf, dass durch viele #acr("KN"), welche recht simpel aufgebaut sind,
+scheinbar sehr intelligente Systeme konstruiert werden können. Diese scheinbare Intelligenz stößt
+aber bei bestimmten Aufgaben, die über statistische Mustererkennung hinausgehen, an ihre Grenzen.
 
 == Grenzen aktueller KI-Systeme <grenzen>
 
 Aktuelle KI-Systeme werden in der Forschung als sogenannte (schwache) "weak" KI bezeichnet. Sie
-Grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum abdecken. So können sie zwar
+grenzen sich vom Menschen ab, da sie ein begrenztes Aufgabenspektrum abdecken. So können sie zwar
 manche Aufgaben verrichten, andere aber gar nicht. Dieses gewünschte Verhalten wird als #acr("AGI"),
 zu Deutsch künstliche allgemeine Intelligenz, bezeichnet. Dieses theoretische Konzept soll die
 menschliche Intelligenz in allen Aspekten nachahmen oder sogar übertreffen und sich so nicht von ihr
-unterscheiden lassen. Durch die Bedingungen der schwachen KI und der technischen Limitierungen,
-müssen manche Aspekte mit vorsicht genossen werden.
+unterscheiden lassen. Durch die Bedingungen der schwachen KI und der technischen Limitierungen
+müssen manche Aspekte mit Vorsicht genossen werden.
 
 In @fähigkeiten wurde die Fähigkeit, Inhalte zu erstellen, eingeführt. Wenn durch einen Prompt
 menschliche Emotionen ins Spiel kommen, muss die Art und Weise betrachtet werden, wie die
@@ -356,7 +357,7 @@ emotionale Intelligenz.
 
 Dies ist auf das mangelnde Selbstbewusstsein der KI-Systeme zurückzuführen. Kurzgefasst bedeutet
 dies im philosophischen Sinn, dass die Systeme ihre eigene Existenz nicht verstehen. Dies ist jedoch
-ein Kernkonzept des Selbstbewusstseins ohne welches auch Empfinden, Wahrnehmen und eigenständiges
+ein Kernkonzept des Selbstbewusstseins, ohne welches auch Empfinden, Wahrnehmen und eigenständiges
 Denken nicht möglich sind. #footnote[vgl. @Newen_Selbst_und_Selbstbewusstsein_2000 S. 21,
   "Leitfrage, Ausgangspunkt und Ziel"] KI-Systeme können zwar auf Grund der Trainingsdaten und
 statistischen Wahrscheinlichkeiten sagen, dass sie existieren, aber das Verstehen, welches
@@ -366,7 +367,7 @@ Eine weitere Grenze lässt sich an den #acrpl("GPT") gut darstellen. Die Natur d
 bestimmt, dass die Modelle vortrainiert wurden und somit der Informationsstand nicht aktuell ist. So
 kann es vorkommen, dass Problemstellungen nicht beantwortet werden können, da die benötigten
 Informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen die KI-Systeme
-trotzdem eine Antwort zu formulieren ohne, dass die benötigte Information vorhanden ist. Dies kann
+trotzdem, eine Antwort zu formulieren, ohne dass die benötigte Information vorhanden ist. Dies kann
 zu sogenanntem Halluzinieren führen. #footnote[vgl. @siebertHalluzinationenGenerativerKI2024]
 Darunter versteht man, dass die generierten Antworten möglicherweise überzeugend aussehen, aber in
 Realität entweder teilweise oder vollkommen falsch sind und frei erfunden wurden. Eine Ursache, auf
@@ -387,31 +388,31 @@ statistische Vorhersage für vielfältigere Positionen ermöglicht.
 == Auswirkungen auf das Leben <vorteile>
 Durch ihre Fähigkeiten bieten KI-Systeme in vielen Bereichen des Alltags konkrete Vorteile, welche
 zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vor allem dann erzielt
-werden, wenn die Anwendungsfälle die Fähigkeiten der Modelle vollumfänglich zunutzen machen.
+werden, wenn die Anwendungsfälle die Fähigkeiten der Modelle vollumfänglich zunutze machen.
 
 So sind die KI-Systeme zur Bewältigung von repetitiven Aufgaben ein klares Beispiel für
 Verbesserung. Die Klassifizierung von E-Mails oder die Einordnung in Labels zeigt die Stärke der KI.
 Anhand festgelegter Parameter kann sie mit wenig Zeitaufwand E-Mails priorisieren, als Spam
 einstufen oder sogar mögliche Phishing-Attacken unterbinden. #footnote[vgl.
   @schweigerEntwicklungUndEvaluierung2026] Für den Nutzer bietet dies eine klare Erleichterung, da
-repetitive Aufgaben oft zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark verbessert
-indem der Nutzer erst gar nicht damit konfrontiert wird.
+repetitive Aufgaben oft zeitraubend sind. Zusätzlich wird der Aspekt der Sicherheit stark
+verbessert, indem der Nutzer erst gar nicht damit konfrontiert wird.
 
 Auch durch Bilderkennung ist es möglich, verschiedene Prozesse des Alltags zu optimieren. Durch den
-Einsatz von Hinderniserkennung in selbstnavigierenden Robotern wie Rasenmähern oder Staubsaugern,
-ist es möglich, Arbeitsschritte, welche zuvor menschliches Eingreifen erforderten, zu
-automatisieren. Dabei wird durch Bilderkennung in einem Kamera-Feed die Navigation ermöglicht.
-Dadurch können körperliche Entlastung und freie Zeitressourcen folgen.
+Einsatz von Hinderniserkennung in selbstnavigierenden Robotern wie Rasenmähern oder Staubsaugern ist
+es möglich, Arbeitsschritte, welche zuvor menschliches Eingreifen erforderten, zu automatisieren.
+Dabei wird durch Bilderkennung in einem Kamera-Feed die Navigation ermöglicht. Dadurch können
+körperliche Entlastung und freie Zeitressourcen folgen.
 
-Prognosemodelle können genutzt werden, um Lade- und Entladvorgänge bei #acr("PV") -
-Batteriespeichern zu verbessern. Anhand von Wetterbericht, Stromverbrauch und und vielen anderen
-Parametern können diese Systeme für die bestmögliche Nutzung der Batteriekapazität sorgen. Daraus
-resultieren für den Benutzer mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar
-auch manuell von einem Menschen gesteuert werden, wäre aber aufgrund des hohen Arbeitsaufwands nicht
-alltagstauglich. Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der
-Eingabedaten. Liegt beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt
-Auswirkungen auf die Effektivität der Ladeprognose. #footnote[vgl.
-  @michaelkainSicherheitstechnischeAspekteSpeichern2018 S. 14, "Prognosebasiertes Laden"]
+Prognosemodelle können genutzt werden, um Lade- und Entladvorgänge bei #acr("PV")-Batteriespeichern
+zu verbessern. Anhand von Wetterbericht, Stromverbrauch und vielen anderen Parametern können diese
+Systeme für die bestmögliche Nutzung der Batteriekapazität sorgen. Daraus resultieren für den
+Benutzer mehr Eigenverbrauch und folglich weniger Stromkosten. Dies könnte zwar auch manuell von
+einem Menschen gesteuert werden, wäre aber aufgrund des hohen Arbeitsaufwands nicht alltagstauglich.
+Limitiert in ihrem Nutzen sind Prognosemodelle jedoch von der Qualität der Eingabedaten. Liegt
+beispielsweise der Wetterbericht mit seiner Vorhersage falsch, hat dies direkt Auswirkungen auf die
+Effektivität der Ladeprognose. #footnote[vgl. @michaelkainSicherheitstechnischeAspekteSpeichern2018
+  S. 14, "Prognosebasiertes Laden"]
 
 Empfehlungsalgorithmen sind die am weitesten verbreiteten KI-Systeme. Eine Studie zeigt, dass nur
 etwa 4 Prozent der Befragten keine algorithmischen Empfehlungssysteme genutzt haben. Vor allem in
@@ -431,7 +432,7 @@ nur die wesentlichen Punkte herausgefiltert werden. Vor allem wenn ein schneller
 komplexe Zusammenhänge gebildet werden soll, bietet dies eine effektive Option.
 
 Die große Bandbreite an Sprachen in Trainingsdaten ermöglicht es den Modellen, mit Texten in einem
-breiten Sprachspektrum zu Arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
+breiten Sprachspektrum zu arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
 Alltag in einer globalisierten Welt erleichtert und Sprachbarrieren abbaut.
 
 
@@ -439,9 +440,9 @@ Alltag in einer globalisierten Welt erleichtert und Sprachbarrieren abbaut.
 Die Fähigkeit, neue Inhalte zu generieren, näher beschrieben in @fähigkeiten, ermöglicht es, Texte
 zu fast jedem Thema erstellen zu lassen. Erleichtert wird dies bei Texten, welche klaren Formen wie
 einem Brief oder Lebenslauf folgen. Es gibt aber auch einen Bereich, bei dem die besonders
-hervorsticht. Die Natürliche Sprache ist aufgebaut aus syntaktischen #footnote[vgl.
+hervorsticht. Die natürliche Sprache ist aufgebaut aus syntaktischen #footnote[vgl.
   @BrockhausSyntaxSprachwissenschaft] und semantischen #footnote[vgl.
-  @BrockhausSemantikBedeutungslehrea] Elementen, gleiches gilt für eine andere Art der Sprachen, die
+  @BrockhausSemantikBedeutungslehrea] Elementen. Gleiches gilt für eine andere Art der Sprachen, die
 Programmiersprachen.
 
 Die Syntax sagt beispielsweise aus, wie einzelne Code-Teile aufgebaut, ausgeschrieben und
@@ -463,7 +464,7 @@ Diese Liste könnte um viele weitere Punkte ergänzt werden. #footnote[vgl.
   Large Language Models"] Sie zeigt aber jetzt schon, wie umfangreich der Begriff #acr(
   "KI",
 )-Systeme ist und das große Potenzial, das durch sie entsteht. Da dieses Kapitel nur die Vorteile
-beleuchtet und eine vollständige Bewertung die Betrachtung aus mehreren Perspektiven vordert, werden
+beleuchtet und eine vollständige Bewertung die Betrachtung aus mehreren Perspektiven fordert, werden
 diese anhand der geforderten Ressourcen und der Gerechtigkeit in @Ressourcen bis
 @kapitelGerechtigkeit beleuchtet.
 
@@ -487,7 +488,7 @@ diese anhand der geforderten Ressourcen und der Gerechtigkeit in @Ressourcen bis
 = Ressourcen <Ressourcen>
 
 Die Definition, was Ressourcen sind, wie sie gewonnen werden und wie ihr Preis zustande kommt,
-sipelt für den nächsten Abschnitt eine bedeutende Rolle, weshalb hier einige Begriffsbestimmungen
+spielt für den nächsten Abschnitt eine bedeutende Rolle, weshalb hier einige Begriffsbestimmungen
 und Grundlagen dargelegt werden.
 
 == Arten von Ressourcen <ArtenRessourcen>
@@ -495,12 +496,13 @@ und Grundlagen dargelegt werden.
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
 engeren Sinne Rohstoffe (natürliche Ressourcen). #footnote[@RessourcenAllgemein] Auf den relevanten
-Arbeitsbereich reduziert, sind dies konkret die benötigten Ressourcen wie Strom und dessen Erzeugung
-welche benötigt werden, um Rechenzentren betreiben zu können. Als weiteres Beispiel kann Wasser, das
-zur Kühlung verwendet wird und die Immobilie, in der das Rechenzentrum steht, aufgeführt werden.
+Arbeitsbereich reduziert, sind dies konkret die benötigten Ressourcen wie Strom und dessen
+Erzeugung, welche benötigt werden, um Rechenzentren betreiben zu können. Als weiteres Beispiel
+können Wasser, das zur Kühlung verwendet wird, und die Immobilie, in der das Rechenzentrum steht,
+aufgeführt werden.
 
-Diesen Begriff kann man mit dem Bezug auf die notwendige System- Hardware sowie Software ergänzen.
-Diese Dimension kann als Systemressource betitelt werden #footnote[vgl. @RessourcenInformatik]. Dies
+Diesen Begriff kann man mit dem Bezug auf die notwendige System-Hardware sowie Software ergänzen.
+Diese Dimension kann als Systemressource betitelt werden. #footnote[vgl. @RessourcenInformatik] Dies
 können konkret beispielsweise die #acrpl("GPU") in Rechenzentren sein.
 
 Für die Arbeit sind folgende Merkmale dieses Ressourcentypen wichtig. Zum einen ist sein Verbrauch
@@ -518,14 +520,14 @@ bestimmen." #footnote[@RessourcenMerkmaleTheorien S. 5, Subjektive und „objekt
 Diese Definition ermöglicht es, das Spektrum, welches festlegt, was als Ressource betitelt wird, zu
 erweitern. Sie legt fest, dass Ressourcen keine festen Gegebenheiten sind, sondern rein vom Kontext
 abhängig sind. Erst durch das Nutzen in einer konkreten Situation kann es zum Erreichen eines Ziels
-beisteuern und erhält so einen Wert. Mit eingeschlossen werden kann jetzt beispielsweise Wissen, das
+beitragen und erhält so einen Wert. Mit eingeschlossen werden kann jetzt beispielsweise Wissen, das
 in einer spezifischen Situation von Nutzen ist, welches sonst wertlos wäre. Ebenso können Zeit oder
 soziale Kontakte zum Erreichen eines Ziels dienen und somit als Ressource definiert werden.
 
 == Eigenschaften von Ressourcen <EigenschaftenRessourcen>
 
-Aufbauend auf die Kategorisierung in @ArtenRessourcen, kann man diese weiter differenzieren in dem
-man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant, dabei
+Aufbauend auf die Kategorisierung in @ArtenRessourcen kann man diese weiter differenzieren, indem
+man ihre Eigenschaften betrachtet. Folgende Eigenschaften sind im Kontext der Arbeit relevant. Dabei
 sind Kombinationen dieser Eigenschaften möglich und der Regelfall. #footnote[vgl.
   @mildnerKonkurrenzUmKnappe S. 4-5, Eigenschaften von Ressourcen ; @BrockhausRohstoffe]
 
@@ -534,7 +536,7 @@ Zeithorizont nicht ausreichend erneuert. Die Erneuerung dieser Ressourcen erfolg
 Zeiträume. Mit dem vorhandenen Bestand kann zum Ist-Zeitpunkt gehandelt und gearbeitet werden.
 Dieser Bestand ist jedoch durch seine Ausgangsmenge begrenzt und kann nicht nachgeschafft werden.
 
-*Recycelbarkeit:* Ressourcen welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
+*Recycelbarkeit:* Ressourcen, welche diese Eigenschaft aufweisen, können nach ihrer Nutzung durch
 unterschiedlichste Verfahren wieder in einen verwendbaren Zustand versetzt werden. So lassen sich
 auch manche erschöpfbare Ressourcen theoretisch unbegrenzt oft wiederverwenden. Ressourcen ohne
 diese Eigenschaft werden durch die Nutzung zerstört.
@@ -547,10 +549,10 @@ vervielfältigen.
 
 *Vorratsminderung:* Man unterscheidet außerdem zwischen erneuerbaren Ressourcen mit und ohne
 Vorratsminderung. Erneuerbare Ressourcen ohne Vorratsminderung können abgegriffen werden, ohne dass
-dies auswirkung auf den Gesamtbestand hat. Bei erneuerbaren Ressourcen mit Vorratsminderung hingegen
-kann bei übermäßigem Nutzen der Gesamtbestand über einen Zeitraum nicht mehr vollständig regeneriert
-werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge, welche sich erneuert. Somit
-nimmt der Gesamtbestand stetig ab.
+dies Auswirkungen auf den Gesamtbestand hat. Bei erneuerbaren Ressourcen mit Vorratsminderung
+hingegen kann bei übermäßigem Nutzen der Gesamtbestand über einen Zeitraum nicht mehr vollständig
+regeneriert werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge, welche sich
+erneuert. Somit nimmt der Gesamtbestand stetig ab.
 
 
 == Kosten von Ressourcen
@@ -566,10 +568,10 @@ bezeichnet. #footnote[vgl. @BrockhausVerkaufermarkt] Der Verkäufer gibt dabei m
 an und der Käufer muss die verfügbaren Bedingungen weitgehend akzeptieren.
 
 Dieses Verhalten wird verändert, wenn erschöpfbare, aber recycelbare Ressourcen betrachtet werden.
-Da dies bei ihrer Nutzung nicht zerstört werden, können sie recycelt werden. Dies hat zur Folge, das
-die Verfügbarkeit stabilisiert werden kann, wodurch Preissteigerungen üblicherweise durch die
-Recyclingkosten verursacht werden. Trotzdem hat das Prinzip der Nachfrage und des Angebots eine
-Auswirkung auf den Preis.
+Da diese bei ihrer Nutzung nicht zerstört werden, können sie recycelt werden. Dies hat zur Folge,
+dass die Verfügbarkeit stabilisiert werden kann, wodurch Preissteigerungen üblicherweise durch die
+Recyclingkosten verursacht werden. Trotzdem hat das Prinzip Nachfrage und Angebot eine Auswirkung
+auf den Preis.
 
 Ein anderes Prinzip kann bei vielen erneuerbaren Ressourcen beobachtet werden. Durch das potentiell
 hohe Angebot kann es zu einem Angebotsüberhang kommen. Die Gegebenheiten sind gegensätzlich zum
@@ -613,7 +615,7 @@ Diese Faktoren erschweren einen direkten Vergleich unterschiedlicher #acr("KI")-
 
 == Kosten des Trainings <kostenTraining>
 Da viele Organisationen ihre Entwicklungskosten nicht vollständig offenlegen, sind genaue
-wirtschaftliche Angaben häufig nur bedingt möglich. Trozdem kann an verschiedenen Faktoren eine
+wirtschaftliche Angaben häufig nur bedingt möglich. Trotzdem kann an verschiedenen Faktoren eine
 Größenordnung der Kosten festgelegt werden. Beim Training von Modellen kommt es in mehreren
 Schritten zu Kosten.
 
@@ -637,7 +639,7 @@ steigen dadurch auch die Kosten. #footnote[vgl. @jorgbienertKIInfrastrukturFurTr
   Kapitel 1]
 
 Leistungsstarke #acr("KI")-Systeme tragen dadurch zu einer steigenden Nachfrage nach Energie bei.
-Wie bereits in @Ressourcen beschrieben wurde, kann durch eine steigende Nachfrage langfristiger
+Wie bereits in @Ressourcen beschrieben wurde, kann durch eine steigende Nachfrage langfristig
 Einfluss auf Verfügbarkeit und den wirtschaftlichen Wert bestimmter Ressourcen genommen werden.
 
 In Bezug auf die Ausgangsfrage kann man dadurch ableiten, dass ressourcenintensive #acr(
@@ -654,9 +656,9 @@ Gesichtspunkt ist auch hier die Preissteigerung durch Nachfrage bestimmter Resso
 Systemleistung liegen mehrere Komponenten zugrunde. Zum einen die öfters erwähnten #acrpl("GPU"),
 welche hauptsächlich für die Rechenleistung verantwortlich sind. Auf diesen #acrpl(
   "GPU",
-) sind der #acr("GPU")-Chip welcher die in @knn angeführten Berechnungen durchführt, sowie #acr(
+) sind der #acr("GPU")-Chip, welcher die in @knn angeführten Berechnungen durchführt, sowie #acr(
   "DRAM",
-) der benötigt wird, da alle Parameter während des Trainings und der Nutzung für schnellen Zugriff
+), der benötigt wird, da alle Parameter während des Trainings und der Nutzung für schnellen Zugriff
 vorgehalten werden müssen.
 
 Bei steigender Parameteranzahl wächst auch der #acr("DRAM")-Bedarf. Technische Limitierungen sind
@@ -693,7 +695,7 @@ die umliegende Bevölkerung führen. #footnote[vgl. @liMakingAILess2025 S. 4]
 Obwohl ein erheblicher Teil der im Lebenszyklus eines Modells benötigten Energie bereits während des
 Trainings verbraucht wird, spielt diese auch während der Nutzung eine Rolle. Nachdem das Training
 abgeschlossen wurde, können Eingaben der Benutzer verarbeitet und daraus Antworten erzeugt werden.
-Dazu sind erneut Berechnungen innerhalb des #acr("KNN") durchzuführen..
+Dazu sind erneut Berechnungen innerhalb des #acr("KNN") durchzuführen.
 
 Im Gegensatz zum Training, bei dem Parameter wiederholt angepasst werden mussten, wird das bereits
 trainierte Modell genutzt, um neue Eingaben zu verarbeiten. Dabei ist der Ressourcenbedarf
@@ -725,7 +727,7 @@ wird ein automatisches Programm eingesetzt, um öffentlich zugängliche Inhalte 
 erfassen und zu sammeln. #footnote[vgl. @brownWebScrapingResearch2024 S. 3, Kapitel 2]
 
 Die rechtliche Beurteilung solcher Methoden ist teilweise umstritten. So entschied das Landgericht
-Hamburg als erstes erstes Gericht in der #acr("EU"), dass bestimmte Formen des Web-Scrapings manche
+Hamburg als erstes Gericht in der #acr("EU"), dass bestimmte Formen des Web-Scrapings manche
 Schranken des Text- und Data-Minings passieren können. Daraus folgt, dass die Nutzung öffentlich
 zugänglicher Inhalte unter bestimmten Voraussetzungen urheberrechtlich zulässig sei.
 #footnote[vgl.
@@ -738,7 +740,7 @@ benutzt werden.
 
 Spannungen gibt es aber nicht nur bei einzelnen Werken, sondern auch bei Daten, welche durch
 Unternehmen von Nutzern erfasst werden. Das Oberlandesgericht Stuttgart urteilte über Unternehmen,
-welche Produkte anbieten die sie möglicherweise durch Nutzerdaten finanzieren. Diese dürfen ihr
+welche Produkte anbieten, die sie möglicherweise durch Nutzerdaten finanzieren. Diese dürfen ihr
 Produkt trotzdem weiterhin rechtlich als kostenlos einordnen. Dem liegt zugrunde, dass Daten
 rechtlich nicht mit einem Preis versehen werden. Dazu steht der sichtbare wirtschaftliche Wert
 entgegen, welchen die Unternehmen daraus ziehen können. #footnote[vgl. @OLGStuttgartUrteil]
@@ -795,17 +797,17 @@ Aspekte berücksichtigt werden. Wird die distributive Gerechtigkeit auf #acr("KI
 es um den Nutzen, welchen die Gesellschaft gewinnt, aber auch um die Kosten, welche dadurch
 entstehen.
 
-Anhand von Beispielen wurde in @vorteile verschiedene Nutzten verdeutlicht. Dadurch wurde aber auch
+Anhand von Beispielen wurden in @vorteile verschiedene Nutzen verdeutlicht. Dadurch wurde aber auch
 aufgezeigt, dass die Qualität der Modelle auf guten Trainingsdaten beruht. Wie schon in @Daten
 angeschnitten, wurden die meisten Daten vor der Zunahme des #acr(
   "LLM",
-) aufkommens auf menschengemachten Werken trainiert.
+)-Aufkommens auf menschengemachten Werken trainiert.
 
 Daten sind dementsprechend oft eine unvergütete Ressource, vor allem den Urhebern gegenüber. Es
 entsteht also ein Ungleichgewicht in der direkten Kompensation für Arbeit und somit eine
 Ungerechtigkeit nach der distributiven Gerechtigkeit. Der Urheber hat aktiv zur Wertschöpfung
-beigetragen, aber profitiert oft nicht unmittelbar von dem wirtschaftlichen Erfolg. Da vor allem
-große Konzerne die Möglicheit haben, ihr Produkt zu monetarisieren, fällt dies besonders ins
+beigetragen, profitiert aber oft nicht unmittelbar von dem wirtschaftlichen Erfolg. Da vor allem
+große Konzerne die Möglichkeit haben, ihr Produkt zu monetarisieren, fällt dies besonders ins
 Gewicht.
 
 An dem prominenten Beispiel des US-amerikanischen #acr("KI")-Forschungs- und
@@ -813,8 +815,8 @@ Entwicklungsunternehmens OpenAI können die Ansätze des Kritikpunkts weiterverf
 wurde dieses im Jahr 2015 mit der Mission, sicherzustellen, "dass künstliche allgemeine Intelligenz
 der gesamten Menschheit zugutekommt". #footnote[@UnsereStruktur] Auch zu beachten ist, dass sich die
 Unternehmensstruktur von anfangs einer #acr("NPO") zu aktuell einem komplexen Verband aus unter
-anderm einer #acr("PBC") gewandelt hat. Diese US-amerikanische Rechtsform fordert unteranderem einen
-positiven Einfluss auf die Gesellschaft und die Umwelt.
+anderem einer #acr("PBC") gewandelt hat. Diese US-amerikanische Rechtsform sieht neben
+wirtschaftlichen Interessen auch einen positiven Einfluss auf Gesellschaft und Umwelt vor.
 #footnote[@woelkeProfitPurposeGesellschaften2023]
 
 Durch diesen Wandel konnte sich ein erheblicher Teil der direkten Gewinne auf vergleichsweise wenige
@@ -827,7 +829,7 @@ Eine endgültige Bewertung dieses Aspekts ist jedoch schwer möglich, da OpenAI 
 ChatGPT zurzeit noch nicht profitabel ist. Investoren gehen dementsprechend eine "Wette auf die
 Zukunft" ein. #footnote[@pascallagoOpenAIIst5002025]
 
-Dass #acr("KI")-Unternemen vor allem im Bereich generative KI oft unrentabel sind, ist oft auf die
+Dass #acr("KI")-Unternehmen vor allem im Bereich generative KI oft unrentabel sind, ist oft auf die
 Penetration-Pricing-Strategie zurückzuführen, bei der das Produkt oder die Dienstleistung zu Beginn
 des Produktlebenszyklus zu einem Preis angeboten wird, der oft die Kosten nicht deckt. So soll
 anfangs eine Nutzergruppe aufgebaut werden. Im späteren Verlauf müssen die Preise aber angehoben
@@ -839,12 +841,12 @@ In @kostenTraining wurden die hohen Kosten für das Training moderner #acr("KI")
 Diese finanziellen und technischen Anforderungen können häufig nur von großen Unternehmen getragen
 werden. Dadurch entsteht eine Konzentration technologischer Entwicklung und wirtschaftlicher
 Kontrolle auf wenige Akteure. Da #acr("KI")-Systeme zunehmend zur Informationsbeschaffung und
-Verarbeitung genutzt werden, kann dies zugleich Einfluss auf digitale Informationsstrukturen und den
-Zugang zu Wissen nehmen.
+-verarbeitung genutzt werden, kann dies zugleich Einfluss auf digitale Informationsstrukturen und
+den Zugang zu Wissen nehmen.
 
 Viele der beschriebenen Entwicklungen beziehen sich auf große #acr("KI")-Modelle wie #acrpl("LLM").
 In @vorteile wurden aber viele Systeme beschrieben, welche ebenfalls unter den Begriff #acr("KI")
-fallen, aber oft deutlich Spezialisierter, kleiner und somit weniger ressourcenintensiv sind.
+fallen, aber oft deutlich spezialisierter, kleiner und somit weniger ressourcenintensiv sind.
 Dadurch können die Kosten und somit auch die Eintrittsbarriere sinken.
 
 In bestimmten Anwendungsbereichen ermöglicht dies einen Betrieb durch kleinere Unternehmen,
@@ -858,7 +860,7 @@ jeweiligen Systems ab. Genauso wie bei den Kosten in @vergleich angesprochen ver
 groß die Vielfalt unter dem Begriff #acr("KI") ist.
 
 == Korrektive Gerechtigkeit <korrektiveGerechtigkeit>
-In der Realität ist die Gesellschaft weit entfernt davon, keine Schäden durch ungerechte Verteilung
+In der Realität ist die Gesellschaft weit davon entfernt, keine Schäden durch ungerechte Verteilung
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
 kurativ, nachdem sie entstanden sind, auszugleichen.
 
@@ -868,11 +870,11 @@ Ursprung. Um ein gesundes Verhältnis zwischen diesen Dimensionen herzustellen, 
 Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Ursprung gesucht werden.
 #footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
-Diese Gerechtigkeitsvorstellungen gründen ihren Ursprung in der Philosophie, der Lehre vom
-kritischen Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser
-Position ist die menschliche Logik, welche als wichtiges Werkzeug dient #footnote[vgl. @Philosophie
-  Abschnitt "Disziplinen der Philosophie"]. Diese ist jedoch nicht die einzige Perspektive, von der
-die Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
+Diese Gerechtigkeitsvorstellungen haben ihren Ursprung in der Philosophie, der Lehre vom kritischen
+Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser Position ist die
+menschliche Logik, welche als wichtiges Werkzeug dient. #footnote[vgl. @Philosophie Abschnitt
+  "Disziplinen der Philosophie"] Diese ist jedoch nicht die einzige Perspektive, von der die
+Gerechtigkeit betrachtet werden kann. Betrachtet man Positionen, welche nicht ausschließlich auf
 rein rationalen Grundlagen beruhen, stößt man unter anderem auf den biblischen
 Gerechtigkeitsbegriff.
 
@@ -889,9 +891,9 @@ einen Kontrast zu den philosophischen Ansätzen, die in @distributiveGerechtigke
 jeder so viel, wie er benötigt, unabhängig von erbrachten Leistungen.
 
 Neben diesem Verständnis von Gerechtigkeit legen andere Bibeltexte ihren Fokus auf soziale
-Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das, am Buch des Propheten Amos.
-Besonders in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch
-wohlhabende Schichten erkannt werden. Der genutzte Wortlaut "ihr fetten Kühe auf dem Berge Samarias"
+Ungerechtigkeiten und kritisieren diese. Verdeutlicht wird das am Buch des Propheten Amos. Besonders
+in Amos 4, 1-4 kann die Kritik an der Ausbeutung sozial schwächerer Gruppen durch wohlhabende
+Schichten erkannt werden. Der genutzte Wortlaut "ihr fetten Kühe auf dem Berge Samarias"
 #footnote[@BibelNachMartin2016 Amos 4, 1] verdeutlicht die Verachtung Amos gegenüber der
 ausbeutenden Schicht. In drastischen Bildern wird die kommende Strafe für diese Ausbeutung
 geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, welches vor allem den
