@@ -864,10 +864,17 @@ In der Realität ist die Gesellschaft weit davon entfernt, keine Schäden durch 
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
 kurativ, nachdem sie entstanden sind, auszugleichen.
 
+Grundlage dieses Gerechtigkeitsverständnises ist eine funktionierende Rechtsprechung (Judikative),
+welche entstandene Schäden ausgleichen kann. Diese basiert wiederum auf wirksamen Gesetzen der
+gesetzgebenden Gewalt, welche festlegen, wie mit entstandenen Schäden und Ungleichgewichten
+umgegangen werden soll.
+
 Alleinstehend kann sie aber dazu führen, dass die Problemstellung, beispielsweise einer ungleichen
 Verteilung, missachtet wird und nur der entstandene Schaden beglichen wird, nicht aber dessen
-Ursprung. Um ein gesundes Verhältnis zwischen diesen Dimensionen herzustellen, ist eine
-Wechselwirkung notwendig. Wird ein Schaden kompensiert, sollte nach seinem Ursprung gesucht werden.
+Ursprung. Um ein gesundes Verhältnis herzustellen, ist eine Wechselwirkung zwischen Judikative und
+Legislative notwendig. Wird ein Schaden durch die Judikative kompensiert, sollte durch die
+Legislative nach seinem Ursprung gesucht und dieser wenn möglich auch mit Gesetzen eingegrenzt
+werden.
 #footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
 Diese Gerechtigkeitsvorstellungen haben ihren Ursprung in der Philosophie, der Lehre vom kritischen
