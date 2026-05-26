@@ -17,4 +17,5 @@
   DRAM: ("Dynamic Random-Access Memory"),
   NPO: ("Non-Profit-Organisation"),
   PBC: ("Public benefit Corporation"),
+  DSGVO: ("Datenschutz-Grundverordnung"),
 )

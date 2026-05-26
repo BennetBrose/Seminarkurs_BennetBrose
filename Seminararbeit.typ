@@ -864,10 +864,20 @@ In der Realität ist die Gesellschaft weit davon entfernt, keine Schäden durch 
 zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um entstandene Schäden
 kurativ, nachdem sie entstanden sind, auszugleichen.
 
-Grundlage dieses Gerechtigkeitsverständnises ist eine funktionierende Rechtsprechung (Judikative),
-welche entstandene Schäden ausgleichen kann. Diese basiert wiederum auf wirksamen Gesetzen der
-gesetzgebenden Gewalt, welche festlegen, wie mit entstandenen Schäden und Ungleichgewichten
-umgegangen werden soll.
+Grundlage dieses Verständnisses ist eine funktionierende Rechtsprechung (Judikative),
+welche über die Ausgleichung von Schäden Richtet. Diese basiert wiederum auf wirksamen Regulierungen
+durch die gesetzgebenden Gewalt, welche festlegen, wie mit entstandenen Schäden und
+Ungleichgewichten umzugehen ist.
+
+Aufgrund der großen Unterschiede zwischen #acr("KI")-Systemen existieren verschiedene Ansätze, um
+die Grundlage für deren Regulierung und rechtliche Einordnung zu schaffen. Ein weit verbreiteter
+Ansatz ist die risikobasierte Regulierung, wie sie beispielsweise von der #acr("EU") mit dem #acr(
+  "EU AI Act",
+) verfolgt wird. Dadurch werden Systeme aufgrund ihrem gesellschaftlichen Risiko unterschiedlich
+bewertet.
+
+Diese und weitere Regelwerke wie beispielsweise die #acr("DSGVO") bilden einen rechtlichen Rahmen, in
+dem Betroffene bei ungerechtfertigten Eingriffen oder Schäden Ansprüche geltend machen können.
 
 Alleinstehend kann sie aber dazu führen, dass die Problemstellung, beispielsweise einer ungleichen
 Verteilung, missachtet wird und nur der entstandene Schaden beglichen wird, nicht aber dessen
