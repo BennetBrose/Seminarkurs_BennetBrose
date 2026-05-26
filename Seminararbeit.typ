@@ -892,6 +892,10 @@ Legislative nach seinem Ursprung gesucht und dieser wenn möglich auch mit Geset
 werden.
 #footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
+Im Bezug auf die Leitfrage ist Korrektive Gerechtigkeit nicht in der Lage Ungerechtigkeiten
+auszuschließen. Troz dieser Grenze bietet sie Mechanismen die es nachträglich ermöglichen den
+Schaden zu begrenzen und teilweise auszugleichen.
+
 Diese Gerechtigkeitsvorstellungen haben ihren Ursprung in der Philosophie, der Lehre vom kritischen
 Nachdenken über grundlegende Fragen des Seins, Erkennens und Handelns. Basis dieser Position ist die
 menschliche Logik, welche als wichtiges Werkzeug dient. #footnote[vgl. @Philosophie Abschnitt
