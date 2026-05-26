@@ -926,6 +926,13 @@ geschildert. Dadurch kann ein Verständnis von Gerechtigkeit formuliert werden, 
 Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kritisch hinterfragt.
 #footnote[vgl. @BibelNachMartin2016 Amos 4, 1–4]
 
+Auch dieser Gerechtigkeitsbegriff lässt sich auf #acr("KI") anwenden. Dabei liegt der Fokus
+besonders auf dem Umgang mit gesellschaftlichen Ungleichgewichten und sozial schwächere Gruppen.
+Vorallem Entwicklungen bei denen Gewinne auf kosten anderer entstehen oder Verantwortung
+vernachlässigt wird, werden kritisiert.
+
+Damit werden die philosophisch-ethischen Betrachtungen durch die biblische Perspektive um eine
+stärker moralisch geprägte Sichtweise ergänzt.
 
 = Mediale Umsetzung der Arbeit
 == Welches Ziel soll die mediale Umsetzung anstreben?
