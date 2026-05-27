@@ -964,6 +964,15 @@ Fachkenntnisse vorausgesetzt werden.
 
 == Auswahl und Begründung des Mediums
 
+Das Medium _Erklärvideo_ ist aufgrund mehrerer Aspekte sinnvoll.
+
+Es eignet sich besonders, da die Zielgruppe mit dieser Art der Wissensvermittlung vertraut ist. Zudem
+verbindet es auditive Vermittlung mit passenden visuellen Reizen, wodurch Inhalte nicht nur gehört,
+sondern gleichzeitig bildlich unterstützt werden können.
+
+Komplexe Zusammenhänge, die rein über die Tonspur schwer verständlich wären, können so einfacher
+visualisiert und nachvollziehbar dargestellt werden.
+
 == Inwiefern ist das Medium zielführend?
 
 
