@@ -934,6 +934,12 @@ vernachlässigt wird, werden kritisiert.
 Damit werden die philosophisch-ethischen Betrachtungen durch die biblische Perspektive um eine
 stärker moralisch geprägte Sichtweise ergänzt.
 
+Die Anwendung der verschiedenen Gecechtigkeitsbegriffen auf #acr("KI") zeigt, das nicht
+pauschalisiert werden kann, ob sie das Leben ungerechter macht. Zusätzlich hängt die Bewertung stark
+vom jeweiligen Betrachtungswinkel ab. Trozdem kann in den meisten Perspektiven ein ähnliches
+verständnis eines Gerechten Zustands erkannt werden. Der Weg wie dieser erreicht werden soll,
+unterscheidet sich aber.
+
 = Mediale Umsetzung der Arbeit
 == Welches Ziel soll die mediale Umsetzung anstreben?
 == Auswahl und Begründung des genutzten Mediums
