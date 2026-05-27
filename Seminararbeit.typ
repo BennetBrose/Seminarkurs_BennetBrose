@@ -107,11 +107,6 @@ versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI 
 Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung inspiriert hat. Meine
 Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
 
-// Im Alltag macht man sich oft wenig Gedanken darüber, welche Auswirkungen das eigene Konsumverhalten
-// auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge
-// dieser Arbeit auch persönlich mit den Auswirkungen meines Nutzungsverhaltens auseinandersetzen.
-// Meine Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
-
 == Erläuterung der Fragestellung
 Die Spannung, welche ich in meiner Arbeit untersuchen möchte, lässt sich an einem bekannten Beispiel
 verdeutlichen. Hier habe ich die Firma OpenAI gewählt, die im Jahr 2015 als gemeinnützige
@@ -167,8 +162,6 @@ Waffensysteme oder medizinische Diagnosesoftware ist, werden daher ausgeschlosse
 weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen operieren und
 keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme hingegen zeichnen
 sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
-
-#pagebreak() // erstmal nur zur Übersicht
 
 == Weshalb technische Grundlagen
 
@@ -237,8 +230,6 @@ werden in ihrem Wertebereich durch die Art der Funktion begrenzt. #footnote[vgl.
   Transferfunktionen] Die Ausgänge mehrerer einzelner #acrpl("KN") können an Eingänge weiterer KNs
 geschaltet werden, um so große Netze zu bilden.
 
-
-
 == Trainieren von künstlichen neuronalen Netzen <trainieren>
 
 Die #acrpl("KNN") haben jetzt sehr viele Gewichtungen, welche vor dem Training mit zufälligen Werten
@@ -273,8 +264,7 @@ Abfrage-Modus. #footnote[vgl.
 größeren Systemen auf Grund von zyklischer Optimierung des Systems sehr viele Rechenressourcen und
 somit Energie benötigt.
 
-
-#pagebreak() // erstmal nur zur Übersicht
+#pagebreak()
 = Das "bessere“ Leben durch KI
 
 Auch wenn die technische Umsetzung reibungslos funktioniert, bedeutet dies nicht, dass daraus auch
@@ -288,7 +278,6 @@ analysiert.
 Anhand der technischen Umsetzung wie in @trainieren dargestellt lassen sich durch unterschiedliche
 Trainingsverfahren Modelle entwickeln, welche je nach Ausrichtung spezifische Stärken in
 unterschiedlichen Disziplinen aufweisen.
-
 
 *Mustererkennung:* Durch diese Fähigkeit ist es Modellen möglich, Strukturen und Regelmäßigkeiten in
 zuvor unbekannten Datensätzen zu identifizieren. Dazu erkennen sie statistische Zusammenhänge und
@@ -383,8 +372,6 @@ nicht oder nur sporadisch vertreten sind. All diese Faktoren beeinträchtigen da
 Themenbereich öfter vertreten, kann eine Vielzahl an Positionen analysiert werden, was die
 statistische Vorhersage für vielfältigere Positionen ermöglicht.
 
-
-// #pagebreak() // erstmal nur zur Übersicht
 == Auswirkungen auf das Leben <vorteile>
 Durch ihre Fähigkeiten bieten KI-Systeme in vielen Bereichen des Alltags konkrete Vorteile, welche
 zu spürbaren Verbesserungen beitragen können. Große Verbesserungen können vor allem dann erzielt
@@ -423,7 +410,6 @@ können Empfehlungsalgorithmen also durchaus Orientierung geben und Zeit sparen,
 Produkte oder Services aus einem größeren Angebot bevorzugt vorgeschlagen werden. #footnote[vgl.
   @kieslichAlgorithmischeEmpfehlungssystemeWas2022 "Nutzung vor allem bei Konsumentscheidungen"]
 
-
 KI-Systeme, welche auf #acrpl("LLM") basieren, bieten viele Möglichkeiten, vor allem beim Arbeiten
 mit Texten. Sie sind in der Lage, nach Bedarf des Anwenders verschiedenste Texte in ihrem Umfang,
 ihrer Komplexität, ihrem Detailreichtum und vielen weiteren Aspekten zu transformieren. So lassen
@@ -435,8 +421,6 @@ Die große Bandbreite an Sprachen in Trainingsdaten ermöglicht es den Modellen,
 breiten Sprachspektrum zu arbeiten. So können sie dem Benutzer auch als Übersetzer dienen, was den
 Alltag in einer globalisierten Welt erleichtert und Sprachbarrieren abbaut.
 
-
-//hier villeicht etwas erweitern für mehr Material bei der Gerechtigkeitsbestimmung
 Die Fähigkeit, neue Inhalte zu generieren, näher beschrieben in @fähigkeiten, ermöglicht es, Texte
 zu fast jedem Thema erstellen zu lassen. Erleichtert wird dies bei Texten, welche klaren Formen wie
 einem Brief oder Lebenslauf folgen. Es gibt aber auch einen Bereich, bei dem die besonders
@@ -468,23 +452,7 @@ beleuchtet und eine vollständige Bewertung die Betrachtung aus mehreren Perspek
 diese anhand der geforderten Ressourcen und der Gerechtigkeit in @Ressourcen bis
 @kapitelGerechtigkeit beleuchtet.
 
-
-
-// - Bilderkennung
-//   - Überwachungssysteme
-//   - Hinderniserkennung z.b. Saug/Mähroboter #sym.checkmark.light
-
-// - Effizienzsteigerung
-//   - Prognosebasiertes Laden bei PV Systemen #sym.checkmark.light
-//   - Automatische Klassifizierung und Labelung von z.b. Emails #sym.checkmark.light
-//   - Arbeit mit Texten (Stiländerung; Umfangsänderung; Zusammenfassung) 30% #sym.checkmark.light
-
-// - Empfehlungsalgorithmen #sym.checkmark.light
-//   - steigerung der Nutzerzufriedenheit #sym.checkmark.light
-//   - zeitersparnis durch geziehlte Vorauswahl #sym.checkmark.light
-
-
-#pagebreak() // erstmal nur zur Übersicht
+#pagebreak()
 = Ressourcen <Ressourcen>
 
 Die Definition, was Ressourcen sind, wie sie gewonnen werden und wie ihr Preis zustande kommt,
@@ -492,7 +460,6 @@ spielt für den nächsten Abschnitt eine bedeutende Rolle, weshalb hier einige B
 und Grundlagen dargelegt werden.
 
 == Arten von Ressourcen <ArtenRessourcen>
-// Ressourcen im klassischen Sinn
 
 Im weiteren Sinne bezeichnen Ressourcen alle Produktionsfaktoren (Arbeit, Boden, Kapital) und im
 engeren Sinne Rohstoffe (natürliche Ressourcen). #footnote[@RessourcenAllgemein] Auf den relevanten
@@ -507,11 +474,6 @@ können konkret beispielsweise die #acrpl("GPU") in Rechenzentren sein.
 
 Für die Arbeit sind folgende Merkmale dieses Ressourcentypen wichtig. Zum einen ist sein Verbrauch
 meist quantisierbar und kann somit mit einem wirtschaftlichen Preis bewertet werden.
-
-// Daran kann auch bemessen werden, wie groß der Schaden ist, sollten er ausgebeutet werden.
-// #footnote[vgl. @AusbeutungRessourcen]
-
-// Abstrakte Ressourcen
 
 "Erst der Bezug auf den Kontext, d. h. auf die konkrete Situation und Aufgabenkonstellation, auf die
 Wahrnehmung, Motive und Zielsetzung der Person macht es möglich, Potenziale als Ressource zu
@@ -554,7 +516,6 @@ hingegen kann bei übermäßigem Nutzen der Gesamtbestand über einen Zeitraum n
 regeneriert werden. Dies liegt daran, dass der Verbrauch größer ist als die Menge, welche sich
 erneuert. Somit nimmt der Gesamtbestand stetig ab.
 
-
 == Kosten von Ressourcen
 
 Normalerweise wird im Handel zwischen Angebot und Nachfrage eine Gegenleistung für Ressourcen
@@ -580,11 +541,8 @@ Verkäufermarkt, weshalb hier von einem Käufermarkt gesprochen wird. #footnote[
 sinkenden Preisen führt. Maßgeblich für den Ressourcenpreis sind dabei oft nicht der Materialwert,
 sondern die Kosten, welche für die Bereitstellung der Ressource anfallen.
 
-
 #pagebreak()
 = Die Kosten der Künstlichen Intelligenz <kosten>
-
-//noch zu ergänzen
 
 == Warum die Kosten von KI-Systemen schwer vergleichbar sind <vergleich>
 
@@ -609,9 +567,7 @@ oft ohne spezialisierte Hardware aus und können so auch lokal ohne großen Mehr
 des Benutzers trainiert und genutzt werden. Bei großen #acrpl("LLM") wäre dies zwar auch möglich,
 aber wegen der oft mehreren Milliarden Parameter der Modelle nicht praktikabel.
 
-
 Diese Faktoren erschweren einen direkten Vergleich unterschiedlicher #acr("KI")-Systeme.
-
 
 == Kosten des Trainings <kostenTraining>
 Da viele Organisationen ihre Entwicklungskosten nicht vollständig offenlegen, sind genaue
@@ -648,7 +604,6 @@ In Bezug auf die Ausgangsfrage kann man dadurch ableiten, dass ressourcenintensi
 Belastungen, welche nicht nur die entwickelnden Unternehmen selbst betreffen, sondern sich auch auf
 gesellschaftliche Bereiche und alltägliche Kosten auswirken.
 
-
 == Herstellung der technischen Infrastruktur
 
 Für das Training und die Nutzung der Modelle wird technische Infrastruktur benötigt. Ein wichtiger
@@ -667,7 +622,6 @@ oft der Grund, weshalb sehr große Modelle auf Clustering von Hardware angewiese
   "GPU",
 ) hat schlicht nicht genügend #acr("DRAM"), um alle Parameter zu fassen.
 
-
 Die Herstellung dieser Komponenten basiert auf technologisch fortgeschrittenen Prozessen, welche
 teilweise der limitierende Faktor für die Produktionskapazität sind. Der drastische Anstieg an
 Nachfrage nach Komponenten, welche fürs Training und den Betrieb großer #acr("KI")-Systeme relevant
@@ -680,7 +634,6 @@ belastet aber nicht nur die #acr(
 )-Industrie, sondern weitet sich auch großräumig auf den Massenmarkt aus. So müssen Endnutzer oft
 mit Preissteigerungen von Alltags-Elektronik wie Smartphones rechnen. #footnote[vgl.
   @alexanderwulfersChipkriseIstZuruck2026 S. 5]
-
 
 Abgesehen von der Rechenleistung benötigen die Rechenzentren eine adäquate Kühllösung. Ein
 verbreiteter Ansatz sind Kühltürme, in denen mit Wasser ein Phasenübergang von flüssig zu gasförmig
@@ -755,8 +708,7 @@ gesellschaftlichen Auswirkungen der #acr("KI")-Systeme besser einordnen zu könn
 Grundlagen geschaffen, um im folgenden Kapitel die Frage nach der Gerechtigkeit näher zu betrachten
 und anschließend ein abschließendes Fazit zur Ausgangsfrage zu ermöglichen.
 
-
-#pagebreak() // erstmal nur zur Übersicht
+#pagebreak()
 = Gerechtigkeit <kapitelGerechtigkeit>
 
 "Gerechtigkeit, Bezeichnung für einen nicht abschließend definierten Grundbegriff der Ethik, der
@@ -785,8 +737,6 @@ Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Damit besch
 konkreten Ansatz, wie die übergeordnete soziale Gerechtigkeit erreicht werden soll. Diese strebt
 eine allgemein faire Gesellschaft an, indem sie sowohl Verteilungsfragen als auch weitere soziale
 Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
-
-// Potenziell anstelle der Lasten später auf Kapitel Kosten von KI verweisen
 
 Durch die angemessene Verteilung der in @Ressourcen angesprochenen Ressourcen und Lasten sollen
 Benachteiligungen systematisch ausgeschlossen werden, sodass potentielle Schäden präventiv
@@ -940,7 +890,6 @@ vom jeweiligen Betrachtungswinkel ab. Trotzdem kann in den meisten Perspektiven 
 Verständnis eines gerechten Zustands erkannt werden. Der Weg, wie dieser erreicht werden soll,
 unterscheidet sich aber.
 
-
 #pagebreak()
 = Mediale Umsetzung
 
@@ -989,7 +938,6 @@ schlussendlich ethische Aspekte und Sichtweisen zur Verfügung. Dadurch konnten 
 auch mögliche Probleme und Spannungsverhältnisse herausgearbeitet werden. Diese Erkenntnisse dienen
 nun der zusammenfassenden Betrachtung der Leitfrage.
 
-
 == Zusammenführung der Erkenntnisse
 Die Teilaspekte _besser_, _ungerechter_ und _teurer_ welche der Leitfrage zu entnehmen sind, wurden
 in jeweils eigenen Kapiteln analysiert.
@@ -1010,7 +958,6 @@ werden, dass verschiedene Anwendungen der #acr("KI") sehr individuelle Auswirkun
 die Gesellschaft haben können. Während einige zu persönlichen Erleichterungen führen, entstehen
 durch andere, neue Ungleichheiten. Gleichzeitig wurde aufgezeigt, dass der breit definierte Begriff
 #acr("KI") eine Schwarz-Weiß-Bewertung erschwert.
-
 
 == Beantwortung der Leitfrage
 
@@ -1046,14 +993,7 @@ gesellschaftlichen Umgang mit #acr("KI") haben.
 Dadurch sollen Risiken und gesellschaftliche Schäden begrenzt werden, ohne gleichzeitig die
 technologische Entwicklung vollständig einzuschränken.
 
-
-
-
-
-
-
-#pagebreak() // erstmal nur zur Übersicht
-
+#pagebreak()
 // Einfügen und konfigurieren des Literaturverzeichnisses
 #bibliography(
   "literatur/meineLiteratur.bib",
