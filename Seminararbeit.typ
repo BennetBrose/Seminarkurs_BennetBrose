@@ -997,7 +997,19 @@ Dadurch wurde deutlich, dass #acr("KI") weder ausschließlich zu einer Verbesser
 ausschließlich zu einer Verschlechterung gesellschaftlicher Lebensverhältnisse führt.
 
 == Bedingungen für einen gesellschaftlich positiven Einsatz von KI
+Ob der bereits heute erkennbare Nutzen langfristig die entstehenden Kosten und Ungleichgewichte
+überwiegt, hängt maßgeblich von einem verantwortungsvollen und regulierten technologischen
+Fortschritt ab.
 
+Der in der #acr("EU") am 1. August 2024 in Kraft getretene #acr("EU AI Act") zum Beispiel stellt
+einen maßgeblichen regulatorischen Rahmen dafür dar, welche Anwendungen im Bereich #acr("KI")
+erlaubt sind und welche ausdrücklich untersagt werden. Teile der Regelungen werden bereits
+angewendet, während andere aufgrund von Übergangsfristen erst schrittweise in Kraft treten. Dieses
+und weitere Regelwerke werden maßgeblichen Einfluss auf die zukünftige Entwicklung und den
+gesellschaftlichen Umgang mit #acr("KI") haben.
+
+Dadurch sollen Risiken und gesellschaftliche Schäden begrenzt werden, ohne gleichzeitig die
+technologische Entwicklung vollständig einzuschränken.
 
 
 
