@@ -163,11 +163,10 @@ Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify sowie S
 beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 
 Systeme, deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise autonome
-Waffensysteme oder medizinische Diagnosesoftware ist, werden daher ausgeschlossen. Diese und
-weitere weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen
-operieren und keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme
-hingegen zeichnen sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse
-zugänglich ist.
+Waffensysteme oder medizinische Diagnosesoftware ist, werden daher ausgeschlossen. Diese und weitere
+weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen operieren und
+keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme hingegen zeichnen
+sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse zugänglich ist.
 
 #pagebreak() // erstmal nur zur Übersicht
 
@@ -371,10 +370,10 @@ Informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen di
 trotzdem, eine Antwort zu formulieren, ohne dass die benötigte Information vorhanden ist. Dies kann
 zu sogenanntem Halluzinieren führen. #footnote[vgl. @siebertHalluzinationenGenerativerKI2024]
 Darunter versteht man, dass die generierten Antworten möglicherweise überzeugend aussehen, aber in
-der Realität entweder teilweise oder vollkommen falsch sind und frei erfunden wurden. Eine Ursache, auf
-die dieses Verhalten zurückgeführt werden kann, ist das Reinforcement Learning, bei dem die Systeme
-dafür belohnt wurden, in erster Linie eine sprachlich verständliche Antwort zu verfassen. Dabei kann
-in Einzelfällen die inhaltliche Genauigkeit beeinträchtigt werden. #footnote[vgl.
+der Realität entweder teilweise oder vollkommen falsch sind und frei erfunden wurden. Eine Ursache,
+auf die dieses Verhalten zurückgeführt werden kann, ist das Reinforcement Learning, bei dem die
+Systeme dafür belohnt wurden, in erster Linie eine sprachlich verständliche Antwort zu verfassen.
+Dabei kann in Einzelfällen die inhaltliche Genauigkeit beeinträchtigt werden. #footnote[vgl.
   @onlineKIUndHalluzinationen2025]
 
 Dies zeigt auch, dass die Qualität der Antwort abhängig von der Qualität der Trainingsdaten ist. Im
@@ -867,8 +866,8 @@ kurativ, nachdem sie entstanden sind, auszugleichen.
 
 Grundlage dieses Verständnisses ist eine funktionierende Rechtsprechung (Judikative), welche über
 die Ausgleichung von Schäden richtet. Diese basiert wiederum auf wirksamen Regulierungen durch die
-gesetzgebende Gewalt, welche festlegt, wie mit entstandenen Schäden und Ungleichgewichten
-umzugehen ist.
+gesetzgebende Gewalt, welche festlegt, wie mit entstandenen Schäden und Ungleichgewichten umzugehen
+ist.
 
 Aufgrund der großen Unterschiede zwischen #acr("KI")-Systemen existieren verschiedene Ansätze, um
 die Grundlage für deren Regulierung und rechtliche Einordnung zu schaffen. Ein weit verbreiteter
@@ -941,12 +940,34 @@ vom jeweiligen Betrachtungswinkel ab. Trotzdem kann in den meisten Perspektiven 
 Verständnis eines gerechten Zustands erkannt werden. Der Weg, wie dieser erreicht werden soll,
 unterscheidet sich aber.
 
-= Mediale Umsetzung der Arbeit
-== Welches Ziel soll die mediale Umsetzung anstreben?
-== Auswahl und Begründung des genutzten Mediums
-=== Inwiefern ist das Medium Zielführend?
+
+#pagebreak()
+= Mediale Umsetzung
+
+== Ziel der medialen Umsetzung
+
+Durch die Mediale Umsetzung soll die schriftliche Ausarbeitung unterstützt werden. Dabei sollen
+keine neuen Argumente eingeführt oder zusätzliche Bewertungen vorgenommen werden. Stattdessen soll
+sie die in der Arbeit erarbeiteten Inhalte in verdichteter und abstrahierter Form zugänglich machen.
+
+Dabei steht die Leitfrage weiterhin im Mittelpunkt, wird jedoch in einer anschaulichen und
+reduzierten Form aufbereitet, um Zentrale Zusammenhänge schneller erfassbar zu machen. Die mediale
+Umsetzung übernimmt damit insbesondere eine vermittelnde Funktion zwischen komplexer Analyse und
+verständlicher Darstellung.
+
+Ziel ist es, die zentralen Erkenntnisse der Arbeit so aufzubereiten, das Zusammenhänge zwischen
+technischen Grundlagen, gesellschaftlichen Auswirkungen und Fragen der Gerechtigkeit leichter
+verständlich werden, ohne deren inhaltliche Komplexität vollständig zu verlieren.
+
+Die Zielgruppe besteht aus Personen mit grundlegendem technischem Verständnis, ohne das detaillierte
+Fachkenntnisse vorausgesetzt werden.
+
+== Auswahl und Begründung des Mediums
+
+== Inwiefern ist das Medium zielführend?
 
 
+#pagebreak()
 = Fazit
 Im Verlauf dieser Arbeit wurden viele notwendigen Grundlagen geschaffen und Perspektiven eröffnet.
 So stehen zur Beantwortung der Leitfrage technische, wirtschaftliche, gesellschaftliche und
