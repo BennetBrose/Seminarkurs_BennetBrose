@@ -163,7 +163,7 @@ Empfehlungsalgorithmen wie etwa auf Plattformen wie YouTube oder Spotify sowie S
 beispielsweise Alexa oder Google Assistant werden auch mit einbezogen.
 
 Systeme, deren Nutzen zugeschnitten auf spezialisierte Felder wie beispielsweise autonome
-Waffensysteme oder medizinische Diagnosesoftware sind, werden daher ausgeschlossen. Diese und
+Waffensysteme oder medizinische Diagnosesoftware ist, werden daher ausgeschlossen. Diese und
 weitere weisen die Gemeinsamkeit auf, dass sie in geschlossenen, spezialisierten Umgebungen
 operieren und keinen direkten Kontakt zum allgemeinen Nutzer haben. Die betrachteten Systeme
 hingegen zeichnen sich durch eine offene Schnittstelle aus, die ohne technische Vorkenntnisse
@@ -259,7 +259,7 @@ Durchlauf beginnt von neuem. #footnote[vgl. @bildungWasIstKI2024;
 Nach dem Training sollte es möglich sein, ein beliebiges Hundebild am Eingang anzulegen und mehr
 oder weniger genau an die *Eins* für Hund am Ausgang zu gelangen.
 
-In mehrschichtigen Netzen ist es ohne Weiteres schwierig herauszufinden, wo die Quelle des
+In mehrschichtigen Netzen ist es ohne Weiteres schwierig, herauszufinden, wo die Quelle des
 resultierenden Fehlers ist. Dafür nutzt man Rückpropagierung (engl. Backpropagation), um
 mathematisch die Fehlerquelle zu bestimmen und die Gewichtungen anzupassen. #footnote[vgl.
   @jornfischerGrundlagenNeuronaleNetze S. 38, Gewichtsänderung versteckte Schicht] Dies benötigt
@@ -270,7 +270,7 @@ Ausgabewert bekannt, nur der Weg dahin muss gefunden werden. #footnote[vgl.
   @Kriesel2007NeuralNetworks S. 55, Abschnitt 4.1.3] Dies ist nur eine von mehreren Arten des
 Lernens. Die andern basieren aber genauso auf dem Prinzip, der Teilung zwischen Lern- und
 Abfrage-Modus. #footnote[vgl.
-  @BrockhausNeuronaleNetze] Überwachtes Lernen als Beispiel zeigt gut, dass Trainieren von immer
+  @BrockhausNeuronaleNetze] Überwachtes Lernen als Beispiel zeigt gut, das Trainieren von immer
 größeren Systemen auf Grund von zyklischer Optimierung des Systems sehr viele Rechenressourcen und
 somit Energie benötigt.
 
@@ -350,7 +350,7 @@ müssen manche Aspekte mit Vorsicht genossen werden.
 In @fähigkeiten wurde die Fähigkeit, Inhalte zu erstellen, eingeführt. Wenn durch einen Prompt
 menschliche Emotionen ins Spiel kommen, muss die Art und Weise betrachtet werden, wie die
 generierten Antworten entstehen. Zuerst müssen Trainingsdaten auf Muster analysiert werden. So sind
-die Systeme in der Lage festzustellen, wie Menschen auf Emotionen reagieren. Auf diesen Grundlagen
+die Systeme in der Lage, festzustellen, wie Menschen auf Emotionen reagieren. Auf diesen Grundlagen
 kann nun durch statistische Wahrscheinlichkeitsrechnungen vorhergesagt werden, wie ein Mensch in der
 gegebenen Situation antworten würde. Die Systeme können Emotionen also nur nachahmen bzw.
 simulieren, da sie über keine subjektiven Erfahrungen verfügen. Folglich besitzen sie keine
@@ -371,7 +371,7 @@ Informationen in den Trainingsdaten noch nicht vorhanden waren. Oft versuchen di
 trotzdem, eine Antwort zu formulieren, ohne dass die benötigte Information vorhanden ist. Dies kann
 zu sogenanntem Halluzinieren führen. #footnote[vgl. @siebertHalluzinationenGenerativerKI2024]
 Darunter versteht man, dass die generierten Antworten möglicherweise überzeugend aussehen, aber in
-Realität entweder teilweise oder vollkommen falsch sind und frei erfunden wurden. Eine Ursache, auf
+der Realität entweder teilweise oder vollkommen falsch sind und frei erfunden wurden. Eine Ursache, auf
 die dieses Verhalten zurückgeführt werden kann, ist das Reinforcement Learning, bei dem die Systeme
 dafür belohnt wurden, in erster Linie eine sprachlich verständliche Antwort zu verfassen. Dabei kann
 in Einzelfällen die inhaltliche Genauigkeit beeinträchtigt werden. #footnote[vgl.
@@ -454,7 +454,7 @@ in der Programmierung kennt im Gegensatz zur Syntax in der natürlichen Sprache 
 falsch, was es ermöglicht, den Code zu testen und daraus zu schließen, ob er funktioniert, wie er
 soll, oder nicht.
 
-Da ein substantieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
+Da ein substanzieller Teil der Trainingsdaten aus Programmcode und Dokumentation aus einer großen
 Vielfalt an Programmiersprachen besteht, können #acrpl("LLM") auch die Strukturen dieser Sprachen
 erkennen und so immer komplexer werdende Probleme bearbeiten. Dies ermöglicht es auch Personen ohne
 Programmiererfahrung, von den Vorteilen, wie zum Beispiel durch flexible Automationen, zu
@@ -629,7 +629,7 @@ Spektrums gefordert, was zu weniger Kosten in diesem Schritt führt.
 Gleiches gilt auch für den Schritt des eigentlichen Trainings. In @vergleich wurde erläutert, dass
 das Trainieren von großen Modellen auf nicht spezialisierter Hardware nicht praktikabel sei. Aus
 diesem Grund, werden diese ressourcenintensiven Berechnungen großen Verbänden von dedizierter
-Hardware (Cluster) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche mit hohen
+Hardware (Clustern) #footnote[vgl. @BrockhausClusterInformatik Definition 2], welche mit hohen
 Anschaffungskosten verbunden sind, überlassen. Trotz der parallelen Verarbeitung kann das Training
 oft mehrere Wochen dauern.
 #footnote[vgl. @jorgbienertKIInfrastrukturFurTraining2025 S. 2, Kapitel 1]
@@ -674,7 +674,7 @@ teilweise der limitierende Faktor für die Produktionskapazität sind. Der drast
 Nachfrage nach Komponenten, welche fürs Training und den Betrieb großer #acr("KI")-Systeme relevant
 sind, belastet diese Situation umso mehr.
 
-So entsteht ein begrenztes Angebot und somit ein Verkäufermarkt wie in @Ressourcen erläutert. Die
+So entsteht ein begrenztes Angebot und somit ein Verkäufermarkt, wie in @Ressourcen erläutert. Die
 daraus folgende Preissteigerung, welche vor allem bei dem benannten #acr("DRAM") angesprochen wurde,
 belastet aber nicht nur die #acr(
   "KI",
@@ -783,7 +783,7 @@ werden.
 == Distributive Gerechtigkeit <distributiveGerechtigkeit>
 Die distributive, verteilende oder austeilende Gerechtigkeit beschreibt die gerechte Verteilung von
 Rechten, Pflichten, Gütern und Lasten innerhalb einer Gesellschaft. Damit beschreibt sie einen
-konkreten Ansatz, wie die übergeordnete soziale Gerechtigkeit erreicht werden will. Diese strebt
+konkreten Ansatz, wie die übergeordnete soziale Gerechtigkeit erreicht werden soll. Diese strebt
 eine allgemein faire Gesellschaft an, indem sie sowohl Verteilungsfragen als auch weitere soziale
 Strukturen berücksichtigt. #footnote[vgl. @Gerechtigkeit iustitia distributiva]
 
@@ -866,35 +866,35 @@ zu erleiden. Hier greift die korrektive, ausgleichende Gerechtigkeit ein, um ent
 kurativ, nachdem sie entstanden sind, auszugleichen.
 
 Grundlage dieses Verständnisses ist eine funktionierende Rechtsprechung (Judikative), welche über
-die Ausgleichung von Schäden Richtet. Diese basiert wiederum auf wirksamen Regulierungen durch die
-gesetzgebenden Gewalt, welche festlegen, wie mit entstandenen Schäden und Ungleichgewichten
+die Ausgleichung von Schäden richtet. Diese basiert wiederum auf wirksamen Regulierungen durch die
+gesetzgebende Gewalt, welche festlegt, wie mit entstandenen Schäden und Ungleichgewichten
 umzugehen ist.
 
 Aufgrund der großen Unterschiede zwischen #acr("KI")-Systemen existieren verschiedene Ansätze, um
 die Grundlage für deren Regulierung und rechtliche Einordnung zu schaffen. Ein weit verbreiteter
 Ansatz ist die risikobasierte Regulierung, wie sie beispielsweise von der #acr("EU") mit dem #acr(
   "EU AI Act",
-) verfolgt wird. Dadurch werden Systeme aufgrund ihrem gesellschaftlichen Risiko unterschiedlich
+) verfolgt wird. Dadurch werden Systeme aufgrund ihres gesellschaftlichen Risikos unterschiedlich
 bewertet.
 
 Diese und weitere Regelwerke wie beispielsweise die #acr("DSGVO") bilden einen rechtlichen Rahmen,
 in dem Betroffene bei ungerechtfertigten Eingriffen oder Schäden Ansprüche geltend machen können.
 
-Wurde beispielsweise beim Trainieren von #acr("KI")-Modellen Werke ohne Zustimmung des
-Rechteinhabers genutzt, sieht der Rechtliche Ramen eine nachträgliche Bewertung und gegebenenfalls
-einen Ausgleich vor. #footnote[vgl. @KuenstlicheIntelligenzUnda] Somit wird nahchträglich zu einem
-Gerechten Zustand geführt.
+Wurden beispielsweise beim Trainieren von #acr("KI")-Modellen Werke ohne Zustimmung des
+Rechteinhabers genutzt, sieht der rechtliche Rahmen eine nachträgliche Bewertung und gegebenenfalls
+einen Ausgleich vor. #footnote[vgl. @KuenstlicheIntelligenzUnda] Somit wird nachträglich zu einem
+gerechten Zustand geführt.
 
 Alleinstehend kann sie aber dazu führen, dass die Problemstellung, beispielsweise einer ungleichen
 Verteilung, missachtet wird und nur der entstandene Schaden beglichen wird, nicht aber dessen
 Ursprung. Um ein gesundes Verhältnis herzustellen, ist eine Wechselwirkung zwischen Judikative und
 Legislative notwendig. Wird ein Schaden durch die Judikative kompensiert, sollte durch die
-Legislative nach seinem Ursprung gesucht und dieser wenn möglich auch mit Gesetzen eingegrenzt
+Legislative nach seinem Ursprung gesucht und dieser, wenn möglich, auch mit Gesetzen eingegrenzt
 werden.
 #footnote[vgl. @Gerechtigkeit iustitia commutativa]
 
-Im Bezug auf die Leitfrage ist Korrektive Gerechtigkeit nicht in der Lage Ungerechtigkeiten
-auszuschließen. Troz dieser Grenze bietet sie Mechanismen die es nachträglich ermöglichen den
+In Bezug auf die Leitfrage ist korrektive Gerechtigkeit nicht in der Lage, Ungerechtigkeiten
+auszuschließen. Trotz dieser Grenze bietet sie Mechanismen, die es nachträglich ermöglichen, den
 Schaden zu begrenzen und teilweise auszugleichen.
 
 Diese Gerechtigkeitsvorstellungen haben ihren Ursprung in der Philosophie, der Lehre vom kritischen
@@ -928,17 +928,17 @@ Erwerb von Reichtum auf Kosten Benachteiligter in den Mittelpunkt stellt und kri
 #footnote[vgl. @BibelNachMartin2016 Amos 4, 1–4]
 
 Auch dieser Gerechtigkeitsbegriff lässt sich auf #acr("KI") anwenden. Dabei liegt der Fokus
-besonders auf dem Umgang mit gesellschaftlichen Ungleichgewichten und sozial schwächere Gruppen.
-Vorallem Entwicklungen bei denen Gewinne auf kosten anderer entstehen oder Verantwortung
+besonders auf dem Umgang mit gesellschaftlichen Ungleichgewichten und sozial schwächeren Gruppen.
+Vorallem Entwicklungen, bei denen Gewinne auf Kosten anderer entstehen oder Verantwortung
 vernachlässigt wird, werden kritisiert.
 
 Damit werden die philosophisch-ethischen Betrachtungen durch die biblische Perspektive um eine
 stärker moralisch geprägte Sichtweise ergänzt.
 
-Die Anwendung der verschiedenen Gecechtigkeitsbegriffen auf #acr("KI") zeigt, das nicht
+Die Anwendung der verschiedenen Gerechtigkeitsbegriffe auf #acr("KI") zeigt, dass nicht
 pauschalisiert werden kann, ob sie das Leben ungerechter macht. Zusätzlich hängt die Bewertung stark
-vom jeweiligen Betrachtungswinkel ab. Trozdem kann in den meisten Perspektiven ein ähnliches
-verständnis eines Gerechten Zustands erkannt werden. Der Weg wie dieser erreicht werden soll,
+vom jeweiligen Betrachtungswinkel ab. Trotzdem kann in den meisten Perspektiven ein ähnliches
+Verständnis eines gerechten Zustands erkannt werden. Der Weg, wie dieser erreicht werden soll,
 unterscheidet sich aber.
 
 = Mediale Umsetzung der Arbeit
@@ -949,48 +949,48 @@ unterscheidet sich aber.
 
 = Fazit
 Im Verlauf dieser Arbeit wurden viele notwendigen Grundlagen geschaffen und Perspektiven eröffnet.
-So stehen zur beantwortung der Leitfrage technische, wirtschaftliche, gesellschaftliche und
-schlussendlich Ethische Aspekte und Sichtweisen zur Verfügung. Dadurch konten sowohl Chancen als
-auch mögliche Probleme und Spannungsverhältnisse herrausgearbeitet werden. Diese Erkenntnisse dienen
-nun der Zusammenfassenden betrachtung der Leitfrage.
+So stehen zur Beantwortung der Leitfrage technische, wirtschaftliche, gesellschaftliche und
+schlussendlich ethische Aspekte und Sichtweisen zur Verfügung. Dadurch konnten sowohl Chancen als
+auch mögliche Probleme und Spannungsverhältnisse herausgearbeitet werden. Diese Erkenntnisse dienen
+nun der zusammenfassenden Betrachtung der Leitfrage.
 
 
 == Zusammenführung der Erkenntnisse
 Die Teilaspekte _besser_, _ungerechter_ und _teurer_ welche der Leitfrage zu entnehmen sind, wurden
-in jeweils eingenen Kapiteln analysiert.
+in jeweils eigenen Kapiteln analysiert.
 
-Die für dieese Betrachtung waren die Technologische Hintergründe in @knn essenziell um daraus zu
-schließen, dass #acr("KI")-Systeme auf großen Mengen an Daten, Rechenleistung und Komplexen
-mathematischen Modelle beruhen. Daraus wurden Fähigkeiten welche das Leben verbessern aber auch
+Für diese Betrachtung waren die technologischen Hintergründe in @knn essenziell, um daraus zu
+schließen, dass #acr("KI")-Systeme auf großen Mengen an Daten, Rechenleistung und komplexen
+mathematischen Modellen beruhen. Daraus wurden Fähigkeiten, welche das Leben verbessern, aber auch
 Grenzen abgeleitet.
 
-Gleichzeitig wurde deutlich, das damit auch Kosten und somit Spannungsverhältnisse für die
-Gesellschaft entstehen. Dabei stechen insbesondere die Menschengemachte Trainingsdaten und die
-ressourcenintensität hervor. Außerdem wurde deutlich, dass #acr("KI") zu wirtschaftlichen und
-gesellschaftlich ungleichgewichten führen kann.
+Gleichzeitig wurde deutlich, dass damit auch Kosten und somit Spannungsverhältnisse für die
+Gesellschaft entstehen. Dabei stechen insbesondere die menschengemachten Trainingsdaten und die
+Ressourcenintensität hervor. Außerdem wurde deutlich, dass #acr("KI") zu wirtschaftlichen und
+gesellschaftlichen Ungleichgewichten führen kann.
 
 Abschließend haben die Gerechtigkeitsbegriffe gezeigt, dass Gerechtigkeit unterschiedlich definiert
 werden kann und dabei unterschiedliche Aspekte in den Vordergrund rücken. Daraus konnte abgeleitet
-werden, dass verschiedene Anwendungen der #acr("KI") sehr individuelle Auswirkungen auf einzelne und
-die Gesellschaft haben können. Während einige zu persöhnlichen Erleichterungen führen, entstehen
-durch andere, neue Ungleichheiten. Gleichzeitig wurde aufgezeigt, das der breit definierte Begriff
-#acr("KI") ein Schwarz-Weiß Bewertung erschwert.
+werden, dass verschiedene Anwendungen der #acr("KI") sehr individuelle Auswirkungen auf Einzelne und
+die Gesellschaft haben können. Während einige zu persönlichen Erleichterungen führen, entstehen
+durch andere, neue Ungleichheiten. Gleichzeitig wurde aufgezeigt, dass der breit definierte Begriff
+#acr("KI") eine Schwarz-Weiß-Bewertung erschwert.
 
 
 == Beantwortung der Leitfrage
 
-Die pauschale Beantwortung der Leitfrage, ob #acr("KI") das leben besser ider nur ungerechter und
-teurer mache, wurde im Laufe der Arbeit immer schwehrer. Die einzelne Kapitel haben aufgezeigt,
-warum die Auswirkungen stark von der Art des jeweiligen Systems und dessen Einsatzbereichs abhängen.
+Die pauschale Beantwortung der Leitfrage, ob #acr("KI") das Leben besser oder nur ungerechter und
+teurer mache, wurde im Laufe der Arbeit immer schwerer. Die einzelnen Kapitel haben aufgezeigt,
+warum die Auswirkungen stark von der Art des jeweiligen Systems und dessen Einsatzbereich abhängen.
 
-Bei vielen Abwendung hat sich ein positiver Einfluss durch Vereinfachung des Alltags, eine
-schnellere Verarbeitung von Informationen und andernen Aspekte gezeigt. Vorallem bei spezialisierten
-Systeme kann durch vergleichweise geringen Ressourcenbedarf ein verhältnismäßig großer Mehrwert
+Bei vielen Anwendungen hat sich ein positiver Einfluss durch Vereinfachung des Alltags, eine
+schnellere Verarbeitung von Informationen und andere Aspekte gezeigt. Vorallem bei spezialisierten
+Systemen kann durch vergleichsweise geringen Ressourcenbedarf ein verhältnismäßig großer Mehrwert
 geschaffen werden.
 
-Auf der anderen Seite wurde deutlich, dass die analysierten Merkmale vorallem bei großen
+Auf der anderen Seite wurde deutlich, dass die analysierten Merkmale vorallem bei großen,
 ressourcenintensiven Modellen zu wirtschaftlichen und gesellschaftlichen Spannungen führen können.
-Zu diesen Aspekten zählen außerderem auch die Konzentration von Einfluss, hohe Energie- und
+Zu diesen Aspekten zählen außerdem auch die Konzentration von Einfluss, hohe Energie- und
 Infrastrukturkosten und die Nutzung von menschlich erzeugten Daten.
 
 Dadurch wurde deutlich, dass #acr("KI") weder ausschließlich zu einer Verbesserung noch
@@ -1001,7 +1001,7 @@ Ob der bereits heute erkennbare Nutzen langfristig die entstehenden Kosten und U
 überwiegt, hängt maßgeblich von einem verantwortungsvollen und regulierten technologischen
 Fortschritt ab.
 
-Der in der #acr("EU") am 1. August 2024 in Kraft getretene #acr("EU AI Act") zum Beispiel stellt
+Der in der #acr("EU") am 1. August 2024 in Kraft getretene #acr("EU AI Act") stellt zum Beispiel
 einen maßgeblichen regulatorischen Rahmen dafür dar, welche Anwendungen im Bereich #acr("KI")
 erlaubt sind und welche ausdrücklich untersagt werden. Teile der Regelungen werden bereits
 angewendet, während andere aufgrund von Übergangsfristen erst schrittweise in Kraft treten. Dieses
