@@ -963,7 +963,17 @@ schließen, dass #acr("KI")-Systeme auf großen Mengen an Daten, Rechenleistung 
 mathematischen Modelle beruhen. Daraus wurden Fähigkeiten welche das Leben verbessern aber auch
 Grenzen abgeleitet.
 
+Gleichzeitig wurde deutlich, das damit auch Kosten und somit Spannungsverhältnisse für die
+Gesellschaft entstehen. Dabei stechen insbesondere die Menschengemachte Trainingsdaten und die
+ressourcenintensität hervor. Außerdem wurde deutlich, dass #acr("KI") zu wirtschaftlichen und
+gesellschaftlich ungleichgewichten führen kann.
 
+Abschließend haben die Gerechtigkeitsbegriffe gezeigt, dass Gerechtigkeit unterschiedlich definiert
+werden kann und dabei unterschiedliche Aspekte in den Vordergrund rücken. Daraus konnte abgeleitet
+werden, dass verschiedene Anwendungen der #acr("KI") sehr individuelle Auswirkungen auf einzelne und
+die Gesellschaft haben können. Während einige zu persöhnlichen Erleichterungen führen, entstehen
+durch andere, neue Ungleichheiten. Gleichzeitig wurde aufgezeigt, das der breit definierte Begriff
+#acr("KI") ein Schwarz-Weiß Bewertung erschwert.
 
 
 == Beantwortung der Leitfrage
