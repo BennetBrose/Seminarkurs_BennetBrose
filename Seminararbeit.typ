@@ -955,6 +955,16 @@ nun der Zusammenfassenden betrachtung der Leitfrage.
 
 
 == Zusammenführung der Erkenntnisse
+Die Teilaspekte _besser_, _ungerechter_ und _teurer_ welche der Leitfrage zu entnehmen sind, wurden
+in jeweils eingenen Kapiteln analysiert.
+
+Die für dieese Betrachtung waren die Technologische Hintergründe in @knn essenziell um daraus zu
+schließen, dass #acr("KI")-Systeme auf großen Mengen an Daten, Rechenleistung und Komplexen
+mathematischen Modelle beruhen. Daraus wurden Fähigkeiten welche das Leben verbessern aber auch
+Grenzen abgeleitet.
+
+
+
 
 == Beantwortung der Leitfrage
 
