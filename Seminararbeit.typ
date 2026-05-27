@@ -104,7 +104,8 @@ Hauptsächlich beschäftigt er sich mit dem "Right to Repair", aber angesichts d
 Entwicklungen in der KI-Branche zeigt dieses Thema auch vermehrt Präsenz. Seine Inhalte haben meine
 Einstellung zu aktuellem Fortschreiten in eine Welt, in welcher viele Produkte hinter Abomodellen
 versteckt sind, maßgeblich geprägt. Auch meine Meinung und Vorstellung von KI hat sich somit im
-Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung inspiriert hat.
+Laufe der letzten Monate verändert, was mich dann auch zu meiner Fragestellung inspiriert hat. Meine
+Leitfrage lautet deshalb: „Macht KI das Leben besser oder nur ungerechter und teurer?“
 
 // Im Alltag macht man sich oft wenig Gedanken darüber, welche Auswirkungen das eigene Konsumverhalten
 // auf die Gesellschaft, oder eben auch seine eigene Zukunft hat. Deshalb möchte ich mich im Zuge
@@ -977,6 +978,18 @@ durch andere, neue Ungleichheiten. Gleichzeitig wurde aufgezeigt, das der breit 
 
 
 == Beantwortung der Leitfrage
+
+Die pauschale Beantwortung der Leitfrage, ob #acr("KI") das leben besser ider nur ungerechter und
+teurer mache, wurde im Laufe der Arbeit immer schwehrer. Die einzelne Kapitel haben aufgezeigt,
+warum die Auswirkungen stark von der Art des jeweiligen Systems und dessen Einsatzbereichs abhängen.
+
+Bei vielen Abwendung hat sich ein positiver Einfluss durch Vereinfachung des Alltags, eine
+schnellere Verarbeitung von Informationen und andernen Aspekte gezeigt. Vorallem bei spezialisierten
+Systeme kann durch vergleichweise geringen Ressourcenbedarf ein verhältnismäßig großer Mehrwert
+generiert werden.
+
+Auf der anderen Seite wurde deutlich, dass die analysierten Merkmale vorallem bei großen
+ressourcenintensiven Modellen zu wirtschaftlichen und gesellschaftlichen Spannungen führen können. 
 
 == Bedingungen für einen gesellschaftlich positiven Einsatz von KI
 
