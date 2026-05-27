@@ -945,11 +945,25 @@ unterscheidet sich aber.
 == Auswahl und Begründung des genutzten Mediums
 === Inwiefern ist das Medium Zielführend?
 
+
 = Fazit
-== Zusammenführung der gewonnenen Erkenntnissen
+Im Verlauf dieser Arbeit wurden viele notwendigen Grundlagen geschaffen und Perspektiven eröffnet.
+So stehen zur beantwortung der Leitfrage technische, wirtschaftliche, gesellschaftliche und
+schlussendlich Ethische Aspekte und Sichtweisen zur Verfügung. Dadurch konten sowohl Chancen als
+auch mögliche Probleme und Spannungsverhältnisse herrausgearbeitet werden. Diese Erkenntnisse dienen
+nun der Zusammenfassenden betrachtung der Leitfrage.
+
+
+== Zusammenführung der Erkenntnisse
+
 == Beantwortung der Leitfrage
-=== Kann mithilfe von neuen Erkenntnissen die Ausgangsfrage beantwortet werden? Ja/ Nein/ Vielleicht bzw. unter welchen Bedingungen
-== Unter welchen Umständen macht KI das Leben besser?
+
+== Bedingungen für einen gesellschaftlich positiven Einsatz von KI
+
+
+
+
+
 
 
 
@@ -962,6 +976,6 @@ unterscheidet sich aber.
 // Einfügen und konfigurieren des Literaturverzeichnisses
 #bibliography(
   "literatur/meineLiteratur.bib",
-  style: "chicago-author-date",
+  style: "literatur/chicago-author-date.csl",
   title: "Literaturverzeichnis",
 )
