@@ -983,6 +983,15 @@ verständlich aufbereiten.
 Das Medium legt einen besonderen Wert auf veranschaulichung. Dieser Aspekt mangelt bei der
 Textuellen Ausarbeitung und kann so passend ergänzt werden.
 
+== Wie die Umsetzung entstehen soll
+
+Zuerst soll aus der Arbeit eine Sinnvolle Gliederung herausgearbeitet werden, welche als Grundlage
+für ein Skript dient. Dieses Skript bildet die basis für die spätere Vertonung.
+
+Aufbauend darauf soll der visuelle Teil erstellt werden, bei dem Schritt für Schritt passende
+Grafiken und Bilder ergänzt werden. Diese sollen die auditiven Inhalte unterstützen und
+veranschaulichen.
+
 #pagebreak()
 = Fazit
 Im Verlauf dieser Arbeit wurden viele notwendigen Grundlagen geschaffen und Perspektiven eröffnet.
