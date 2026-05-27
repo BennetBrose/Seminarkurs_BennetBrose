@@ -986,16 +986,17 @@ warum die Auswirkungen stark von der Art des jeweiligen Systems und dessen Einsa
 Bei vielen Abwendung hat sich ein positiver Einfluss durch Vereinfachung des Alltags, eine
 schnellere Verarbeitung von Informationen und andernen Aspekte gezeigt. Vorallem bei spezialisierten
 Systeme kann durch vergleichweise geringen Ressourcenbedarf ein verhältnismäßig großer Mehrwert
-generiert werden.
+geschaffen werden.
 
 Auf der anderen Seite wurde deutlich, dass die analysierten Merkmale vorallem bei großen
-ressourcenintensiven Modellen zu wirtschaftlichen und gesellschaftlichen Spannungen führen können. 
+ressourcenintensiven Modellen zu wirtschaftlichen und gesellschaftlichen Spannungen führen können.
+Zu diesen Aspekten zählen außerderem auch die Konzentration von Einfluss, hohe Energie- und
+Infrastrukturkosten und die Nutzung von menschlich erzeugten Daten.
+
+Dadurch wurde deutlich, dass #acr("KI") weder ausschließlich zu einer Verbesserung noch
+ausschließlich zu einer Verschlechterung gesellschaftlicher Lebensverhältnisse führt.
 
 == Bedingungen für einen gesellschaftlich positiven Einsatz von KI
-
-
-
-
 
 
 
