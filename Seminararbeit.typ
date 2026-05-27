@@ -946,32 +946,21 @@ unterscheidet sich aber.
 
 == Ziel der medialen Umsetzung
 
-Durch die Mediale Umsetzung soll die schriftliche Ausarbeitung unterstützt werden. Dabei sollen
+Durch die mediale Umsetzung soll die schriftliche Ausarbeitung unterstützt werden. Dabei sollen
 keine neuen Argumente eingeführt oder zusätzliche Bewertungen vorgenommen werden. Stattdessen soll
 sie die in der Arbeit erarbeiteten Inhalte in verdichteter und abstrahierter Form zugänglich machen.
 
-Dabei steht die Leitfrage weiterhin im Mittelpunkt, wird jedoch in einer anschaulichen und
-reduzierten Form aufbereitet, um Zentrale Zusammenhänge schneller erfassbar zu machen. Die mediale
-Umsetzung übernimmt damit insbesondere eine vermittelnde Funktion zwischen komplexer Analyse und
-verständlicher Darstellung.
+Dabei steht die Leitfrage weiterhin im Mittelpunkt, soll jedoch in einer anschaulichen und
+reduzierten Form aufbereitet werden. Dadurch sollen zentrale Zusammenhänge schneller erfassbar
+gemacht werden. Die mediale Umsetzung übernimmt damit insbesondere eine vermittelnde Funktion
+zwischen komplexer Analyse und verständlicher Darstellung.
 
-Ziel ist es, die zentralen Erkenntnisse der Arbeit so aufzubereiten, das Zusammenhänge zwischen
+Ziel ist es, die zentralen Erkenntnisse der Arbeit so aufzubereiten, dass Zusammenhänge zwischen
 technischen Grundlagen, gesellschaftlichen Auswirkungen und Fragen der Gerechtigkeit leichter
-verständlich werden, ohne deren inhaltliche Komplexität vollständig zu verlieren.
+verständlich werden. Dabie sol inhaltliche Komplexität nicht verlohren gehen.
 
-Die Zielgruppe besteht aus Personen mit grundlegendem technischem Verständnis, ohne das detaillierte
-Fachkenntnisse vorausgesetzt werden.
-
-== Auswahl und Begründung des Mediums
-
-Das Medium _Erklärvideo_ ist aufgrund mehrerer Aspekte sinnvoll.
-
-Es eignet sich besonders, da die Zielgruppe mit dieser Art der Wissensvermittlung vertraut ist.
-Zudem verbindet es auditive Vermittlung mit passenden visuellen Reizen, wodurch Inhalte nicht nur
-gehört, sondern gleichzeitig bildlich unterstützt werden können.
-
-Komplexe Zusammenhänge, die rein über die Tonspur schwer verständlich wären, können so einfacher
-visualisiert und nachvollziehbar dargestellt werden.
+Die Zielgruppe besteht aus Personen mit grundlegendem technischem Verständnis, ohne dass
+detaillierte Fachkenntnisse vorausgesetzt werden.
 
 == Inwiefern ist das Medium zielführend?
 
@@ -980,13 +969,13 @@ und anschaulicher Form darstellen kann. Insbesondere komplexe Zusammenhänge zwi
 Grundlagen, gesellschaftlichen Auswirkungen und Fragen der Gerechtigkeit lassen sich dadurch
 verständlich aufbereiten.
 
-Das Medium legt einen besonderen Wert auf veranschaulichung. Dieser Aspekt mangelt bei der
-Textuellen Ausarbeitung und kann so passend ergänzt werden.
+Das Medium legt einen besonderen Wert auf Veranschaulichung. Dieser Aspekt mangelt bei der
+textuellen Ausarbeitung und kann so passend ergänzt werden.
 
 == Wie die Umsetzung entstehen soll
 
-Zuerst soll aus der Arbeit eine Sinnvolle Gliederung herausgearbeitet werden, welche als Grundlage
-für ein Skript dient. Dieses Skript bildet die basis für die spätere Vertonung.
+Zuerst soll aus der Arbeit eine sinnvolle Gliederung herausgearbeitet werden, welche als Grundlage
+für ein Skript dient. Dieses Skript bildet die Basis für die spätere Vertonung.
 
 Aufbauend darauf soll der visuelle Teil erstellt werden, bei dem Schritt für Schritt passende
 Grafiken und Bilder ergänzt werden. Diese sollen die auditiven Inhalte unterstützen und
