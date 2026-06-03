@@ -119,8 +119,8 @@
 #swt("Was daraus Resultiert", align: left+top)[
   #text(size: 1.3em)[
     Für eine allgemeine Bewertung von KI müsste man
-
     - viele verschiedene Systeme betrachten
+
     - Nutzen und Kosten vergleichen
     - Auswirkungen auf Gerechtigkeit vergleichen
 
@@ -139,3 +139,40 @@
   ]
 ]
 
+
+#swt("Beantwortung der Teilaspekte", align: left + top)[
+  #text(size: 1em)[
+  *Macht KI das Leben besser?* \
+  Besonders bei klaren und wiederkehrenden Aufgaben kann KI einen deutlichen Mehrwert schaffen.
+
+
+  *Macht KI das Leben teurer?* \
+  AJe nach System entstehen finanzielle, ökologische und gesellschaftliche Kosten.
+
+
+  *Macht KI das Leben ungerechter?* \
+  Bestehende Ungerechtigkeiten können verstärkt werden.
+
+
+    #speaker-note()[
+      #text(size: 0.9em)[
+        - KI kann einen klaren Nutzen schaffen, insbesondere bei gut
+          definierbaren und wiederkehrenden Aufgaben.
+    
+        - Die Kosten fallen je nach System sehr unterschiedlich aus.
+          Neben Geld spielen auch Energieverbrauch und gesellschaftliche
+          Auswirkungen eine Rolle.
+    
+        - KI führt nicht automatisch zu mehr Ungerechtigkeit.
+          Sie kann bestehende Ungleichheiten verstärken, wenn keine
+          wirksamen Gegenmaßnahmen existieren.
+
+        - Gegenmaßnamen sind zum Beispiel funktionieren korrektive 
+          Instrumente wie das Klagen gegen Uhrheberrechtsverstöße
+
+        - Die Antwort auf die Leitfrage hängt deshalb stark vom
+          betrachteten KI-System ab.
+      ]
+    ]
+  ]
+]
