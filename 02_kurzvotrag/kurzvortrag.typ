@@ -86,21 +86,37 @@
       - Large Language Models (LLMs)
     ]
 
-    #speaker-note[
-      Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
-      menschliche Intelligenz erfordern
+      #speaker-note[
+        Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
+        menschliche Intelligenz erfordern
 
-      Zusätzliche Beschränkung auf Systeme die Alltagsrelevant sind
+        Zusätzliche Beschränkung auf Systeme die Alltagsrelevant sind
 
-      - Warum die Pauschale Bewertung schwer ist, hängt vom Betrachteten KI-Begriff ab
-      - KI ist kein einzelnes System, sondern ein Spektrum unterschiedlicher Technologien.
-    ]
+        - Warum die Pauschale Bewertung schwer ist, hängt vom Betrachteten KI-Begriff ab
+        - KI ist kein einzelnes System, sondern ein Spektrum unterschiedlicher Technologien.
+      ]
   ]
 ]
 
 #swt("Warum Differenzierung nötig ist", align: left+top)[
-  #text(size: 1.6em)[
+  #text(size: 1.3em)[
+    Unterscheide:
+    - Größe des Modells
+    - Anwendungsbereich 
+    - Ressourcenverbrauch
+    - Datenbedarf und Trainingsumfang
+  
 
+    #speaker-note[
+    - Modelle unterscheiden sich stark in ihrer Größe und Komplexität.
+    - Je größer das Modell, desto mehr Rechenleistung und Energie wird normalerweise benötigt.
+    - Der Anwendungsbereich bestimmt, welche Art von Daten und Architektur genutzt wird.
+    - Auch der Trainingsaufwand und die benötigte Datenmenge variieren stark zwischen Systemen.
+    ]
   ]
+]
+
+#swt("Was daraus Resultiert", align: left+top)[
+  
 ]
 
