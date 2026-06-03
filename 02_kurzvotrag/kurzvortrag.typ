@@ -17,9 +17,9 @@
     subtitle: [Kurzvortrag Ergebnis Seminararbeit],
     author: [Bennet Brose],
     institution: [Johann Georg Doertenbach Schule],
-    logo: image("/assets/bilder/jgdsLogo.png",width: 3.5cm)
+    logo: image("/assets/bilder/jgdsLogo.png", width: 3.5cm),
   ),
-  
+
   // Überschreibung der Standartfarben
   config-colors(
     primary: primary-color,
@@ -28,9 +28,13 @@
     neutral-lightest: rgb("#ffffff"),
     neutral-darkest: rgb("#000000"),
   ),
+
+    config-common(
+    show-notes-on-second-screen: right,
+  ),
 )
 
-#set par(justify: true) // nur zum Testen
+// #set par(justify: true) // nur zum Testen
 
 
 
@@ -38,14 +42,37 @@
 #my-title-slide()
 
 //Ausreizen der Gesamten Folienfläche
-#swt("Test", align: top+right)[
-  #lorem(100)
-]
+// #swt("Test", align: top + right)[
+//   #lorem(100)
+// ]
 
-#swt("Test1", align: top+right)[
-  Auch Test1
-]
-#swt("Test2", align: top+right)[
-  Auch Test
-]
+// #swt("Test1", align: top + right)[
+//   Auch Test1
+// ]
+// #swt("Test2", align: top + left)[
+//   Auch Test
+// ]
+// #swt("Test2", align: horizon + center)[
+//   Auch Test
+// ]
 
+
+#swt("Die Leitfrage", align: center + horizon)[
+  #text(size: 1.6em)[
+    „Macht KI das Leben
+    #only("1, 3")[besser] #only(2)[#cl(c1, [besser])] oder
+    #only("1, 2")[nur] #only(3)[#cl(c2, [nur])]
+    #only("1, 3")[ungerechter] #only(2)[#cl(c3, [ungerechter])] und
+    #only("1, 3")[teurer] #only(2)[#cl(c4, [teurer])]?"
+
+    #speaker-note[
+      - das Ist die Leitfrage welche zuerst analysiert wird
+
+      - Aspekte sind *besser* *ungerechter* *teurer*
+
+      - Das *nur* kann nur erfüllt werden wenn nichts besser wird
+    ]
+
+
+  ]
+]
