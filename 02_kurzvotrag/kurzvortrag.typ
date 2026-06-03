@@ -66,25 +66,32 @@
     #only("1, 3")[teurer] #only(2)[#cl(c4, [teurer])]?"
 
     #speaker-note[
+      #only("1, 2")[
       - Leitfrage als Ausgangspunkt der Analyse
 
       - drei Bewertungsdimensionen:
         *Nutzen, Gerechtigkeit, Kosten*
+      ]
 
-      - Das *nur* kann nur erfüllt werden wenn nichts besser wird
+      #only(3)[
+        - Das *nur* kann nur erfüllt werden wenn nichts besser wird
+        Die Sturkur ist sehr _statisch_ obwohl das Thema sehr _dynamisch_ ist  
+      ]
     ]
   ]
 ]
 
 #swt("Was ist KI", align: left+top)[
   #text(size: 1.3em)[
-    #only("2")[
+    #only("2, 3")[
       Betrachter Ramen:
       - Systeme die im _Allatgsrelevant_ sind
+    ]
+      #only(3)[
       - Empfehlungssysteme
       - Bild- und Spracherkennungssysteme
       - Large Language Models (LLMs)
-    ]
+      ]
 
       #speaker-note[
         Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
@@ -139,7 +146,6 @@
   ]
 ]
 
-
 #swt("Beantwortung der Teilaspekte", align: left + top)[
   #text(size: 1em)[
   *Macht KI das Leben besser?* \
@@ -147,7 +153,7 @@
 
 
   *Macht KI das Leben teurer?* \
-  AJe nach System entstehen finanzielle, ökologische und gesellschaftliche Kosten.
+  Je nach System entstehen finanzielle, ökologische und gesellschaftliche Kosten.
 
 
   *Macht KI das Leben ungerechter?* \
@@ -173,6 +179,41 @@
         - Die Antwort auf die Leitfrage hängt deshalb stark vom
           betrachteten KI-System ab.
       ]
+    ]
+  ]
+]
+
+#swt("Fazit", align: left + top)[
+  #text(size: 0.9em)[
+    Die Leitfrage lässt sich nicht pauschal beantworten.
+
+    KI kann das Leben
+
+    - besser machen,
+    - Kosten verursachen und
+    - bestehende Ungleichheiten verstärken.
+
+    Entscheidend ist, welches System betrachtet wird
+    und wie dessen Einsatz gestaltet wird.
+  ]
+
+  #speaker-note[
+    #text(size: 0.8em)[
+      Die Arbeit zeigt, dass es nicht sinnvoll ist, von „der KI“ zu sprechen.
+
+      Unterschiedliche Systeme haben unterschiedliche Auswirkungen 
+      auf Nutzen, Kosten und Gerechtigkeit.
+
+      Kleine und spezialisierte Systeme können einen hohen Nutzen 
+      bei vergleichsweise geringen Kosten bieten.
+
+      Große Systeme bieten oft mehr Möglichkeiten, verursachen aber 
+      auch höhere Kosten und werfen häufiger Fragen der Gerechtigkeit auf.
+
+      Deshalb lautet die Antwort auf die Leitfrage: KI macht das Leben 
+      weder nur besser noch nur ungerechter und teurer.
+
+      Ihre Auswirkungen hängen vom jeweiligen System und dessen gesellschaftlicher Einbettung ab.
     ]
   ]
 ]
