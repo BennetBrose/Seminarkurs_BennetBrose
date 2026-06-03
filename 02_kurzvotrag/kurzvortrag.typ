@@ -10,6 +10,7 @@
 #set text(font: "Source Sans 3")
 
 
+// Konfiguration des Templates
 #show: university-theme.with(
   aspect-ratio: "16-9",
   config-info(
@@ -34,28 +35,11 @@
   ),
 )
 
-// #set par(justify: true) // nur zum Testen
-
-
-
-
+// Titelfolie
 #my-title-slide()
 
-//Ausreizen der Gesamten Folienfläche
-// #swt("Test", align: top + right)[
-//   #lorem(100)
-// ]
 
-// #swt("Test1", align: top + right)[
-//   Auch Test1
-// ]
-// #swt("Test2", align: top + left)[
-//   Auch Test
-// ]
-// #swt("Test2", align: horizon + center)[
-//   Auch Test
-// ]
-
+// eigentlicher Inhalt
 
 #swt("Die Leitfrage", align: center + horizon)[
   #text(size: 1.6em)[
