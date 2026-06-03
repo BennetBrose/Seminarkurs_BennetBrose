@@ -66,13 +66,41 @@
     #only("1, 3")[teurer] #only(2)[#cl(c4, [teurer])]?"
 
     #speaker-note[
-      - das Ist die Leitfrage welche zuerst analysiert wird
+      - Leitfrage als Ausgangspunkt der Analyse
 
-      - Aspekte sind *besser* *ungerechter* *teurer*
+      - drei Bewertungsdimensionen:
+        *Nutzen, Gerechtigkeit, Kosten*
 
       - Das *nur* kann nur erfüllt werden wenn nichts besser wird
     ]
+  ]
+]
 
+#swt("Was ist KI", align: left+top)[
+  #text(size: 1.3em)[
+    #only("2")[
+      Betrachter Ramen:
+      - Systeme die im _Alltgsrelevant_ sind
+      - Empfehlungssysteme
+      - Bild- und Spracherkennungssysteme
+      - Large Language Models (LLMs)
+    ]
+
+    #speaker-note[
+      Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
+      menschliche Intelligenz erfordern
+
+      Zusätzliche Beschränkung auf Systeme die Alltagsrelevant sind
+
+      - Warum die Pauschale Bewertung schwer ist, hängt vom Betrachteten KI-Begriff ab
+      - KI ist kein einzelnes System, sondern ein Spektrum unterschiedlicher Technologien.
+    ]
+  ]
+]
+
+#swt("Warum Differenzierung nötig ist", align: left+top)[
+  #text(size: 1.6em)[
 
   ]
 ]
+
