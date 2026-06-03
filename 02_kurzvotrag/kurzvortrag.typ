@@ -80,7 +80,7 @@
   #text(size: 1.3em)[
     #only("2")[
       Betrachter Ramen:
-      - Systeme die im _Alltgsrelevant_ sind
+      - Systeme die im _Allatgsrelevant_ sind
       - Empfehlungssysteme
       - Bild- und Spracherkennungssysteme
       - Large Language Models (LLMs)
@@ -117,6 +117,25 @@
 ]
 
 #swt("Was daraus Resultiert", align: left+top)[
-  
+  #text(size: 1.3em)[
+    Für eine allgemeine Bewertung von KI müsste man
+
+    - viele verschiedene Systeme betrachten
+    - Nutzen und Kosten vergleichen
+    - Auswirkungen auf Gerechtigkeit vergleichen
+
+    #speaker-note[
+      Um die Leitfrage wirklich vollständig zu beantworten, müsste man
+      eigentlich jedes relevante KI-System einzeln untersuchen.
+    
+      Das ist natürlich nicht möglich.
+    
+      Deshalb habe ich in der Arbeit exemplarisch verschiedene Arten von
+      KI-Systemen betrachtet und miteinander verglichen.
+    
+      So lassen sich typische Unterschiede bei Nutzen, Kosten und
+      Gerechtigkeit erkennen.
+    ]
+  ]
 ]
 
