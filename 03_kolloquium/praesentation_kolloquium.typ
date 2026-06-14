@@ -46,7 +46,7 @@
       - KI verändert zunehmend den Alltag
 
       - Entwicklungen wirken rasant und teilweise schwer greifbar
-      
+
       - daraus ergibt sich die Leitfrage
     ]
 
@@ -64,7 +64,7 @@
 
 
 
-#swt("Analyse der Leitfrage", align: center + horizon)[
+#swt("Leitfrage", align: center + horizon)[
   #text(size: 1.6em)[
     „Macht KI das Leben
     #only("1, 3")[besser] #only(2)[#cl(c1, [besser])] oder
@@ -74,19 +74,45 @@
 
     #speaker-note[
       #only("1, 2")[
-      - Leitfrage als Ausgangspunkt der Analyse
+      - Die Leitfrage bildet den Ausgangspunkt der gesamten Arbeit.
 
-      - drei Bewertungsdimensionen:
-        *Nutzen, Gerechtigkeit, Kosten*
+      - Mit *besser*, *ungerechter* und *teurer* werden drei unterschiedliche Bewertungsdimensionen betrachtet.
+
+      - Es geht also nicht nur um technische Möglichkeiten, sondern auch um gesellschaftliche Auswirkungen.
       ]
 
       #only(3)[
-        - Das *nur* kann nur erfüllt werden wenn nichts besser wird
-        Die Sturkur ist sehr _statisch_ obwohl das Thema sehr _dynamisch_ ist  
+      - Besonders auffällig ist das Wort *nur*.
+
+      - Dadurch entsteht ein starker Gegensatz zwischen positiven und negativen Auswirkungen.
+
+      - In der Realität können jedoch beide Seiten gleichzeitig auftreten.
+
+      - Genau deshalb lässt sich die Leitfrage nicht mit einem einfachen Ja oder Nein beantworten.
       ]
     ]
   ]
 ]
+
+#swt("Semantische Betrachtung",)[
+
+  #speaker-note[
+      Bei der Semantik schaut man sich ja die Bedeutung von Wörtern im Kontext an.
+      Auf der Letzten Folie habe ich ja die Aspekte Besser, ungerechter und Teurer Herausgearbeitet.
+      Aber was das Genau Bedeutet geht daraus ja noch nicht hervor.
+
+      Der vollständige Kontext fehlt. Besser könnte also heißen, der Benutzer zahl 
+      weniger für einen Dienst oder Das Unternehmen dahinter macht mehr Gewinn.
+
+      Damit dieses Problem eingegrenz wir, musste zuerst ein Untersuchungsramen festgelegt werden.
+    ]
+]
+
+#swt("Problematik der Leitfrage",)[]
+
+#swt("Methodisches Vorgehen",)[]
+
+
 
 #swt("Was ist KI", align: left+top)[
   #text(size: 1.3em)[
