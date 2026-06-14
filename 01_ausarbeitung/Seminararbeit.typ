@@ -16,7 +16,7 @@
   date: datetime.today().display(),
   year: "2025/2026",
   class: "TG-J1",
-  logo: image("/assets/bilder/jgdsLogo.png"),
+  logo: image("../assets/bilder/jgdsLogo.png"),
   main-color: "#004893",
 )
 
@@ -180,7 +180,7 @@ um darauf aufbauend eine differenzierte Bewertung ihrer Auswirkungen vornehmen z
 
 #v(0.5em)
 #figure(
-  image("/assets/grafiken/ki_hierarchie.drawio.png", width: 95%),
+  image("../assets/grafiken/ki_hierarchie.drawio.png", width: 95%),
   caption: [Hierarchie der KI-Teilbereiche],
 ) <hierarchie_teilbereiche>
 #v(-0.5em)
@@ -202,7 +202,7 @@ großen unstrukturierten Datensätzen effektiv Muster zu erkennen. #footnote[vgl
 == Künstliche neuronale Netze <knn>
 #v(0.5em)
 #figure(
-  image("/assets/grafiken/künstliches_neuron.drawio.png", width: 88%),
+  image("../assets/grafiken/künstliches_neuron.drawio.png", width: 88%),
   caption: [Künstliches Neuron],
 ) <kuenstliches_neuron>
 #v(-0.5em)
