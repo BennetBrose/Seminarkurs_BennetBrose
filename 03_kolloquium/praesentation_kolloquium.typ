@@ -14,8 +14,8 @@
 #show: university-theme.with(
   aspect-ratio: "16-9",
   config-info(
-    title: [Macht KI das Leben besser oder nur ungerechter und teurer?],
-    subtitle: [Kurzvortrag Ergebnis Seminararbeit],
+    title: ("Macht KI das Leben besser \noder nur ungerechter und teurer?"),
+    subtitle: [Präsentation der Seminararbeit],
     author: [Bennet Brose],
     institution: [Johann Georg Doertenbach Schule],
     logo: image("../assets/bilder/jgdsLogo.png", width: 3.5cm),
@@ -41,7 +41,30 @@
 
 // eigentlicher Inhalt
 
-#swt("Die Leitfrage", align: center + horizon)[
+#swt("Motivation", align: left+horizon)[
+    #text(size: 1.1em)[
+      - KI verändert zunehmend den Alltag
+
+      - Entwicklungen wirken rasant und teilweise schwer greifbar
+      
+      - daraus ergibt sich die Leitfrage
+    ]
+
+    #speaker-note[
+      Wie auch schon in der Seminararbeit Beschrieben, verfolge ich schon länger manche Entwicklungen im bereich Technologie.
+
+      und im Alltag wird man mitlerweile oft mit der frage, ob sich das eigentlich Lohnt konfrontiert.
+
+      Daraus habe ich dann meine Leitfrage Foruliert.
+
+      Relevant ist das vorallem da gerade scheibar sehr großer Fortschritt bei der KI-Forschung gemacht werden 
+    ]
+]
+
+
+
+
+#swt("Analyse der Leitfrage", align: center + horizon)[
   #text(size: 1.6em)[
     „Macht KI das Leben
     #only("1, 3")[besser] #only(2)[#cl(c1, [besser])] oder
@@ -78,6 +101,14 @@
       ]
 
       #speaker-note[
+        Die Frage, Was KI ist habe ich in meiner Medialen Umsetzung durch ein Video 
+        mit Script und Visualisierung beantwortet. 
+        Deswegen würde ich es jetzt gerne einschieben.
+
+        _Swich zur Medialen Umsetzung_
+
+
+
         Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
         menschliche Intelligenz erfordern
 

@@ -90,7 +90,11 @@
 
     // Logo oben rechts Mit möglichkeit zum Verschieben
     place(top + right, pad(top: -1em, right: -1em, self.info.logo))
+    speaker-note()[
+      Begrüßung
 
+      Leitfrage erwähnen
+    ]
     // Originalinhalt
     std.align(center + horizon, {
       block(
