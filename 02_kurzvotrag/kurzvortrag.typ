@@ -18,7 +18,7 @@
     subtitle: [Kurzvortrag Ergebnis Seminararbeit],
     author: [Bennet Brose],
     institution: [Johann Georg Doertenbach Schule],
-    logo: image("/assets/bilder/jgdsLogo.png", width: 3.5cm),
+    logo: image("../assets/bilder/jgdsLogo.png", width: 3.5cm),
   ),
 
   // Überschreibung der Standartfarben
@@ -69,7 +69,7 @@
   #text(size: 1.3em)[
     #only("2, 3")[
       Betrachter Ramen:
-      - Systeme die im _Allatgsrelevant_ sind
+      - Systeme die _Allatgsrelevant_ sind
     ]
       #only(3)[
       - Empfehlungssysteme
@@ -111,7 +111,6 @@
   #text(size: 1.3em)[
     Für eine allgemeine Bewertung von KI müsste man
     - viele verschiedene Systeme betrachten
-
     - Nutzen und Kosten vergleichen
     - Auswirkungen auf Gerechtigkeit vergleichen
 
@@ -194,10 +193,10 @@
       Große Systeme bieten oft mehr Möglichkeiten, verursachen aber 
       auch höhere Kosten und werfen häufiger Fragen der Gerechtigkeit auf.
 
-      Deshalb lautet die Antwort auf die Leitfrage: KI macht das Leben 
-      weder nur besser noch nur ungerechter und teurer.
+      Deshalb lautet die Antwort auf die Leitfrage:
 
-      Ihre Auswirkungen hängen vom jeweiligen System und dessen gesellschaftlicher Einbettung ab.
+      Dass die Auswirkungen vom jeweiligen System und 
+      dessen gesellschaftlicher Einbettung ababhängen.
     ]
   ]
 ]
