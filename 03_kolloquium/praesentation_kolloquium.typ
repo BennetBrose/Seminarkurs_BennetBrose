@@ -1,6 +1,6 @@
 #import "@preview/touying:0.7.3": *
 #import themes.university: *
-
+#import "@preview/presio:0.1.0": media
 
 //Costom Funktionen und Definitionen
 #import "touying_university_extentions.typ": *
@@ -152,10 +152,12 @@
     Diese Einordnung habe ich über die Begriffsdefinition von KI gelößt.
   ]
 ]
-
 #swt("Mediale Umsetzung",)[
+#link("/home/bennet/Syncthing/Bennet Verzeichnis/01_Schule/TGI-J1/Seminarkurs/Seminarkurs_PC_X1/04_mediale_umsetzung/mediale_umsetzung.mp4")[▶ Play]
   #speaker-note[
-
+    Zusätzlich finde ich die Frage auch als Ausschlaggebend für die Seminararbiet. 
+    Deshalb habe ich genau dazu meine Mediale Umsetzung Gestaltet. 
+    Die würde ich jetzt gerne einschieben.
   ]
 ]
 
