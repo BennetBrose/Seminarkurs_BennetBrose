@@ -168,7 +168,7 @@
     Dadurch sind die Bewertungskriterien mehrdeutig und verschiedene Perspektiven 
     führen zu unterschiedlichen Bewertungen.
 
-    Damit dieses Problem eingegrenz wird, kann zuerst ein Untersuchungsramen festgelegt werden.
+    Damit dieses Problem eingegrenz wird, kann zuerst ein Untersuchungsrahmen festgelegt werden.
       
     Dadurch versucht man den Interpretationsspielraum einzugrenzen
     ]
@@ -232,26 +232,28 @@
     Deshalb habe ich genau dazu meine Mediale Umsetzung Gestaltet. 
     Die würde ich jetzt gerne einschieben.
 
-    _Swich zur Medialen Umsetzung_
+    _Switch zur Medialen Umsetzung_
   ]
 ]
 
 
-#swt("Betrachteter Ramen", align: center+horizon)[
+#swt("Betrachteter Rahmen", align: center+horizon)[
   #text(size: 1.3em)[
     *Zusätzliche Einschränkung*
     
-    Systeme die _Allatgsrelevant_ sind
+    Systeme die _Alltagsrelevant_ sind
   ]
-  
+
   #speaker-note[
+    In der Medialen Umsetzung habe ich versucht eine Definition die man 
+    oft antrifft zu verdeutlichen:
+
+    _
     Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
-    menschliche Intelligenz erfordern
+    menschliche Intelligenz erfordern.
+    _
 
-    Zusätzliche Beschränkung auf Systeme die Alltagsrelevant sind
-
-    - Warum die Pauschale Bewertung schwer ist, hängt vom Betrachteten KI-Begriff ab
-    - KI ist kein einzelnes System, sondern ein Spektrum unterschiedlicher Technologien.
+    Im Zuge der Seminararbeit habe ich aber noch auf _Alltagsrelevante_ Systeme eingeschränkt 
   ]
 ]
 
