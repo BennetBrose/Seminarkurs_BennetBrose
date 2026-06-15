@@ -254,6 +254,28 @@
     _
 
     Im Zuge der Seminararbeit habe ich aber noch auf _Alltagsrelevante_ Systeme eingeschränkt 
+
+    Damit ist der Rahmen für die Beantwortung der Leitfrage gegeben.
+  ]
+]
+
+#swt("Analyse des Hauptteils",)[
+
+
+  #speaker-note[
+    Für die Beantwortung möchte ich jetzt nicht die gesamte Arbeit nacherzählen sondern eher, 
+    wie ich zur gewählten Struktur gekommen bin. Die Reihenfolge wie der Hauptteil aufgebaut 
+    ist, finde ich fast genau so wichtig wie der Inhalt.
+
+    Deshalb möchte ich im Folgenden vor allem den Gedankengang hinter den einzelnen
+    Kapiteln erläutern.
+  ]
+]
+
+#swt("Begriffseinordnung")[
+
+  #speaker-note[
+
   ]
 ]
 
