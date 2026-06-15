@@ -37,7 +37,7 @@
             row-gutter: 3mm,
             // Progress Bar
             components.progress-bar(
-              height: 10pt, // Höhe Progresbar verändern
+              height: 3pt, // Höhe Progresbar verändern
               self.colors.primary,
               self.colors.tertiary,
             ),
