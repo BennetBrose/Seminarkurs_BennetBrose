@@ -106,7 +106,36 @@
   ]
 ]
 
-#swt("Semantische Betrachtung",)[
+#swt("Semantische Betrachtung", align: left + horizon)[
+   #text(size: 1em)[ 
+    #grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: 2em,
+
+      [
+        *Besser*
+  
+        - Komfort
+        - Zeitersparnis
+        - Produktivität
+      ],
+  
+      [
+        *Ungerechter*
+  
+        - Für wen?
+        - Welche Nachteile?
+      ],
+  
+      [
+        *Teurer*
+  
+        - Für wen?
+        - Welche Kosten?
+      ],
+
+    )
+  ]
 
   #speaker-note[
     Bei der Semantik schaut man sich ja die Bedeutung von Wörtern im Kontext an.
@@ -122,11 +151,21 @@
   ]
 ]
 
-#swt("Problematik der Leitfrage",)[
-  
+#swt("Problematik der Leitfrage",align: center+horizon)[
+  #text(size: 1.3em)[
+    Mehrdeutige Begriffe 
+
+    ↓
+
+    Unterschiedliche Perspektiven
+
+    #rotate(90deg, sym.arrow.double)
+
+    *Interpretationsspielraum*
+  ]
   #speaker-note[
     Man hat also das Problem, das man sich Zusammenhänge dazuerfinden muss wenn es sie nicht gibt.
-    Dadurch sind die Bewertungskrterien mehrdeutig und verschiedene Perspektiven 
+    Dadurch sind die Bewertungskriterien mehrdeutig und verschiedene Perspektiven 
     führen zu unterschiedlichen Bewertungen.
 
     Damit dieses Problem eingegrenz wird, kann zuerst ein Untersuchungsramen festgelegt werden.
@@ -136,8 +175,9 @@
 ]
 
 #swt("Methodisches Vorgehen",)[
+  
   #speaker-note[
-    Es stellt sich die Frage. Aus wessen Sicht soll überhaupt bewertet werden?
+    Es stellt sich die Frage: Aus wessen Sicht soll überhaupt bewertet werden?
   
     Diese Eingrenzung hat in meiner Arbeit vor allem in der Einleitung stattgefunden.
     Da habe ich bereits festgelegt, dass der Fokus auf den Auswirkungen für 
@@ -147,15 +187,16 @@
     allerdings bleibt noch offen, worüber eigentlich gesprochen wird.
   
     Das Subjekt in der Frage ist erstmal KI. Da das aber zu allgemein ist, habe ich 
-    später die Definition davon auf die Arbeit weiter eingeschrenkt.
+     die Definition davon auf die Arbeit weiter eingeschrenkt.
   
     Diese Einordnung habe ich über die Begriffsdefinition von KI gelößt.
   ]
 ]
+
 #swt("Mediale Umsetzung",)[
-#link("/home/bennet/Syncthing/Bennet Verzeichnis/01_Schule/TGI-J1/Seminarkurs/Seminarkurs_PC_X1/04_mediale_umsetzung/mediale_umsetzung.mp4")[▶ Play]
+  #only(2)[#link("/home/bennet/Syncthing/Bennet Verzeichnis/01_Schule/TGI-J1/Seminarkurs/Seminarkurs_PC_X1/04_mediale_umsetzung/mediale_umsetzung.mp4")[▶ Play]]
   #speaker-note[
-    Zusätzlich finde ich die Frage auch als Ausschlaggebend für die Seminararbiet. 
+    Zusätzlich sehe ich die Frage auch Grundlegend für die Arbeit.
     Deshalb habe ich genau dazu meine Mediale Umsetzung Gestaltet. 
     Die würde ich jetzt gerne einschieben.
   ]
