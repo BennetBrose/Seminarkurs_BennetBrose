@@ -175,7 +175,6 @@
 ]
 
 #swt("Methodisches Vorgehen",)[
-  
   #speaker-note[
     Es stellt sich die Frage: Aus wessen Sicht soll überhaupt bewertet werden?
   
@@ -187,10 +186,43 @@
     allerdings bleibt noch offen, worüber eigentlich gesprochen wird.
   
     Das Subjekt in der Frage ist erstmal KI. Da das aber zu allgemein ist, habe ich 
-     die Definition davon auf die Arbeit weiter eingeschrenkt.
+    die Definition davon auf die Arbeit weiter eingeschrenkt.
   
     Diese Einordnung habe ich über die Begriffsdefinition von KI gelößt.
   ]
+
+  #text(size: 0.8em)[
+    #grid(
+      columns: (1fr, 1fr),
+      gutter: 2em,
+      align: top,
+  
+      [
+        #text(size: 1.3em)[
+          *Bestimmung der Perspektive*
+          #v(0.5em)
+          #pause
+          - Fokus auf Einzelpersonen in der Gesellschaft  
+          - Bewertung aus Nutzersicht  
+          - Eingrenzung der Betrachtung
+          #pause
+        ]
+      ],
+  
+      [
+        #text(size: 1.3em)[
+          *Subjekt der Fragestellung*
+          #v(0.5em)
+          #pause
+          - KI als Ausgangspunkt der Leitfrage  
+          - Begriff ist sehr allgemein  
+          - daher weitere Eingrenzung notwendig  
+          - erfolgt über Begriffsdefinition
+        ]
+      ]
+    )
+  ]
+
 ]
 
 #swt("Mediale Umsetzung",)[
@@ -199,39 +231,27 @@
     Zusätzlich sehe ich die Frage auch Grundlegend für die Arbeit.
     Deshalb habe ich genau dazu meine Mediale Umsetzung Gestaltet. 
     Die würde ich jetzt gerne einschieben.
+
+    _Swich zur Medialen Umsetzung_
   ]
 ]
 
 
-#swt("Was ist KI", align: left+top)[
+#swt("Betrachteter Ramen", align: center+horizon)[
   #text(size: 1.3em)[
-    #only("2, 3")[
-      Betrachter Ramen:
-      - Systeme die _Allatgsrelevant_ sind
-    ]
-      #only(3)[
-      - Empfehlungssysteme
-      - Bild- und Spracherkennungssysteme
-      - Large Language Models (LLMs)
-      ]
+    *Zusätzliche Einschränkung*
+    
+    Systeme die _Allatgsrelevant_ sind
+  ]
+  
+  #speaker-note[
+    Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
+    menschliche Intelligenz erfordern
 
-      #speaker-note[
-        Die Frage, Was KI ist habe ich in meiner Medialen Umsetzung durch ein Video 
-        mit Script und Visualisierung beantwortet. 
-        Deswegen würde ich es jetzt gerne einschieben.
+    Zusätzliche Beschränkung auf Systeme die Alltagsrelevant sind
 
-        _Swich zur Medialen Umsetzung_
-
-
-
-        Künstliche Intelligenz bezeichnet Systeme, die Aufgaben ausführen, die typischerweise 
-        menschliche Intelligenz erfordern
-
-        Zusätzliche Beschränkung auf Systeme die Alltagsrelevant sind
-
-        - Warum die Pauschale Bewertung schwer ist, hängt vom Betrachteten KI-Begriff ab
-        - KI ist kein einzelnes System, sondern ein Spektrum unterschiedlicher Technologien.
-      ]
+    - Warum die Pauschale Bewertung schwer ist, hängt vom Betrachteten KI-Begriff ab
+    - KI ist kein einzelnes System, sondern ein Spektrum unterschiedlicher Technologien.
   ]
 ]
 
