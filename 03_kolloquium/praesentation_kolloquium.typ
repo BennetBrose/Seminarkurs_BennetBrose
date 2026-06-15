@@ -51,13 +51,16 @@
     ]
 
     #speaker-note[
-      Wie auch schon in der Seminararbeit Beschrieben, verfolge ich schon länger manche Entwicklungen im bereich Technologie.
+      Wie auch schon in der Seminararbeit Beschrieben, verfolge ich schon 
+      länger manche Entwicklungen im bereich Technologie.
 
-      und im Alltag wird man mitlerweile oft mit der frage, ob sich das eigentlich Lohnt konfrontiert.
+      und im Alltag wird man mitlerweile oft mit der frage, ob sich 
+      das eigentlich Lohnt konfrontiert.
 
       Daraus habe ich dann meine Leitfrage Foruliert.
 
-      Relevant ist das vorallem da gerade scheibar sehr großer Fortschritt bei der KI-Forschung gemacht werden 
+      Relevant ist das vorallem da gerade scheibar sehr großer 
+      Fortschritt bei der KI-Forschung gemacht werden 
     ]
 ]
 
@@ -74,21 +77,30 @@
 
     #speaker-note[
       #only("1, 2")[
-      - Die Leitfrage bildet den Ausgangspunkt der gesamten Arbeit.
+      Die Leitfrage bildet erstmal den Ausgangspunkt der ganzen Arbeit.
 
-      - Mit *besser*, *ungerechter* und *teurer* werden drei unterschiedliche Bewertungsdimensionen betrachtet.
+      Wenn man sich die Frage genauer anschaut, fallen vor allem die Begriffe besser, 
+      ungerechter und teurer auf.
 
-      - Es geht also nicht nur um technische Möglichkeiten, sondern auch um gesellschaftliche Auswirkungen.
+      Das sind im Prinzip die drei Aspekte, anhand derer 
+      ich die Auswirkungen von KI bewerten möchte.
+
+      Dadurch geht es in der Arbeit nicht nur darum, was technisch möglich ist, sondern auch 
+      darum, welche Auswirkungen diese Entwicklungen auf unseren Alltag und die Gesellschaft haben.
+      Damit bietet die Arbeit auch die nötige Gesellschaftliche Relevant
       ]
 
       #only(3)[
-      - Besonders auffällig ist das Wort *nur*.
+      Besonders auffällig ist hier auch das Wort nur.
 
-      - Dadurch entsteht ein starker Gegensatz zwischen positiven und negativen Auswirkungen.
+      Dadurch wird ein ziemlich klarer Gegensatz aufgebaut: entweder verbessert KI das L
+      eben, oder sie macht es ungerechter und teurer.
 
-      - In der Realität können jedoch beide Seiten gleichzeitig auftreten.
+      In der Realität ist das aber oft nicht so eindeutig, weil beide Seiten 
+      gleichzeitig auftreten können.
 
-      - Genau deshalb lässt sich die Leitfrage nicht mit einem einfachen Ja oder Nein beantworten.
+      Genau deshalb lässt sich die Leitfrage mitunter auch nicht einfach mit einem Ja oder 
+      Nein beantworten.
       ]
     ]
   ]
@@ -97,21 +109,55 @@
 #swt("Semantische Betrachtung",)[
 
   #speaker-note[
-      Bei der Semantik schaut man sich ja die Bedeutung von Wörtern im Kontext an.
-      Auf der Letzten Folie habe ich ja die Aspekte Besser, ungerechter und Teurer Herausgearbeitet.
-      Aber was das Genau Bedeutet geht daraus ja noch nicht hervor.
+    Bei der Semantik schaut man sich ja die Bedeutung von Wörtern im Kontext an.
+    Auf der Letzten Folie habe ich ja die Aspekte Besser, ungerechter und Teurer Herausgearbeitet.
+    Aber was das Genau Bedeutet geht daraus ja noch nicht hervor.
 
-      Der vollständige Kontext fehlt. Besser könnte also heißen, der Benutzer zahl 
-      weniger für einen Dienst oder Das Unternehmen dahinter macht mehr Gewinn.
+    Besser könnte beispielsweise mehr Komfort, Zeitersparnis 
+    oder einen wirtschaftlichen Vorteil bedeuten.
 
-      Damit dieses Problem eingegrenz wir, musste zuerst ein Untersuchungsramen festgelegt werden.
+    Je nachdem, ob man die Situation aus Sicht eines Nutzers, 
+    eines Unternehmens oder der Gesellschaft betrachtet, 
+    kann die Bewertung unterschiedlich ausfallen.
+  ]
+]
+
+#swt("Problematik der Leitfrage",)[
+  
+  #speaker-note[
+    Man hat also das Problem, das man sich Zusammenhänge dazuerfinden muss wenn es sie nicht gibt.
+    Dadurch sind die Bewertungskrterien mehrdeutig und verschiedene Perspektiven 
+    führen zu unterschiedlichen Bewertungen.
+
+    Damit dieses Problem eingegrenz wird, kann zuerst ein Untersuchungsramen festgelegt werden.
+      
+    Dadurch versucht man den Interpretationsspielraum einzugrenzen
     ]
 ]
 
-#swt("Problematik der Leitfrage",)[]
+#swt("Methodisches Vorgehen",)[
+  #speaker-note[
+    Es stellt sich die Frage. Aus wessen Sicht soll überhaupt bewertet werden?
+  
+    Diese Eingrenzung hat in meiner Arbeit vor allem in der Einleitung stattgefunden.
+    Da habe ich bereits festgelegt, dass der Fokus auf den Auswirkungen für 
+    Einzelpersonen innerhalb der Gesellschaft liegt.
+  
+    Damit ist zwar klar, aus welcher Perspektive die Leitfrage betrachtet werden soll, 
+    allerdings bleibt noch offen, worüber eigentlich gesprochen wird.
+  
+    Das Subjekt in der Frage ist erstmal KI. Da das aber zu allgemein ist, habe ich 
+    später die Definition davon auf die Arbeit weiter eingeschrenkt.
+  
+    Diese Einordnung habe ich über die Begriffsdefinition von KI gelößt.
+  ]
+]
 
-#swt("Methodisches Vorgehen",)[]
+#swt("Mediale Umsetzung",)[
+  #speaker-note[
 
+  ]
+]
 
 
 #swt("Was ist KI", align: left+top)[
