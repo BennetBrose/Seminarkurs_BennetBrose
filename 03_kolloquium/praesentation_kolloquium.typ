@@ -2,7 +2,7 @@
 #import themes.university: *
 #import "@preview/presio:0.1.0": media
 
-//Costom Funktionen und Definitionen
+//Custom Funktionen und Definitionen
 #import "touying_university_extentions.typ": *
 
 
@@ -137,6 +137,7 @@
     )
   ]
 
+
   #speaker-note[
     Bei der Semantik schaut man sich ja die Bedeutung von Wörtern im Kontext an.
     Auf der Letzten Folie habe ich ja die Aspekte Besser, ungerechter und Teurer Herausgearbeitet.
@@ -222,7 +223,6 @@
       ]
     )
   ]
-
 ]
 
 #swt("Mediale Umsetzung",)[
@@ -268,125 +268,189 @@
     ist, finde ich fast genau so wichtig wie der Inhalt.
 
     Deshalb möchte ich im Folgenden vor allem den Gedankengang hinter den einzelnen
-    Kapiteln erläutern.
+    Kapiteln erläutern.d
   ]
 ]
 
-#swt("Begriffseinordnung")[
+#swt("Begriffseinordnung",align: center+horizon)[
+  #only(1)[
+    #text(size: 1.3em)[
+      *Ziel*
 
+      Grundwissen schaffen durch\
+      Didaktische Reduktion
+
+      Verweise im weiteren Verlauf
+    ]
+  ]
+
+  #only(2)[
+    #text(size: 1.3em)[
+      *Didaktische Entscheidungen*
+
+      // Auswahl einer Stellvertretenden Technologie
+    ]
+
+    #v(0.5em)
+
+    #text(size: 1em)[ 
+      #grid(
+      align: top,
+      columns: (1fr, 1fr, 1fr),
+      gutter: 2em,
+
+        [
+          *Exemplarisches Lernen*
+
+          Künstliche neuronale Netze als Stellvertretende Technologie
+        ],
+
+        [
+          *Strukturierung*
+
+          Gemeinsame Grafik
+
+          als Bezugspunkt für spätere Kapitel
+        ],
+
+        [
+          *Quantitative Reduktion*
+
+          Fokus auf notwendiges bezüglich der Arbeit
+        ],
+
+
+      )
+    ]
+  ]
   #speaker-note[
+    #only(1)[
+      Nach der Frage _"Was ist eigentlich KI"_ habe ich im Kapitel Begriffseinordnungen 
+      auch noch die Erklährung wie viele Systeme überhaupt funktionieren angehängt.
+      Damit wollte ich beim Leser ein Grundwissen vermitteln, auf dem die Arbeit aufbauen kann.
+      Zusätzlich Konnte ich im Laufe der Arbeit bei Technischen Hintergründen immer wieder
+      auf diese Vereinfachte Darstellung verweisen anstatt technische Zusammenhänge 
+      mehrfach neu zu erklären.
+    ]
 
+    #only(2)[
+      Beispielhaft habe ich hier die Funktion von Künstlichen neuronalen Netzen erklährt.
+      Ich habe mich für dieses Beispiel entschieden, da es gut zur veranschaulichung der
+      Analyseaspekten dient. Außerdem ist die Funktion im Grunde genommen recht einfach.
+      Dabei war ich mir natürlich bewust, dass nicht alle KI-Systeme auf
+      diesen Netzen basieren.
+    ]
   ]
 ]
 
-#swt("Warum Differenzierung nötig ist", align: left+top)[
-  #text(size: 1.3em)[
-    Unterscheide:
-    - Größe des Modells
-    - Anwendungsbereich 
-    - Ressourcenverbrauch
-    - Datenbedarf und Trainingsumfang
+// #swt("Warum Differenzierung nötig ist", align: left+top)[
+//   #text(size: 1.3em)[
+//     Unterscheide:
+//     - Größe des Modells
+//     - Anwendungsbereich 
+//     - Ressourcenverbrauch
+//     - Datenbedarf und Trainingsumfang
   
 
-    #speaker-note[
-    - Modelle unterscheiden sich stark in ihrer Größe und Komplexität.
-    - Je größer das Modell, desto mehr Rechenleistung und Energie wird normalerweise benötigt.
-    - Der Anwendungsbereich bestimmt, welche Art von Daten und Architektur genutzt wird.
-    - Auch der Trainingsaufwand und die benötigte Datenmenge variieren stark zwischen Systemen.
-    ]
-  ]
-]
+//     #speaker-note[
+//     - Modelle unterscheiden sich stark in ihrer Größe und Komplexität.
+//     - Je größer das Modell, desto mehr Rechenleistung und Energie wird normalerweise benötigt.
+//     - Der Anwendungsbereich bestimmt, welche Art von Daten und Architektur genutzt wird.
+//     - Auch der Trainingsaufwand und die benötigte Datenmenge variieren stark zwischen Systemen.
+//     ]
+//   ]
+// ]
 
-#swt("Was daraus Resultiert", align: left+top)[
-  #text(size: 1.3em)[
-    Für eine allgemeine Bewertung von KI müsste man
-    - viele verschiedene Systeme betrachten
-    - Nutzen und Kosten vergleichen
-    - Auswirkungen auf Gerechtigkeit vergleichen
+// #swt("Was daraus Resultiert", align: left+top)[
+//   #text(size: 1.3em)[
+//     Für eine allgemeine Bewertung von KI müsste man
+//     - viele verschiedene Systeme betrachten
+//     - Nutzen und Kosten vergleichen
+//     - Auswirkungen auf Gerechtigkeit vergleichen
 
-    #speaker-note[
-      Um die Leitfrage wirklich vollständig zu beantworten, müsste man
-      eigentlich jedes relevante KI-System einzeln untersuchen.
+//     #speaker-note[
+//       Um die Leitfrage wirklich vollständig zu beantworten, müsste man
+//       eigentlich jedes relevante KI-System einzeln untersuchen.
     
-      Das ist natürlich nicht möglich.
+//       Das ist natürlich nicht möglich.
     
-      Deshalb habe ich in der Arbeit exemplarisch verschiedene Arten von
-      KI-Systemen betrachtet und miteinander verglichen.
+//       Deshalb habe ich in der Arbeit exemplarisch verschiedene Arten von
+//       KI-Systemen betrachtet und miteinander verglichen.
     
-      So lassen sich typische Unterschiede bei Nutzen, Kosten und
-      Gerechtigkeit erkennen.
-    ]
-  ]
-]
+//       So lassen sich typische Unterschiede bei Nutzen, Kosten und
+//       Gerechtigkeit erkennen.
+//     ]
+//   ]
+// ]
 
-#swt("Beantwortung der Teilaspekte", align: left + top)[
-  #text(size: 1em)[
-  *Macht KI das Leben besser?* \
-  Besonders bei klaren und wiederkehrenden Aufgaben kann KI einen deutlichen Mehrwert schaffen.
-
-
-  *Macht KI das Leben teurer?* \
-  Je nach System entstehen finanzielle, ökologische und gesellschaftliche Kosten.
+// #swt("Beantwortung der Teilaspekte", align: left + top)[
+//   #text(size: 1em)[
+//   *Macht KI das Leben besser?* \
+//   Besonders bei klaren und wiederkehrenden Aufgaben kann KI einen deutlichen Mehrwert schaffen.
 
 
-  *Macht KI das Leben ungerechter?* \
-  Bestehende Ungerechtigkeiten können verstärkt werden.
+//   *Macht KI das Leben teurer?* \
+//   Je nach System entstehen finanzielle, ökologische und gesellschaftliche Kosten.
 
 
-    #speaker-note()[
-      #text(size: 0.9em)[
-        - KI kann einen klaren Nutzen schaffen, insbesondere bei gut
-          definierbaren und wiederkehrenden Aufgaben.
+//   *Macht KI das Leben ungerechter?* \
+//   Bestehende Ungerechtigkeiten können verstärkt werden.
+
+
+//     #speaker-note()[
+//       #text(size: 0.9em)[
+//         - KI kann einen klaren Nutzen schaffen, insbesondere bei gut
+//           definierbaren und wiederkehrenden Aufgaben.
     
-        - Die Kosten fallen je nach System sehr unterschiedlich aus.
-          Neben Geld spielen auch Energieverbrauch und gesellschaftliche
-          Auswirkungen eine Rolle.
+//         - Die Kosten fallen je nach System sehr unterschiedlich aus.
+//           Neben Geld spielen auch Energieverbrauch und gesellschaftliche
+//           Auswirkungen eine Rolle.
     
-        - KI führt nicht automatisch zu mehr Ungerechtigkeit.
-          Sie kann bestehende Ungleichheiten verstärken, wenn keine
-          wirksamen Gegenmaßnahmen existieren.
+//         - KI führt nicht automatisch zu mehr Ungerechtigkeit.
+//           Sie kann bestehende Ungleichheiten verstärken, wenn keine
+//           wirksamen Gegenmaßnahmen existieren.
 
-        - Gegenmaßnamen sind zum Beispiel funktionieren korrektive 
-          Instrumente wie das Klagen gegen Uhrheberrechtsverstöße
+//         - Gegenmaßnamen sind zum Beispiel funktionieren korrektive 
+//           Instrumente wie das Klagen gegen Uhrheberrechtsverstöße
 
-        - Die Antwort auf die Leitfrage hängt deshalb stark vom
-          betrachteten KI-System ab.
-      ]
-    ]
-  ]
-]
+//         - Die Antwort auf die Leitfrage hängt deshalb stark vom
+//           betrachteten KI-System ab.
+//       ]
+//     ]
+//   ]
+// ]
 
-#swt("Fazit", align: left + top)[
-  #text(size: 0.9em)[
-    Die Leitfrage lässt sich nicht pauschal beantworten.
+// #swt("Fazit", align: left + top)[
+//   #text(size: 0.9em)[
+//     Die Leitfrage lässt sich nicht pauschal beantworten.
 
-    KI kann das Leben
+//     KI kann das Leben
 
-    - besser machen,
-    - Kosten verursachen und
-    - bestehende Ungleichheiten verstärken.
+//     - besser machen,
+//     - Kosten verursachen und
+//     - bestehende Ungleichheiten verstärken.
 
-    Entscheidend ist, welches System betrachtet wird
-    und wie dessen Einsatz gestaltet wird.
-  ]
+//     Entscheidend ist, welches System betrachtet wird
+//     und wie dessen Einsatz gestaltet wird.
+//   ]
 
-  #speaker-note[
-    #text(size: 0.8em)[
-      Die Arbeit zeigt, dass es nicht sinnvoll ist, von „der KI“ zu sprechen.
+//   #speaker-note[
+//     #text(size: 0.8em)[
+//       Die Arbeit zeigt, dass es nicht sinnvoll ist, von „der KI“ zu sprechen.
 
-      Unterschiedliche Systeme haben unterschiedliche Auswirkungen 
-      auf Nutzen, Kosten und Gerechtigkeit.
+//       Unterschiedliche Systeme haben unterschiedliche Auswirkungen 
+//       auf Nutzen, Kosten und Gerechtigkeit.
 
-      Kleine und spezialisierte Systeme können einen hohen Nutzen 
-      bei vergleichsweise geringen Kosten bieten.
+//       Kleine und spezialisierte Systeme können einen hohen Nutzen 
+//       bei vergleichsweise geringen Kosten bieten.
 
-      Große Systeme bieten oft mehr Möglichkeiten, verursachen aber 
-      auch höhere Kosten und werfen häufiger Fragen der Gerechtigkeit auf.
+//       Große Systeme bieten oft mehr Möglichkeiten, verursachen aber 
+//       auch höhere Kosten und werfen häufiger Fragen der Gerechtigkeit auf.
 
-      Deshalb lautet die Antwort auf die Leitfrage:
+//       Deshalb lautet die Antwort auf die Leitfrage:
 
-      Dass die Auswirkungen vom jeweiligen System und 
-      dessen gesellschaftlicher Einbettung ababhängen.
-    ]
-  ]
-]
+//       Dass die Auswirkungen vom jeweiligen System und 
+//       dessen gesellschaftlicher Einbettung ababhängen.
+//     ]
+//   ]
+// ]
