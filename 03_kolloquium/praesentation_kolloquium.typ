@@ -260,8 +260,16 @@
   ]
 ]
 
-#swt("Analyse des Hauptteils",)[
+#swt("Analyse des Hauptteils",align: center+horizon)[
+  #text(size: 2em)[
+    *Der Weg zur Antwort*
+  ]
 
+  #v(1em)
+
+  #text(size: 1em)[
+    Wie die Struktur der Arbeit entstanden ist
+  ]
 
   #speaker-note[
     Für die Beantwortung möchte ich jetzt nicht die gesamte Arbeit nacherzählen sondern eher, 
