@@ -111,9 +111,10 @@
     #grid(
     columns: (1fr, 1fr, 1fr),
     gutter: 2em,
+    align: top,
 
       [
-        *Besser*
+        #align(center)[*Besser*]
   
         - Komfort
         - Zeitersparnis
@@ -121,14 +122,14 @@
       ],
   
       [
-        *Ungerechter*
+        #align(center)[*Ungerechter*]
   
         - Für wen?
         - Welche Nachteile?
       ],
   
       [
-        *Teurer*
+        #align(center)[*Teurer*]
   
         - Für wen?
         - Welche Kosten?
@@ -268,7 +269,7 @@
     ist, finde ich fast genau so wichtig wie der Inhalt.
 
     Deshalb möchte ich im Folgenden vor allem den Gedankengang hinter den einzelnen
-    Kapiteln erläutern.d
+    Kapiteln erläutern.
   ]
 ]
 
@@ -298,7 +299,6 @@
       align: top,
       columns: (1fr, 1fr, 1fr),
       gutter: 2em,
-
         [
           *Exemplarisches Lernen*
 
@@ -327,7 +327,9 @@
     #only(1)[
       Nach der Frage _"Was ist eigentlich KI"_ habe ich im Kapitel Begriffseinordnungen 
       auch noch die Erklährung wie viele Systeme überhaupt funktionieren angehängt.
+      
       Damit wollte ich beim Leser ein Grundwissen vermitteln, auf dem die Arbeit aufbauen kann.
+      
       Zusätzlich Konnte ich im Laufe der Arbeit bei Technischen Hintergründen immer wieder
       auf diese Vereinfachte Darstellung verweisen anstatt technische Zusammenhänge 
       mehrfach neu zu erklären.
@@ -336,12 +338,85 @@
     #only(2)[
       Beispielhaft habe ich hier die Funktion von Künstlichen neuronalen Netzen erklährt.
       Ich habe mich für dieses Beispiel entschieden, da es gut zur veranschaulichung der
-      Analyseaspekten dient. Außerdem ist die Funktion im Grunde genommen recht einfach.
+      Analyseaspekten dient. 
+      Außerdem ist die Funktion im Grunde genommen recht einfach.
       Dabei war ich mir natürlich bewust, dass nicht alle KI-Systeme auf
       diesen Netzen basieren.
+
+      Damit war die Begriffseinordnung abgeschlossen und ich konnte mit den einzelnen 
+      Analyseaspekten weiter machen.
     ]
   ]
 ]
+
+#swt("Das „bessere” Leben", align: center+top)[
+  #text(size: 1.3em)[
+    *Dialektische Struktur*
+  ]
+
+  #v(0.5em)
+
+  #text(size: 1em)[ 
+    #grid(
+    align: top,
+    columns: (1fr, 1fr, 1fr),
+    gutter: 2em,
+
+      [
+        #only("1-")[
+          *These*
+
+          KI macht das Leben _besser_
+        ]
+      ],
+
+      [
+        #only("2-")[
+          *Antithese*
+  
+          KI hat _Grenzen_
+        ]
+      ],
+      
+      [
+        #only(3)[
+          *Synthese*
+
+          Differenzierte Bewertung des Aspekts _besser_
+        ]
+      ],
+
+
+    )
+  ]
+
+
+  #speaker-note[
+    #only(1)[
+      Der Erste Aspekt davon ist der Aspekt _besser_. Hier habe ich mit der Annahme angefangen, 
+      dass KI das Leben besser macht. Ich habe also eine These aufgestellt. Diese These habe ich dann
+      durch konkrete fähigkeiten untermauert welche den Nutzen von KI darstellen sollen.
+
+      Hier habe ich mit voller Absicht nur die eine Seite betrachtet.
+    ]
+
+    #only(2)[
+      im nächsten Schritt wude die Gegenposition durch die Antithese ergänzz. Die behauptet,
+      dass KI Grenzen hat.
+      Dadurch hat man zwei unabhängige Perspektiven die wichtige Erkenntnisse Liefern.
+
+    ]
+
+    #only(3)[
+      im letzten Schritt konnte dann eine Synthese aus den Positionen gebildet werden. 
+      Die hat jetzt die Eigenschaft, das sie weder nur Positiv noch nur Negativ ausfällt, 
+      weil beide Seiten in die Bewertung mit eingeflossen sind.
+    ]
+    //Potential zum Erweitern.
+  ]
+]
+
+
 
 // #swt("Warum Differenzierung nötig ist", align: left+top)[
 //   #text(size: 1.3em)[
