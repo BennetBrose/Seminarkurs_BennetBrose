@@ -30,7 +30,7 @@
     neutral-darkest: rgb("#000000"),
   ),
 
-    config-common(
+  config-common(
     show-notes-on-second-screen: right,
   ),
 )
@@ -402,8 +402,8 @@
   #speaker-note[
     #only(1)[
       Der Erste Aspekt davon ist der Aspekt _besser_. Hier habe ich mit der Annahme angefangen, 
-      dass KI das Leben besser macht. Ich habe also eine These aufgestellt. Diese These habe ich dann
-      durch konkrete fähigkeiten untermauert welche den Nutzen von KI darstellen sollen.
+      dass KI das Leben besser macht. Ich habe also eine These aufgestellt. Diese These habe ich 
+      dann durch konkrete fähigkeiten untermauert welche den Nutzen von KI darstellen sollen.
 
       Hier habe ich mit voller Absicht nur die eine Seite betrachtet.
     ]
@@ -419,8 +419,67 @@
       im letzten Schritt konnte dann eine Synthese aus den Positionen gebildet werden. 
       Die hat jetzt die Eigenschaft, das sie weder nur Positiv noch nur Negativ ausfällt, 
       weil beide Seiten in die Bewertung mit eingeflossen sind.
+
+      Nach der Synthese war der erste Analysepunkt dann auch schon abgeschlossen und es ging mit 
+      _teurer_ weiter.
     ]
     //Potential zum Erweitern.
+  ]
+]
+
+
+#swt("Herleitung des Aspekts „teurer“",align: top+center)[
+  #text(size: 0.98em)[
+  *„teurer“*\
+  #uncover("1-")[
+    ↓\
+    Zu allgemeiner Begriff
+  ]\
+  #uncover("2-")[
+    ↓\
+    Ressourcen\
+    ↓\
+    Kosten
+  ]\
+  #uncover("3")[
+    ↓\
+    Kosten von KI
+  ]
+  ]
+
+
+  #speaker-note[
+    #only(1)[
+      Diesen Aspekt fand ich deutlich schwerer greifbar als den Punkt besser.
+
+      Während man sich unter einem besseren Leben relativ schnell etwas vorstellen kann,
+      ist teurer erstmal ein sehr allgemeiner Begriff.
+
+      Deshalb bin ich hier schrittweise vorgegangen und habe versucht,
+      den Begriff immer weiter einzugrenzen.
+    ]
+
+    #only(2)[
+      Die erste Frage war für mich: Was wird überhaupt teurer?
+
+      Dabei bin ich auf Ressourcen gestoßen. Denn letztendlich entstehen Kosten
+      dadurch, dass Ressourcen benötigt und verbraucht werden.
+
+      Das Ressourcen-Kapitel dient deshalb vor allem dazu, die Grundlage für die spätere 
+      Analyse zu schaffen.
+
+      Ich habe also zunächst einen allgemeinen Zusammenhang betrachtet, bevor ich auf KI 
+      eingegangen bin.
+    ]
+
+    #only(3)[
+      Im nächsten Schritt konnte ich diese allgemeinen Überlegungen dann auf KI-Systeme übertragen.
+
+      Dafür gab es das Kapitel Kosten von KI.
+
+      Dort habe ich die zuvor erarbeiteten Ressourcen-Aspekte mit den technischen Grundlagen 
+      aus der Begriffseinordnung verknüpft und auf das konkrete Beispiel KI angewendet.
+    ]
   ]
 ]
 
