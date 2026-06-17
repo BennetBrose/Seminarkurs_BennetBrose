@@ -371,7 +371,7 @@
     gutter: 2em,
 
       [
-        #only("1-")[
+        #uncover("1-")[
           *These*
 
           KI macht das Leben _besser_
@@ -379,7 +379,7 @@
       ],
 
       [
-        #only("2-")[
+        #uncover("2-")[
           *Antithese*
   
           KI hat _Grenzen_
@@ -387,7 +387,7 @@
       ],
       
       [
-        #only(3)[
+        #uncover("3-")[
           *Synthese*
 
           Differenzierte Bewertung des Aspekts _besser_
@@ -469,7 +469,8 @@
       Analyse zu schaffen.
 
       Ich habe also zunächst einen allgemeinen Zusammenhang betrachtet, bevor ich auf KI 
-      eingegangen bin.
+      eingegangen bin. Wegen dieser Algemeinen Betrachtung habe ich dem Thema auch ein gesamtes 
+      Kapitel gewidmet
     ]
 
     #only(3)[
@@ -479,10 +480,66 @@
 
       Dort habe ich die zuvor erarbeiteten Ressourcen-Aspekte mit den technischen Grundlagen 
       aus der Begriffseinordnung verknüpft und auf das konkrete Beispiel KI angewendet.
+
+      ich habe also aus einer Kette an zusammenhängen von einer algemeingültigen information hier 
+      aufs konkrete geschlossen
     ]
   ]
 ]
 
+
+#swt("Gerechtigkeit", align: center+horizon)[
+  #text(size: 1.2em)[
+    *Gerechtigkeit ist nicht eindeutig definiert*
+  ]
+
+  #v(1em)
+
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    gutter: 2em,
+    align: top,
+
+    [
+      *Distributive*
+      
+      Wer bekommt was?
+    ],
+
+    [
+      *Korrektive*
+      
+      Ausgleich von Schäden
+    ],
+
+    [
+      *Biblische*
+      
+      Verantwortung
+      und Nächstenliebe
+    ],
+  )
+
+  #speaker-note[
+    Zum Schluss habe ich dann noch den letzten Begriff aus der Leitfrage betrachtet.
+
+    Im Vergleich zu den anderen beiden Aspekten fand ich diesen Teil deutlich schwieriger zu 
+    bearbeiten. Bei besser konnte man relativ schnell nach Vorteilen und Nachteilen suchen und 
+    bei teurer konnte man über Kosten und Ressourcen argumentieren.
+
+    Bei ungerechter stellt sich aber zuerst die Frage, Was überhaupt gerecht ist?
+    Weil ob etwas ungerechter wird, kann man nur beurteilen, wenn man vorher einen Maßstab hat, 
+    an dem man das festmacht.
+
+    Deswegen habe ich nicht direkt mit KI angefangen, sondern mir zunächst verschiedene 
+    Vorstellungen von Gerechtigkeit angeschaut.
+
+    Dabei habe ich mich für die distributive Gerechtigkeit, die korrektive 
+    Gerechtigkeit und den biblischen Gerechtigkeitsbegriff entschieden.
+
+    Diese Begriffe bilden dann die Grundlage für die Bewertung der Auswirkungen von KI.
+  ]
+]
 
 
 // #swt("Warum Differenzierung nötig ist", align: left+top)[
