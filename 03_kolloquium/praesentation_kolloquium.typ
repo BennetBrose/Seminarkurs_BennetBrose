@@ -495,6 +495,7 @@
 
   #v(1em)
 
+  #uncover(2)[
   #grid(
     columns: (1fr, 1fr, 1fr),
     gutter: 2em,
@@ -519,25 +520,32 @@
       und Nächstenliebe
     ],
   )
+  ]
 
   #speaker-note[
-    Zum Schluss habe ich dann noch den letzten Begriff aus der Leitfrage betrachtet.
 
-    Im Vergleich zu den anderen beiden Aspekten fand ich diesen Teil deutlich schwieriger zu 
-    bearbeiten. Bei besser konnte man relativ schnell nach Vorteilen und Nachteilen suchen und 
-    bei teurer konnte man über Kosten und Ressourcen argumentieren.
+    #only(1)[
+      Zum Schluss habe ich dann noch den letzten Begriff aus der Leitfrage betrachtet.
 
-    Bei ungerechter stellt sich aber zuerst die Frage, Was überhaupt gerecht ist?
-    Weil ob etwas ungerechter wird, kann man nur beurteilen, wenn man vorher einen Maßstab hat, 
-    an dem man das festmacht.
+      Im Vergleich zu den anderen beiden Aspekten fand ich diesen Teil deutlich schwieriger zu 
+      bearbeiten. Bei besser konnte man relativ schnell nach Vorteilen und Nachteilen suchen und 
+      bei teurer konnte man über Kosten und Ressourcen argumentieren.
 
-    Deswegen habe ich nicht direkt mit KI angefangen, sondern mir zunächst verschiedene 
-    Vorstellungen von Gerechtigkeit angeschaut.
+      Bei ungerechter stellt sich aber zuerst die Frage, Was überhaupt gerecht ist?
+      Weil ob etwas ungerechter wird, kann man nur beurteilen, wenn man vorher einen Maßstab hat, 
+      an dem man das festmacht.
+    ]
+    
+    #only(2)[
+      Deswegen habe ich nicht direkt mit KI angefangen, sondern mir zunächst verschiedene 
+      Vorstellungen von Gerechtigkeit angeschaut.
 
-    Dabei habe ich mich für die distributive Gerechtigkeit, die korrektive 
-    Gerechtigkeit und den biblischen Gerechtigkeitsbegriff entschieden.
+      Dabei habe ich mich für die distributive Gerechtigkeit, die korrektive 
+      Gerechtigkeit und den biblischen Gerechtigkeitsbegriff entschieden.
 
-    Diese Begriffe bilden dann die Grundlage für die Bewertung der Auswirkungen von KI.
+      Diese Begriffe bilden dann die Grundlage für die Bewertung der Auswirkungen von KI.
+      Die Bewertung habe ich für jeden Begriff einzeln gemacht.
+    ]  
   ]
 ]
 
