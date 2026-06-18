@@ -549,6 +549,39 @@
   ]
 ]
 
+#swt("Zusammenführung der Analyse",align: horizon+center)[
+  #grid(
+    columns: (1fr, auto, 1fr, auto, 1fr),
+    align: center,
+
+    [besser],
+    [+],
+    [teurer],
+    [+],
+    [ungerechter],
+  )
+
+  #v(1em)
+
+  #rotate(90deg, sym.arrow.double)
+
+  #v(1em)
+
+  *Beantwortung der Leitfrage*
+
+  #speaker-note[
+    Damit waren die drei Begriffe aus der Leitfrage unabhängig voneinander untersucht.
+    Dadurch habe ich schon wichtige Erkänntnisse gewinnen können.
+
+    Die Leitfrage stellt die Begriffe ja aber in einen direkten Zusammenhang.
+    Deshalb mussten die einzelnen Ergebnisse am Ende wieder zusammengeführt werden.
+
+    Erst dadurch konnte die Leitfrage als Ganzes beantwortet werden.
+
+    Im Fazit habe ich die Aspekte dann in die Frage _wieder eingesetzt_
+  ]
+]
+
 
 // #swt("Warum Differenzierung nötig ist", align: left+top)[
 //   #text(size: 1.3em)[
