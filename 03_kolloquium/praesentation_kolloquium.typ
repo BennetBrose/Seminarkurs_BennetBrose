@@ -634,7 +634,7 @@
   ]
 ]
 
-#swt("Ergebnis der Analyse", align: center)[
+#swt("Ergebnis der Analyse", align: center+horizon)[
 
   #text(size: 1.2em)[
     #grid(
