@@ -579,49 +579,96 @@
     Erst dadurch konnte die Leitfrage als Ganzes beantwortet werden.
 
     Im Fazit habe ich die Aspekte dann in die Frage _wieder eingesetzt_
+
+    Genau darauf möchte ich jetzt noch einmal zurückkommen und die Ergebnisse vorstellen, 
+    die dabei herausgekommen sind.
   ]
 ]
 
 
-// #swt("Warum Differenzierung nötig ist", align: left+top)[
-//   #text(size: 1.3em)[
-//     Unterscheide:
-//     - Größe des Modells
-//     - Anwendungsbereich 
-//     - Ressourcenverbrauch
-//     - Datenbedarf und Trainingsumfang
-  
+#swt("Warum Differenzierung nötig ist", align: left+top)[
+  #text(size: 1.3em)[
+    KI ist nicht gleich KI
 
-//     #speaker-note[
-//     - Modelle unterscheiden sich stark in ihrer Größe und Komplexität.
-//     - Je größer das Modell, desto mehr Rechenleistung und Energie wird normalerweise benötigt.
-//     - Der Anwendungsbereich bestimmt, welche Art von Daten und Architektur genutzt wird.
-//     - Auch der Trainingsaufwand und die benötigte Datenmenge variieren stark zwischen Systemen.
-//     ]
-//   ]
-// ]
+    - Größe des Modells
+    - Anwendungsbereich 
+    - Ressourcenverbrauch
+    - Datenbedarf und Trainingsumfang
+  ]
+  #speaker-note[
+    Bei der Zusammenführung der Ergebnisse ist noch ein weiteres Problem aufgefallen.
 
-// #swt("Was daraus Resultiert", align: left+top)[
-//   #text(size: 1.3em)[
-//     Für eine allgemeine Bewertung von KI müsste man
-//     - viele verschiedene Systeme betrachten
-//     - Nutzen und Kosten vergleichen
-//     - Auswirkungen auf Gerechtigkeit vergleichen
+    Die betrachteten KI-Systeme unterscheiden sich teilweise sehr stark voneinander.
+    ein Empfehlungssystem hat beispielsweise ganz andere Anforderungen als ein Sprachmodell.
 
-//     #speaker-note[
-//       Um die Leitfrage wirklich vollständig zu beantworten, müsste man
-//       eigentlich jedes relevante KI-System einzeln untersuchen.
+    Dadurch unterscheiden sich auch die benötigten Ressourcen, die Einsatzgebiete und letztendlich 
+    die Auswirkungen auf die einzelnen Analyseaspekte.
+
+    Für die Bewertung der Leitfrage bedeutet des, dass man die Ergebnisse nicht einfach 
+    auf alle KI-Systeme übertragen kann.
+  ]
+]
+
+#swt("Konsequenzen für die Bewertung",align:center+horizon)[
+
+  #text(size: 1.1em)[
+    Eine vollständige Bewertung aller KI-Systeme wäre nicht möglich
+
+    ↓
+
+    exemplarische Betrachtung statt Vollständigkeit
+  ]
+
+  #speaker-note[
+    Aus dieser Unterschiedlichkeit der Systeme ergeben sich für die Leitfrage ein paar wichtige 
+    Konsequenzen.
+    Wenn man das wirklich vollständig machen wollte, müsste man sehr viele KI-Systeme einzeln 
+    untersuchen und jeweils ihren Nutzen, ihre Kosten und die Auswirkungen auf Gerechtigkeit 
+    bewerten. Das ist im Rahmen der Arbeit aber nicht umsetzbar.
+
+    Deshalb habe ich mir stattdessen typische Beispiele rausgenommen und daran gezeigt, wie sich 
+    die Unterschiede grundsätzlich auswirken.
+
+    Dadurch bekommt man kein vollständiges Bild, aber eine brauchbare Struktur, um die Leitfrage 
+    trotzdem sinnvoll zu bearbeiten.
+  ]
+]
+
+#swt("Ergebnis der Analyse", align: center)[
+
+  #text(size: 1.2em)[
+    #grid(
+      columns: (1fr, auto),
+      align: top+left,
+
+    [
+    KI kann das Leben
+    ],
+
+    [
+    - *besser machen*
+    - *Kosten verursachen*
+    - *Ungerechtigkeiten verstärken*
+    ]
+    )
     
-//       Das ist natürlich nicht möglich.
-    
-//       Deshalb habe ich in der Arbeit exemplarisch verschiedene Arten von
-//       KI-Systemen betrachtet und miteinander verglichen.
-    
-//       So lassen sich typische Unterschiede bei Nutzen, Kosten und
-//       Gerechtigkeit erkennen.
-//     ]
-//   ]
-// ]
+    ↓
+
+    *abhängig vom jeweiligen System*
+  ]
+
+  #speaker-note[
+    Am Ende zeigt sich, dass KI durchaus einen klaren Nutzen haben kann, vor allem bei gut 
+    passenden Anwendungen.
+
+    Gleichzeitig entstehen aber je nach System auch Kosten, zum Beispiel durch Energieverbrauch 
+    oder Aufwand im Training.
+
+    Und in manchen Fällen kann KI auch bestehende Ungleichheiten verstärken.
+    Entscheidend ist deshalb nicht nur die Technologie an sich, sondern immer das konkrete 
+    System und sein Einsatzbereich und vorallem die Regulierung.
+  ]
+]
 
 // #swt("Beantwortung der Teilaspekte", align: left + top)[
 //   #text(size: 1em)[
